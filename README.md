@@ -86,6 +86,6 @@ Open the [radio](http://127.0.0.1:8080/sound) or [mixer](http://127.0.0.1:8080/s
 
 ## Credits and licenses
 
-项目版权见网页页脚。第三方组件的许可证分别随 [hls.js](public/assets/hls-license.txt)、[Tabler Icons](public/assets/tabler-license.txt) 和 [Noto Sans SC](public/assets/noto-sans-sc-license.txt) 一同提供。
+项目采用 [MIT 许可证](LICENSE)。项目版权见网页页脚。第三方组件的许可证分别随 [hls.js](public/assets/hls-license.txt)、[Tabler Icons](public/assets/tabler-license.txt) 和 [Noto Sans SC](public/assets/noto-sans-sc-license.txt) 一同提供。
 
-See the site footer for the project copyright notice. Bundled third-party license notices are available for [hls.js](public/assets/hls-license.txt), [Tabler Icons](public/assets/tabler-license.txt), and [Noto Sans SC](public/assets/noto-sans-sc-license.txt).
+This project is licensed under the [MIT License](LICENSE). See the site footer for the project copyright notice. Bundled third-party license notices are available for [hls.js](public/assets/hls-license.txt), [Tabler Icons](public/assets/tabler-license.txt), and [Noto Sans SC](public/assets/noto-sans-sc-license.txt).
