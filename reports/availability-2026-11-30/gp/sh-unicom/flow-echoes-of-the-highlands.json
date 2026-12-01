@@ -1,0 +1,41 @@
+{
+ "station": "flow-echoes-of-the-highlands",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/431880903.m4a",
+ "measurement_id": "2Ygy8RUKKDrDaMKY700021b5v",
+ "tested_at": "2026-11-30T13:15:21+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.210.162",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 893,
+  "dns": 229,
+  "tcp": 226,
+  "tls": 203,
+  "first_byte": 230,
+  "download": 5
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

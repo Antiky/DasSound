@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-be-bop-8368bd",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:7828/stream",
+ "measurement_id": "2HKARlWFwrVdrU8kb00021b6H",
+ "tested_at": "2026-11-30T13:37:30+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.105",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Be Bop",
+ "timings_ms": {
+  "total": 2035,
+  "dns": 5,
+  "tcp": 267,
+  "tls": 527,
+  "first_byte": 962,
+  "download": 274
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

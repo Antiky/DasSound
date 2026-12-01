@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-thunder-mountain-9176ee",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:12103/stream",
+ "measurement_id": "2vwYJ1zBN8GS9nvZ700021b5h",
+ "tested_at": "2026-11-30T13:01:30+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALM RADIO - THUNDER MOUNTAIN - Sampler",
+ "timings_ms": {
+  "total": 1355,
+  "dns": 82,
+  "tcp": 257,
+  "tls": 561,
+  "first_byte": 357,
+  "download": 98
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

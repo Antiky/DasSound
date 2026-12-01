@@ -1,0 +1,37 @@
+{
+ "station": "flow-orchestra-of-fire",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/727219991.m4a",
+ "measurement_id": "20Y53Z6nEiU8P5tUJ00021b7l",
+ "tested_at": "2026-11-30T15:09:46+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.210.162",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1162,
+  "dns": 4,
+  "tcp": 243,
+  "tls": 252,
+  "first_byte": 405,
+  "download": 258
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

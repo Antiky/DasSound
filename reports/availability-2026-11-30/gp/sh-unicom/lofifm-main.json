@@ -1,0 +1,37 @@
+{
+ "station": "lofifm-main",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://lofi.radio/songs/3%20A.M.%20Radio.mp3",
+ "measurement_id": "2ZBLycTDTeV1KWK0O00021b7r",
+ "tested_at": "2026-11-30T15:15:42+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "63.250.38.198",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 4584,
+  "dns": 285,
+  "tcp": 264,
+  "tls": 1324,
+  "first_byte": 1915,
+  "download": 796
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

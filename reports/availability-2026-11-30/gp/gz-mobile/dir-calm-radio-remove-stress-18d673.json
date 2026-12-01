@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-remove-stress-18d673",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:21355/stream",
+ "measurement_id": "2AX9zVUYADEA5oHDp00021b6I",
+ "tested_at": "2026-11-30T13:38:09+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "BINAURAL SLEEP - REMOVE STRESS - Sampler",
+ "timings_ms": {
+  "total": 2618,
+  "dns": 1,
+  "tcp": 254,
+  "tls": 1459,
+  "first_byte": 453,
+  "download": 451
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

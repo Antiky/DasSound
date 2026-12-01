@@ -1,0 +1,41 @@
+{
+ "station": "dir-somafm-groove-salad-classic-14bc6e6",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ice2.somafm.com/gsclassic-128-mp3",
+ "measurement_id": "2TtZ1L1XX6BjfreNE00021b6Y",
+ "tested_at": "2026-11-30T13:54:50+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "173.239.76.149",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "160",
+ "icy_name": "Groove Salad Classic: The early days of a nicely chilled plate of ambient beats and grooves. [SomaFM]",
+ "timings_ms": {
+  "total": 969,
+  "dns": 17,
+  "tcp": 226,
+  "tls": 262,
+  "first_byte": 352,
+  "download": 112
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

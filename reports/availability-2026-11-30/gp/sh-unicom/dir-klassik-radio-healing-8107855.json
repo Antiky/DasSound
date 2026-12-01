@@ -1,0 +1,37 @@
+{
+ "station": "dir-klassik-radio-healing-8107855",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.klassikradio.de/healing/mp3-128/",
+ "measurement_id": "2Wj8V9duFuVK5RZrl00021b7d",
+ "tested_at": "2026-11-30T15:01:47+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://klassikr.streamabc.net/klr-healing-mp3-128-5794140?sABC=6o0q1s58%230%232q809s8547or1n54547p78nq465qop30%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1796022104",
+ "resolved": "51.68.175.243",
+ "status": 302,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 6034,
+  "dns": 5536,
+  "tcp": 165,
+  "tls": 174,
+  "first_byte": 159,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

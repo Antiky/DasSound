@@ -1,0 +1,37 @@
+{
+ "station": "dir-klassik-radio-best-of-bach-78d9723",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.klassikradio.de/purebach/mp3-192",
+ "measurement_id": "2B5dh4A8KqYLxy9z300021b7g",
+ "tested_at": "2026-11-30T15:04:59+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://klassikr.streamabc.net/klassikr-purebach-mp3-192-5022412?sABC=6o0q201n%230%230qp26pnqr02qsrosr98popo030p6o1q9%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1796022298",
+ "resolved": "141.95.162.223",
+ "status": 302,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1647,
+  "dns": 1047,
+  "tcp": 195,
+  "tls": 203,
+  "first_byte": 202,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-blue-hue-81faab",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:10871/stream",
+ "measurement_id": "2JsOmUmuyrK03nYxh00021b86",
+ "tested_at": "2026-11-30T15:30:35+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "BINAURAL SLEEP - BLUE HUE - Sampler",
+ "timings_ms": {
+  "total": 1535,
+  "dns": 71,
+  "tcp": 303,
+  "tls": 633,
+  "first_byte": 527,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

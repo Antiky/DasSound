@@ -1,0 +1,37 @@
+{
+ "station": "dir-rvgm-7d1d675",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://radio.goobuechomp.cyou/radio/8000/radio.mp3",
+ "measurement_id": "2G1ZEBYcrrVz1bttY00021b7i",
+ "tested_at": "2026-11-30T15:06:44+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "51.81.210.47",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "RVGM",
+ "timings_ms": {
+  "total": 827,
+  "dns": 51,
+  "tcp": 193,
+  "tls": 196,
+  "first_byte": 229,
+  "download": 158
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

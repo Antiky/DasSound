@@ -1,0 +1,37 @@
+{
+ "station": "dir-gugak-fm-gugakfm-273e007",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8",
+ "measurement_id": "23PUKPcOnTHNRCR6j00021b5s",
+ "tested_at": "2026-11-30T13:12:28+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "139.150.249.188",
+ "status": 200,
+ "content_type": "application/vnd.apple.mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1283,
+  "dns": 266,
+  "tcp": 197,
+  "tls": 613,
+  "first_byte": 206,
+  "download": 1
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=194799,CODECS=\"mp4a.40.2\"\nchunklist_w1364044335.m3u8\n"
+}

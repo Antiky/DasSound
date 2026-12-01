@@ -1,0 +1,37 @@
+{
+ "station": "nts-sheet-music",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://audio-edge-s4nc5.sin.d.radiomast.io/01eb0780-0cc8-4761-99f2-7cc1cc38f3f1/hls.m3u8",
+ "measurement_id": "2VeOmaz3XiYS0cWb000021b8J",
+ "tested_at": "2026-11-30T15:43:05+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.248.145.194",
+ "status": 200,
+ "content_type": "audio/mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 175,
+  "dns": 1,
+  "tcp": 57,
+  "tls": 62,
+  "first_byte": 55,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=256000,CODECS=\"mp4a.40.2\"\nhttps://audio-edge-s4nc5.sin.d.radiomast.io/01eb0780-0cc8-4761-99f2-7cc1cc38f3f1/hls.m3u8?lsid=7849995611600350720\n"
+}

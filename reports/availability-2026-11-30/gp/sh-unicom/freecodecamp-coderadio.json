@@ -1,0 +1,41 @@
+{
+ "station": "freecodecamp-coderadio",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://coderadio-admin-v2.freecodecamp.org/listen/coderadio/radio.mp3",
+ "measurement_id": "2dWhSCdLvtydkZUwh00021b5e",
+ "tested_at": "2026-11-30T12:58:28+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.26.2.33",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "freeCodeCamp.org Code Radio",
+ "timings_ms": {
+  "total": 1140,
+  "dns": 228,
+  "tcp": 187,
+  "tls": 223,
+  "first_byte": 500,
+  "download": 2
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

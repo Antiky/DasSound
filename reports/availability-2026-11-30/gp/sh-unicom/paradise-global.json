@@ -1,0 +1,41 @@
+{
+ "station": "paradise-global",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.radioparadise.com/global-128",
+ "measurement_id": "2CmpsgbkTHCtShQ5B00021b6V",
+ "tested_at": "2026-11-30T13:51:13+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "107.155.95.114",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Radio Paradise: Global Mix (128k aac)",
+ "timings_ms": {
+  "total": 1623,
+  "dns": 414,
+  "tcp": 302,
+  "tls": 305,
+  "first_byte": 314,
+  "download": 288
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,35 @@
+{
+ "station": "moosti-midnight-coffee-shop",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://www.moosti.com/sound/lofi/midnight-coffee-shop.ogg",
+ "measurement_id": "2HmqoALA5L6UQeNAQ00021b55",
+ "tested_at": "2026-11-30T12:23:16+0800",
+ "ok": true,
+ "probe": {
+  "city": null,
+  "asn": null,
+  "network": null,
+  "tags": null
+ },
+ "location": null,
+ "resolved": "104.21.8.190",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 555,
+  "dns": 5,
+  "tcp": 171,
+  "tls": 174,
+  "first_byte": 202,
+  "download": 3
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "ucla-cantonese",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://d1cy5zxxhbcbkk.cloudfront.net/guided-meditations/Cantonese-body-scan.mp3",
+ "measurement_id": "2ciOH6nWeo5XOApdc00021b6I",
+ "tested_at": "2026-11-30T13:38:30+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "3.173.209.76",
+ "status": 200,
+ "content_type": "audio/mp3",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 651,
+  "dns": 26,
+  "tcp": 43,
+  "tls": 135,
+  "first_byte": 447,
+  "download": 0
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

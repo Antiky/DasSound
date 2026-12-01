@@ -1,0 +1,37 @@
+{
+ "station": "hotmix-lofi",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streaming.hotmixradio.com/hotmix-lofi-en-mp3",
+ "measurement_id": "2gRxQJVYGLYpb8dTn00021b7X",
+ "tested_at": "2026-11-30T14:55:48+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "5.39.50.214",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Hotmix LoFi",
+ "timings_ms": {
+  "total": 771,
+  "dns": 76,
+  "tcp": 163,
+  "tls": 207,
+  "first_byte": 222,
+  "download": 103
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-peaceful-cello-257f77",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:28628/stream",
+ "measurement_id": "2EBbDdhLtDV8vXXOz00021b5y",
+ "tested_at": "2026-11-30T13:18:20+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "PEACEFUL CELLO - Sampler",
+ "timings_ms": {
+  "total": 5476,
+  "dns": 2,
+  "tcp": 369,
+  "tls": 3580,
+  "first_byte": 1128,
+  "download": 397
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

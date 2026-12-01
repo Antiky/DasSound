@@ -1,0 +1,37 @@
+{
+ "station": "moosti-rainy-window-study",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://www.moosti.com/sound/lofi/rainy-window-study.ogg",
+ "measurement_id": "2WLy9jU3H9JMZ2YUr00021b5k",
+ "tested_at": "2026-11-30T13:04:44+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.8.190",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 6792,
+  "dns": 511,
+  "tcp": 282,
+  "tls": 3678,
+  "first_byte": 624,
+  "download": 1697
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

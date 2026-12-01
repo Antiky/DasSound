@@ -1,0 +1,37 @@
+{
+ "station": "dir-hotmixradio-lounge-9824fee",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streaming.hotmixradio.com/hotmix-lounge-en-mp3",
+ "measurement_id": "2zxVWXRouF9Y9Trfn00021b6W",
+ "tested_at": "2026-11-30T13:52:56+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "5.39.50.214",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Hotmix Lounge",
+ "timings_ms": {
+  "total": 1054,
+  "dns": 6,
+  "tcp": 260,
+  "tls": 273,
+  "first_byte": 322,
+  "download": 193
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-inca-trail-cloud-forest-26158f",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:15060/stream",
+ "measurement_id": "2yJHn0kNVeKy0G2KR00021b86",
+ "tested_at": "2026-11-30T15:31:21+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": null,
+ "resolved": null,
+ "status": null,
+ "content_type": "",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": null,
+  "dns": null,
+  "tcp": null,
+  "tls": 0,
+  "first_byte": null,
+  "download": null
+ },
+ "error": "The measurement timed out.",
+ "truncated": false,
+ "body_head": ""
+}

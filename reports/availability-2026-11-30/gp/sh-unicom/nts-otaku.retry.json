@@ -1,0 +1,37 @@
+{
+ "station": "nts-otaku",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://audio-edge-kkqan.sin.d.radiomast.io/6b09e149-73f7-480d-afd9-192725392cd9/hls.m3u8",
+ "measurement_id": "2tIRaQvuoVtDGlBny00021b8N",
+ "tested_at": "2026-11-30T15:47:24+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "206.189.44.80",
+ "status": 200,
+ "content_type": "audio/mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1688,
+  "dns": 554,
+  "tcp": 382,
+  "tls": 363,
+  "first_byte": 389,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=256000,CODECS=\"mp4a.40.2\"\nhttps://audio-edge-kkqan.sin.d.radiomast.io/6b09e149-73f7-480d-afd9-192725392cd9/hls.m3u8?lsid=15269728352288013395\n"
+}

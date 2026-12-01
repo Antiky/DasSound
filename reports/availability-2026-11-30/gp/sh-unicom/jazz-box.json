@@ -1,0 +1,37 @@
+{
+ "station": "jazz-box",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://boxradio-edge-01.streamafrica.net/jazz",
+ "measurement_id": "287SRsw141IMqOrwG00021b5L",
+ "tested_at": "2026-11-30T12:39:41+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "152.53.111.31",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Radio Jazz",
+ "timings_ms": {
+  "total": 1888,
+  "dns": 497,
+  "tcp": 411,
+  "tls": 292,
+  "first_byte": 422,
+  "download": 266
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

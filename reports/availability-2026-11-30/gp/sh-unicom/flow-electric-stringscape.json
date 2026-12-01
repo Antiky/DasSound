@@ -1,0 +1,37 @@
+{
+ "station": "flow-electric-stringscape",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/6d91d904-983c-4086-ac4f-359d4123e5f7.m4a",
+ "measurement_id": "2rEhbzgZdqxb8qWeN00021b5V",
+ "tested_at": "2026-11-30T12:49:23+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.61.133",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 2292,
+  "dns": 397,
+  "tcp": 229,
+  "tls": 396,
+  "first_byte": 1268,
+  "download": 2
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

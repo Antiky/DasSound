@@ -1,0 +1,37 @@
+{
+ "station": "lautfm-lofi",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.laut.fm/lofi",
+ "measurement_id": "2jXtIT7vSDbzoyC0r00021b7G",
+ "tested_at": "2026-11-30T14:38:07+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://lofi.stream.laut.fm/lofi?t302=2026-11-30_07-38-06&uuid=b8fae3ba-7e96-1b20-3682-f4835096459e",
+ "resolved": "80.255.8.197",
+ "status": 302,
+ "content_type": "text/html",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 3635,
+  "dns": 26,
+  "tcp": 229,
+  "tls": 3151,
+  "first_byte": 229,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

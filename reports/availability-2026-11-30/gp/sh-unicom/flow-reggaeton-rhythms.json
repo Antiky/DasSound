@@ -1,0 +1,41 @@
+{
+ "station": "flow-reggaeton-rhythms",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/1de70520-61cd-41c3-a419-948ed256cfe1.m4a",
+ "measurement_id": "2f6ja3oHtd8mpbklv00021b7X",
+ "tested_at": "2026-11-30T14:55:19+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.61.133",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 871,
+  "dns": 68,
+  "tcp": 234,
+  "tls": 247,
+  "first_byte": 316,
+  "download": 6
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

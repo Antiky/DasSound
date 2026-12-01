@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-women-of-classical-music-ab1ddd",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:22664/stream",
+ "measurement_id": "2eW3MA8TnHQBMNx3500021b7l",
+ "tested_at": "2026-11-30T15:09:07+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "WOMEN OF CLASSICAL MUSIC - sampler",
+ "timings_ms": {
+  "total": 2247,
+  "dns": 1,
+  "tcp": 255,
+  "tls": 560,
+  "first_byte": 368,
+  "download": 1063
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

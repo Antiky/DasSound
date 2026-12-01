@@ -1,0 +1,37 @@
+{
+ "station": "dir-magic-classical-c63bc09",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream-mz.hellorayo.co.uk/scala.aac",
+ "measurement_id": "2ZxmlYiL3Jx141AZg00021b5s",
+ "tested_at": "2026-11-30T13:12:47+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "45.136.202.30",
+ "status": 200,
+ "content_type": "audio/aacp",
+ "looks_audio": true,
+ "icy_br": "48",
+ "icy_name": "",
+ "timings_ms": {
+  "total": 3123,
+  "dns": 572,
+  "tcp": 234,
+  "tls": 722,
+  "first_byte": 957,
+  "download": 638
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

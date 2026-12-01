@@ -1,0 +1,37 @@
+{
+ "station": "nts-poolside",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://audio-edge-kkqan.sin.d.radiomast.io/e7bc1d1a-da3a-492f-8ecd-d5b4d503799f/hls.m3u8",
+ "measurement_id": "2ljpiFuXIOm2Pxzkh00021b8F",
+ "tested_at": "2026-11-30T15:39:31+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "206.189.44.80",
+ "status": 200,
+ "content_type": "audio/mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 153,
+  "dns": 0,
+  "tcp": 50,
+  "tls": 54,
+  "first_byte": 49,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=256000,CODECS=\"mp4a.40.2\"\nhttps://audio-edge-kkqan.sin.d.radiomast.io/e7bc1d1a-da3a-492f-8ecd-d5b4d503799f/hls.m3u8?lsid=630331835461495054\n"
+}

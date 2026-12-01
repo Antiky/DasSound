@@ -1,0 +1,37 @@
+{
+ "station": "dir-classic-fm-movies-409dfdb",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://media-ice.musicradio.com/ClassicFMMoviesMP3",
+ "measurement_id": "2ejOmpkOKmC1QsKzo00021b6S",
+ "tested_at": "2026-11-30T13:48:21+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "81.20.49.120",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "ClassicFM Movies",
+ "timings_ms": {
+  "total": 1789,
+  "dns": 891,
+  "tcp": 216,
+  "tls": 242,
+  "first_byte": 215,
+  "download": 225
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

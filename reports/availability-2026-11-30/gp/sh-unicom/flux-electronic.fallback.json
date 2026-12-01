@@ -1,0 +1,37 @@
+{
+ "station": "flux-electronic",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "fallback",
+ "via": "direct",
+ "url": "https://fluxmusic.api.radiosphere.io/channels/electronic-chillout/stream.aac?quality=10",
+ "measurement_id": "2IAK1RCnzCJZPelBV00021b8Q",
+ "tested_at": "2026-11-30T15:50:40+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://stream-router.radiosphere.io/557b7263-9216-46b5-a813-a156ffbc9acb/channels/aa1a53ce-7743-444d-a0b9-115ba01c7321/stream.aac?source=fluxmusic.api.radiosphere.io",
+ "resolved": "104.26.7.167",
+ "status": 302,
+ "content_type": "",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1440,
+  "dns": 400,
+  "tcp": 196,
+  "tls": 246,
+  "first_byte": 598,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-cnr-4-china-national-radio-classic-music-radio-ef4d21d",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://satellitepull.cnr.cn/live/wxdszs/playlist.m3u8",
+ "measurement_id": "2pwkrjuCs5dG0PSOG00021b5w",
+ "tested_at": "2026-11-30T13:17:01+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "120.233.3.164",
+ "status": 200,
+ "content_type": "application/x-mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 577,
+  "dns": 40,
+  "tcp": 11,
+  "tls": 14,
+  "first_byte": 512,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-STREAM-INF:PROGRAM-ID=1, BANDWIDTH=224000\nhttps://tg1f1gr3dymt1gc31hc3qgr5demmucf4gk5dcpf4gkhdiptsnha5qqezgg5o.100ycdn.com/satellitepull.cnr.cn/live/wxdszs/playlist.m3u8?wsSession=808f34ffc0bcf542c398faa8-179601581472136&wsIPSercert=5850c879facd7d4461c6dd6795504711&wsBindIP=2&wsserid=1168216637099187221\n"
+}

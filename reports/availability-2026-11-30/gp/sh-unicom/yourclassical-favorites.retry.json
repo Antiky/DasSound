@@ -1,0 +1,41 @@
+{
+ "station": "yourclassical-favorites",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://favorites.stream.publicradio.org/favorites.aac",
+ "measurement_id": "2RY6DDVsHQPHIr8Ev00021b8P",
+ "tested_at": "2026-11-30T15:49:29+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "205.234.213.92",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Favorites - Classical Minnesota Public Radio",
+ "timings_ms": {
+  "total": 6756,
+  "dns": 4937,
+  "tcp": 216,
+  "tls": 575,
+  "first_byte": 515,
+  "download": 513
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

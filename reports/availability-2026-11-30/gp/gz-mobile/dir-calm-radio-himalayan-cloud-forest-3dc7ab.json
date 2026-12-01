@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-himalayan-cloud-forest-3dc7ab",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:10222/stream",
+ "measurement_id": "2BFwLfXgHPoe0NsPo00021b7k",
+ "tested_at": "2026-11-30T15:08:54+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "HIMALAYAN CLOUD FOREST - NATURE SOUND - Sampler",
+ "timings_ms": {
+  "total": 1782,
+  "dns": 0,
+  "tcp": 229,
+  "tls": 525,
+  "first_byte": 350,
+  "download": 678
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

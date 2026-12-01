@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-super-peaceful-guitar-98b805",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:18028/stream",
+ "measurement_id": "2TQe3SZK240hhLYpv00021b7V",
+ "tested_at": "2026-11-30T14:54:07+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "SUPER PEACEFUL GUITAR - ROYALTY FREE - sampler",
+ "timings_ms": {
+  "total": 1512,
+  "dns": 44,
+  "tcp": 313,
+  "tls": 661,
+  "first_byte": 395,
+  "download": 99
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-ella-radio-fusion-lounge-c8e1a9b",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ella.stream44.radiohost.de/ella-fusion-lounge_mp3-192",
+ "measurement_id": "2yclYozK7iDJnttck00021b5O",
+ "tested_at": "2026-11-30T12:42:13+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "167.235.179.173",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Fusion Lounge",
+ "timings_ms": {
+  "total": 1706,
+  "dns": 2,
+  "tcp": 293,
+  "tls": 325,
+  "first_byte": 481,
+  "download": 605
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

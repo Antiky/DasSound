@@ -1,0 +1,37 @@
+{
+ "station": "ambientfm-live",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://phoebe.streamerr.co:4140/ambient.mp3",
+ "measurement_id": "2enme8hHGO9SiI72T00021b8F",
+ "tested_at": "2026-11-30T15:39:04+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "5.9.78.89",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Ambient.FM - Made by Humans, no AI",
+ "timings_ms": {
+  "total": 1264,
+  "dns": 46,
+  "tcp": 191,
+  "tls": 584,
+  "first_byte": 243,
+  "download": 200
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

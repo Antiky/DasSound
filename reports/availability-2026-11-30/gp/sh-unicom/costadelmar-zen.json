@@ -1,0 +1,37 @@
+{
+ "station": "costadelmar-zen",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://radio4.cdm-radio.com:18004/stream-mp3-Zen_autodj",
+ "measurement_id": "2vhtMVkmvDB3ZuPoR00021b6j",
+ "tested_at": "2026-11-30T14:05:54+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "178.32.111.41",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "96",
+ "icy_name": "Costa Del Mar - Zen",
+ "timings_ms": {
+  "total": 3159,
+  "dns": 1770,
+  "tcp": 192,
+  "tls": 386,
+  "first_byte": 538,
+  "download": 273
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

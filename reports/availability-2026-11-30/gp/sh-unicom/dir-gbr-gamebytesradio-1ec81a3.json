@@ -1,0 +1,37 @@
+{
+ "station": "dir-gbr-gamebytesradio-1ec81a3",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://broadcast.shoutcheap.com/proxy/gbrgameb/stream",
+ "measurement_id": "2N38vZkjso1lEczki00021b5g",
+ "tested_at": "2026-11-30T13:00:28+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "209.133.221.250",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "GBR gamebytesradio | LIVE Video Game Music",
+ "timings_ms": {
+  "total": 3093,
+  "dns": 419,
+  "tcp": 430,
+  "tls": 1336,
+  "first_byte": 577,
+  "download": 331
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

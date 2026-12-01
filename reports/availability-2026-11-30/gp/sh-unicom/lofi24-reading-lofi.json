@@ -1,0 +1,37 @@
+{
+ "station": "lofi24-reading-lofi",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://lofiradio24.com/static/audio/reading-lofi.mp3",
+ "measurement_id": "2UIWxAXJgktq5cT9500021b7N",
+ "tested_at": "2026-11-30T14:46:01+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.17.114",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 5563,
+  "dns": 287,
+  "tcp": 229,
+  "tls": 4144,
+  "first_byte": 323,
+  "download": 580
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-waterfalls-0ae839",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:13072/stream",
+ "measurement_id": "2NkSEeizYfE7BlP0200021b7o",
+ "tested_at": "2026-11-30T15:12:33+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.101",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALM RADIO - WATERFALLS - Sampler",
+ "timings_ms": {
+  "total": 1440,
+  "dns": 129,
+  "tcp": 287,
+  "tls": 573,
+  "first_byte": 362,
+  "download": 89
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

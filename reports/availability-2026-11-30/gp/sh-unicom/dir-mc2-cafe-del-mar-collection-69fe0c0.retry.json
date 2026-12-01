@@ -1,0 +1,41 @@
+{
+ "station": "dir-mc2-cafe-del-mar-collection-69fe0c0",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://n02-eu2.rcs.revma.com/a2n83wxayk3vv?rj-ttl=5&rj-tok=AAABoitDVBgAIZsiK2ya_MEyCA",
+ "measurement_id": "2t5jotoezzyakWQJA00021b8M",
+ "tested_at": "2026-11-30T15:46:45+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": false,
+ "location": "https://n08-eu2.rcs.revma.com/a2n83wxayk3vv?rj-ttl=5&rj-tok=AAABoit0yJQACV9dcZg31UfG0Q",
+ "resolved": "141.94.157.149",
+ "status": 302,
+ "content_type": "",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1551,
+  "dns": 880,
+  "tcp": 165,
+  "tls": 338,
+  "first_byte": 168,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

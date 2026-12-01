@@ -1,0 +1,37 @@
+{
+ "station": "dir-fluxfm-chillhop-8aefaf5",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://fluxfm.streamabc.net/flx-chillhop-mp3-320-1595440?sABC=6o0q1o42%230%23p8562r1qr00513o0r0n5r47o6rs894p3%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1796021058",
+ "measurement_id": "2HTExsqeFjiw5VOys00021b8M",
+ "tested_at": "2026-11-30T15:46:58+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "195.201.83.220",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "ChillHop",
+ "timings_ms": {
+  "total": 735,
+  "dns": 0,
+  "tcp": 216,
+  "tls": 226,
+  "first_byte": 293,
+  "download": 0
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

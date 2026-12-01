@@ -1,0 +1,41 @@
+{
+ "station": "positivity-posisleepy",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streaming.positivity.radio/pr/posisleepy/icecast.audio",
+ "measurement_id": "2vSAp2DEdoKyWxrBG00021b76",
+ "tested_at": "2026-11-30T14:28:07+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "148.113.193.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "pr/posisleepy",
+ "timings_ms": {
+  "total": 1709,
+  "dns": 307,
+  "tcp": 306,
+  "tls": 317,
+  "first_byte": 484,
+  "download": 295
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

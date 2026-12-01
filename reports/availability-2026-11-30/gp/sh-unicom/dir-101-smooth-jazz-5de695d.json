@@ -1,0 +1,41 @@
+{
+ "station": "dir-101-smooth-jazz-5de695d",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://jking.cdnstream1.com/b22139_128mp3",
+ "measurement_id": "2S4Mn1jCxrn8ymzL700021b5l",
+ "tested_at": "2026-11-30T13:05:30+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.83.158",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "101 SMOOTH JAZZ",
+ "timings_ms": {
+  "total": 1247,
+  "dns": 86,
+  "tcp": 264,
+  "tls": 268,
+  "first_byte": 358,
+  "download": 271
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "dir-game-music-adventures-radio-listed-as-retro-lofi-chiptune-radio-f11b697",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://a5.asurahosting.com:8150/radio.mp3",
+ "measurement_id": "2xAdHeOd5Ux3Up2Ud00021b5g",
+ "tested_at": "2026-11-30T13:00:12+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "65.21.195.49",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": "Game Music Adventures Radio",
+ "timings_ms": {
+  "total": 1685,
+  "dns": 457,
+  "tcp": 300,
+  "tls": 311,
+  "first_byte": 310,
+  "download": 307
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

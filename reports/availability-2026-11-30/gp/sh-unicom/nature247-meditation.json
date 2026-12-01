@@ -1,0 +1,37 @@
+{
+ "station": "nature247-meditation",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ec6.yesstreaming.net:2985/stream",
+ "measurement_id": "2CR1Z3BQqqWuBN8X200021b6N",
+ "tested_at": "2026-11-30T13:43:09+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "208.115.214.14",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "64",
+ "icy_name": "24/7 Meditation Radio",
+ "timings_ms": {
+  "total": 1551,
+  "dns": 513,
+  "tcp": 241,
+  "tls": 265,
+  "first_byte": 286,
+  "download": 246
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

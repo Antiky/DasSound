@@ -1,0 +1,35 @@
+{
+ "station": "dir-calm-radio-halloween-hits-e79482",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:16893/stream",
+ "measurement_id": "2433oBtV4ej7J3QQN00021b4y",
+ "tested_at": "2026-11-30T12:16:13+0800",
+ "ok": true,
+ "probe": {
+  "city": null,
+  "asn": null,
+  "network": null,
+  "tags": null
+ },
+ "location": null,
+ "resolved": "216.235.95.101",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "HALLOWEEN HITS",
+ "timings_ms": {
+  "total": 1637,
+  "dns": 0,
+  "tcp": 247,
+  "tls": 539,
+  "first_byte": 345,
+  "download": 506
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

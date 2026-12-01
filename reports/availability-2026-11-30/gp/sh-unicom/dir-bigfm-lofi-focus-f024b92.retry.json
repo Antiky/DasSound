@@ -1,0 +1,41 @@
+{
+ "station": "dir-bigfm-lofi-focus-f024b92",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://audiotainment-sw.streamabc.net/atsw-lofifocus-mp3-128-3757575?sABC=6o0q057r%230%232q809s8547or1n54547p78nq465qop30%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1796015486",
+ "measurement_id": "2XFKKahsTDTRW2ysH00021b8A",
+ "tested_at": "2026-11-30T15:34:44+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "49.12.131.172",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "bigFM LoFi Focus",
+ "timings_ms": {
+  "total": 1913,
+  "dns": 1352,
+  "tcp": 160,
+  "tls": 172,
+  "first_byte": 227,
+  "download": 2
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

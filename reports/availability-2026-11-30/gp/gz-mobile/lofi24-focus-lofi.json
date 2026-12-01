@@ -1,0 +1,35 @@
+{
+ "station": "lofi24-focus-lofi",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://lofiradio24.com/static/audio/focus-lofi.mp3",
+ "measurement_id": "2t9DqbxWcWfwJmUzx00021b4I",
+ "tested_at": "2026-11-30T11:34:09+0800",
+ "ok": true,
+ "probe": {
+  "city": null,
+  "asn": null,
+  "network": null,
+  "tags": null
+ },
+ "location": null,
+ "resolved": "172.67.175.198",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 497,
+  "dns": 4,
+  "tcp": 151,
+  "tls": 162,
+  "first_byte": 177,
+  "download": 3
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

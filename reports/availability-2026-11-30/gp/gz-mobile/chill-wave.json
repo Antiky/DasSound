@@ -1,0 +1,37 @@
+{
+ "station": "chill-wave",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://boxradio-edge-00.streamafrica.net/chillwave",
+ "measurement_id": "258CkuxuFXEZKiJgG00021b5E",
+ "tested_at": "2026-11-30T12:32:14+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "152.53.111.31",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Chillwave",
+ "timings_ms": {
+  "total": 895,
+  "dns": 4,
+  "tcp": 219,
+  "tls": 234,
+  "first_byte": 220,
+  "download": 218
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "yourclassical-guitar",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://favorites.stream.publicradio.org/guitar.aac",
+ "measurement_id": "2JK7fPnppe0lLcOxL00021b7v",
+ "tested_at": "2026-11-30T15:19:49+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "205.234.213.92",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "127",
+ "icy_name": "/guitar.aac",
+ "timings_ms": {
+  "total": 3433,
+  "dns": 1208,
+  "tcp": 239,
+  "tls": 896,
+  "first_byte": 629,
+  "download": 461
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

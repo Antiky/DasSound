@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-songbird-serenity-166e1b",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:26408/stream",
+ "measurement_id": "2f5VaxvVVPV8mBmhL00021b6U",
+ "tested_at": "2026-11-30T13:50:11+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "SONGBIRD SERENITY - SLEEPSCAPES - Sampler - royalty free",
+ "timings_ms": {
+  "total": 6996,
+  "dns": 2,
+  "tcp": 287,
+  "tls": 5412,
+  "first_byte": 370,
+  "download": 925
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

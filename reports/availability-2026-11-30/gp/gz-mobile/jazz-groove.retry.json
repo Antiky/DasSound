@@ -1,0 +1,37 @@
+{
+ "station": "jazz-groove",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://audio-edge-kkqan.sin.d.radiomast.io/f0ac4bf3-bbe5-4edb-b828-193e0fdc4f2f",
+ "measurement_id": "2eqHL3wPtHUDQNNsL00021b8C",
+ "tested_at": "2026-11-30T15:36:44+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "206.189.44.80",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Jazz Groove Mix 1 (Free FLAC)",
+ "timings_ms": {
+  "total": 2870,
+  "dns": 138,
+  "tcp": 196,
+  "tls": 206,
+  "first_byte": 2133,
+  "download": 197
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

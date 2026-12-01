@@ -1,0 +1,37 @@
+{
+ "station": "dir-the-modstation-3f5097d",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://broadcast.sonologic.net/modstation.mp3",
+ "measurement_id": "2chh31YZqsdYbUKFn00021b6E",
+ "tested_at": "2026-11-30T13:34:07+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "45.132.235.176",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": "The ModStation - Amiga ProTracker Modules",
+ "timings_ms": {
+  "total": 4090,
+  "dns": 2368,
+  "tcp": 380,
+  "tls": 671,
+  "first_byte": 427,
+  "download": 244
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

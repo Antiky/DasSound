@@ -1,0 +1,37 @@
+{
+ "station": "ambientfm-live",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ambient.fm/live/",
+ "measurement_id": "2MzR39oi2OKuM3zAz00021b6V",
+ "tested_at": "2026-11-30T13:51:30+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://phoebe.streamerr.co:4140/ambient.mp3",
+ "resolved": "216.92.64.27",
+ "status": 302,
+ "content_type": "text/html",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 5153,
+  "dns": 3178,
+  "tcp": 280,
+  "tls": 290,
+  "first_byte": 1405,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

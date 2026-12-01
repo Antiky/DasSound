@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-santas-party-mix-1aa64c",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:20040/stream",
+ "measurement_id": "2aHhnmhWjv1LN0yFQ00021b5R",
+ "tested_at": "2026-11-30T12:45:43+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.104",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "EPIDEMIC SOUND - SANTA'S PARTY MIX - Sampler",
+ "timings_ms": {
+  "total": 1107,
+  "dns": 1,
+  "tcp": 210,
+  "tls": 494,
+  "first_byte": 304,
+  "download": 98
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

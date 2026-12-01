@@ -1,0 +1,37 @@
+{
+ "station": "dir-d-a-r-k-a-m-b-i-e-n-t-radio-m00-e721268",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://radio.m00.su:8000/darkambient.mp3",
+ "measurement_id": "2HPM9vNL4eIp5NjLs00021b6a",
+ "tested_at": "2026-11-30T13:56:52+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "178.218.208.6",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "[D A R K  A M B I E N T]",
+ "timings_ms": {
+  "total": 2510,
+  "dns": 1528,
+  "tcp": 199,
+  "tls": 208,
+  "first_byte": 336,
+  "download": 239
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

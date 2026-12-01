@@ -1,0 +1,41 @@
+{
+ "station": "dir-synthwave-city-fm-693db39",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://synthwave-rex.radioca.st/stream",
+ "measurement_id": "2nKccb519SLS0Acow00021b7P",
+ "tested_at": "2026-11-30T14:47:28+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "213.133.97.249",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "Synthwave City FM",
+ "timings_ms": {
+  "total": 1696,
+  "dns": 762,
+  "tcp": 153,
+  "tls": 306,
+  "first_byte": 474,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

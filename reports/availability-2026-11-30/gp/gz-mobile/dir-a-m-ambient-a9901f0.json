@@ -1,0 +1,37 @@
+{
+ "station": "dir-a-m-ambient-a9901f0",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://radio.stereoscenic.com/ama-h",
+ "measurement_id": "22j8A8CqsyUalX34100021b7I",
+ "tested_at": "2026-11-30T14:40:17+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "163.172.169.217",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "256",
+ "icy_name": "a.m. ambient",
+ "timings_ms": {
+  "total": 1701,
+  "dns": 4,
+  "tcp": 235,
+  "tls": 810,
+  "first_byte": 397,
+  "download": 255
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "flow-solo-guitar-daydreams",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/5xrli4.m4a",
+ "measurement_id": "2rqz1dqvdWt8EE3uM00021b7Y",
+ "tested_at": "2026-11-30T14:56:21+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.61.133",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 541,
+  "dns": 4,
+  "tcp": 163,
+  "tls": 174,
+  "first_byte": 196,
+  "download": 4
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

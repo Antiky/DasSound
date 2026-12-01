@@ -1,0 +1,37 @@
+{
+ "station": "yourclassical-lullabies",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://lullabies.stream.publicradio.org/lullabies.mp3",
+ "measurement_id": "20qllAdyRiuPapbZi00021b5q",
+ "tested_at": "2026-11-30T13:10:44+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "205.234.213.92",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "/lullabies.mp3",
+ "timings_ms": {
+  "total": 3464,
+  "dns": 1639,
+  "tcp": 220,
+  "tls": 553,
+  "first_byte": 580,
+  "download": 472
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

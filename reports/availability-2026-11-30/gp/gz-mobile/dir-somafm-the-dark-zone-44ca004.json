@@ -1,0 +1,37 @@
+{
+ "station": "dir-somafm-the-dark-zone-44ca004",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ice2.somafm.com/darkzone-128-aac",
+ "measurement_id": "2pg5KXD7vfqW90VGX00021b7K",
+ "tested_at": "2026-11-30T14:42:53+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "173.239.76.149",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "The Dark Zone: Dark ambient music [SomaFM]",
+ "timings_ms": {
+  "total": 897,
+  "dns": 0,
+  "tcp": 176,
+  "tls": 188,
+  "first_byte": 466,
+  "download": 67
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

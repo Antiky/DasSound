@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-aquatic-dreamscape-a87746",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:22125/stream",
+ "measurement_id": "2OnBEtTB8Vteyt7nY00021b5b",
+ "tested_at": "2026-11-30T12:55:08+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "AQUATIC DREAMSCAPE - SLEEPSCAPES - Sampler - royalty free",
+ "timings_ms": {
+  "total": 1110,
+  "dns": 0,
+  "tcp": 237,
+  "tls": 463,
+  "first_byte": 314,
+  "download": 96
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

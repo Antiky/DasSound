@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-women-of-classical-music-ab1ddd",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:22664/stream",
+ "measurement_id": "2jKjTe1EedCbkYFNR00021b81",
+ "tested_at": "2026-11-30T15:25:14+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.103",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "WOMEN OF CLASSICAL MUSIC - sampler",
+ "timings_ms": {
+  "total": 1400,
+  "dns": 129,
+  "tcp": 261,
+  "tls": 558,
+  "first_byte": 355,
+  "download": 97
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-lize-radio-a8fcc62",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://lizeradio.com/radio/stream",
+ "measurement_id": "2CAvUHRPFltPNlGGj00021b7D",
+ "tested_at": "2026-11-30T14:35:44+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "1.34.228.18",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Lize Radio",
+ "timings_ms": {
+  "total": 599,
+  "dns": 279,
+  "tcp": 44,
+  "tls": 47,
+  "first_byte": 197,
+  "download": 32
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-spritelayer-video-game-radio-d031e69",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://radio.spritelayerradio.com:8010/all",
+ "measurement_id": "2ds4aERgDUuGvtUUd00021b7C",
+ "tested_at": "2026-11-30T14:34:17+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "139.177.206.123",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "SpriteLayer Video Game Radio",
+ "timings_ms": {
+  "total": 1927,
+  "dns": 676,
+  "tcp": 298,
+  "tls": 303,
+  "first_byte": 330,
+  "download": 320
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

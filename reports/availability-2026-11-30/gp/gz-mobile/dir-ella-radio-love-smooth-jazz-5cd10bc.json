@@ -1,0 +1,37 @@
+{
+ "station": "dir-ella-radio-love-smooth-jazz-5cd10bc",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ella.stream44.radiohost.de/ella-love-smooth-jazz_mp3-192",
+ "measurement_id": "23vqjPgcJEX1CFEc200021b5G",
+ "tested_at": "2026-11-30T12:34:40+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "167.235.179.173",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Love Smooth Jazz",
+ "timings_ms": {
+  "total": 1422,
+  "dns": 0,
+  "tcp": 221,
+  "tls": 223,
+  "first_byte": 572,
+  "download": 406
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

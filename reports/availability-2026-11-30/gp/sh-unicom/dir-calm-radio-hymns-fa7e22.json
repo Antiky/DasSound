@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-hymns-fa7e22",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:28678/stream",
+ "measurement_id": "2eb41zOsa2kbhuTos00021b6x",
+ "tested_at": "2026-11-30T14:19:23+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.104",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALM RADIO - HYMNS - Sampler",
+ "timings_ms": {
+  "total": 1432,
+  "dns": 5,
+  "tcp": 315,
+  "tls": 637,
+  "first_byte": 409,
+  "download": 66
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

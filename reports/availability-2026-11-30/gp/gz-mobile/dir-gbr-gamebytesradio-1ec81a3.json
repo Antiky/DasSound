@@ -1,0 +1,37 @@
+{
+ "station": "dir-gbr-gamebytesradio-1ec81a3",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://broadcast.shoutcheap.com/proxy/gbrgameb/stream",
+ "measurement_id": "22hLfo8EkubPjqaQw00021b5U",
+ "tested_at": "2026-11-30T12:48:19+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "209.133.221.250",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "GBR gamebytesradio | LIVE Video Game Music",
+ "timings_ms": {
+  "total": 2325,
+  "dns": 570,
+  "tcp": 278,
+  "tls": 563,
+  "first_byte": 343,
+  "download": 571
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

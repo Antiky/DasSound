@@ -1,0 +1,37 @@
+{
+ "station": "dir-somafm-tiki-time-0476b42",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ice6.somafm.com/tikitime-128-aac",
+ "measurement_id": "2YYgwAP1gXjyuPcrP00021b5n",
+ "tested_at": "2026-11-30T13:08:02+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "208.64.184.36",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Tiki Time: Classic Tiki music and Vintage island rhythms to sip cocktails by. [SomaFM]",
+ "timings_ms": {
+  "total": 2112,
+  "dns": 634,
+  "tcp": 538,
+  "tls": 258,
+  "first_byte": 681,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

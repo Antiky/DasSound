@@ -1,0 +1,37 @@
+{
+ "station": "dir-100-acid-jazz-2f6d07a",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://mpc1.mediacp.eu:8356/stream",
+ "measurement_id": "2Ken49J0OFoMOBnWd00021b5U",
+ "tested_at": "2026-11-30T12:48:45+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "51.158.62.90",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "100% ACID JAZZ",
+ "timings_ms": {
+  "total": 1692,
+  "dns": 91,
+  "tcp": 254,
+  "tls": 773,
+  "first_byte": 310,
+  "download": 264
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

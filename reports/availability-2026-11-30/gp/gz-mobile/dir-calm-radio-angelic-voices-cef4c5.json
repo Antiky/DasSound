@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-angelic-voices-cef4c5",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:18612/stream",
+ "measurement_id": "23pRWNESYJy7PG5hE00021b58",
+ "tested_at": "2026-11-30T12:26:49+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.103",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "ANGELIC VOICES - Sampler",
+ "timings_ms": {
+  "total": 1520,
+  "dns": 4,
+  "tcp": 229,
+  "tls": 728,
+  "first_byte": 326,
+  "download": 233
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-jazz-guitar-2f9153",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:13128/stream",
+ "measurement_id": "24XW76Czvwfh3e4si00021b7N",
+ "tested_at": "2026-11-30T14:45:55+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Jazz Guitar",
+ "timings_ms": {
+  "total": 1187,
+  "dns": 4,
+  "tcp": 244,
+  "tls": 508,
+  "first_byte": 342,
+  "download": 89
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

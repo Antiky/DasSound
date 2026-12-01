@@ -1,0 +1,41 @@
+{
+ "station": "dir-henan-radio-6b14491",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://play-radio-stream3.hndt.com/now/UzPxbRaT/chunklist.m3u8",
+ "measurement_id": "2OZaSW4pawpIFpPBh00021b6v",
+ "tested_at": "2026-11-30T14:17:40+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "211.95.52.145",
+ "status": 200,
+ "content_type": "application/vnd.apple.mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 183,
+  "dns": 79,
+  "tcp": 5,
+  "tls": 10,
+  "first_byte": 66,
+  "download": 23
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:11\n#EXT-X-MEDIA-SEQUENCE:5114\n#EXT-X-DISCONTINUITY-SEQUENCE:0\n#EXTINF:9.953,\nmedia-ulvzsddtb_5114.mp3\n#EXTINF:10.031,\nmedia-ulvzsddtb_5115.mp3\n#EXTINF:9.952,\nmedia-ulvzsddtb_5116.mp3\n"
+}

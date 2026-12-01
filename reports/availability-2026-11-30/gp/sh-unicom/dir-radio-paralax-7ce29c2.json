@@ -1,0 +1,41 @@
+{
+ "station": "dir-radio-paralax-7ce29c2",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ssl.radio-paralax.de:8443/stream",
+ "measurement_id": "2jD3LCD9BSFAtPBZa00021b7s",
+ "tested_at": "2026-11-30T15:16:07+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "217.154.215.187",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Radio PARALAX - Chiptune- & Videogame Remixes - DSL Stream",
+ "timings_ms": {
+  "total": 1578,
+  "dns": 742,
+  "tcp": 207,
+  "tls": 213,
+  "first_byte": 317,
+  "download": 99
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

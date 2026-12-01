@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-women-of-jazz-599eb8",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:28671/stream",
+ "measurement_id": "26PUDtNRRrHV8FeT700021b6V",
+ "tested_at": "2026-11-30T13:51:22+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Women of Jazz",
+ "timings_ms": {
+  "total": 2076,
+  "dns": 0,
+  "tcp": 225,
+  "tls": 1431,
+  "first_byte": 338,
+  "download": 82
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

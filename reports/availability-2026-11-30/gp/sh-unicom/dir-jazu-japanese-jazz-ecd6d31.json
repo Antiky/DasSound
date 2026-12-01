@@ -1,0 +1,37 @@
+{
+ "station": "dir-jazu-japanese-jazz-ecd6d31",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://tunein-live-b.cdnstream1.com/3885_128.mp3",
+ "measurement_id": "2rrQfpLZUXuhI7v6R00021b5s",
+ "tested_at": "2026-11-30T13:12:12+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.84.24",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "JAZU - JAPANESE JAZZ - TuneIn Sampler",
+ "timings_ms": {
+  "total": 2140,
+  "dns": 282,
+  "tcp": 262,
+  "tls": 399,
+  "first_byte": 821,
+  "download": 376
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

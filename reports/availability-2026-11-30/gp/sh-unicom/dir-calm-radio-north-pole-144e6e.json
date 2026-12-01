@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-north-pole-144e6e",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:12190/stream",
+ "measurement_id": "2TQBUHsXWNNzrm36W00021b5P",
+ "tested_at": "2026-11-30T12:43:34+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.102",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "NORTH POLE - NATURE SOUND - Sampler",
+ "timings_ms": {
+  "total": 1440,
+  "dns": 1,
+  "tcp": 305,
+  "tls": 635,
+  "first_byte": 401,
+  "download": 98
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

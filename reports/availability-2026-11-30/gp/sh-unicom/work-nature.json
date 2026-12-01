@@ -1,0 +1,37 @@
+{
+ "station": "work-nature",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://zvuki.amgradio.ru/Zvuki?r_bells",
+ "measurement_id": "2J7haBxlkb2soRVuK00021b6U",
+ "tested_at": "2026-11-30T13:50:32+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "72.56.39.229",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": null,
+ "timings_ms": {
+  "total": 2394,
+  "dns": 1490,
+  "tcp": 226,
+  "tls": 229,
+  "first_byte": 448,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

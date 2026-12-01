@@ -1,0 +1,41 @@
+{
+ "station": "moosti-peaceful-workspace",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://www.moosti.com/sound/lofi/peaceful-workspace.ogg",
+ "measurement_id": "2nSEQhp2LZKQ93f8N00021b5a",
+ "tested_at": "2026-11-30T12:54:44+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.130.153",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 2355,
+  "dns": 239,
+  "tcp": 245,
+  "tls": 1359,
+  "first_byte": 510,
+  "download": 2
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

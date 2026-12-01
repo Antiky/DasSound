@@ -1,0 +1,37 @@
+{
+ "station": "dir-mutable-dreams-fm-abb3b69",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://panel.radiocast.net/listen/music-for-streams-radio-192/radio.mp3",
+ "measurement_id": "2EVBXzu96Gdcfc9BP00021b6R",
+ "tested_at": "2026-11-30T13:47:55+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.46.157",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Mutable Dreams FM",
+ "timings_ms": {
+  "total": 1921,
+  "dns": 183,
+  "tcp": 193,
+  "tls": 220,
+  "first_byte": 1139,
+  "download": 186
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

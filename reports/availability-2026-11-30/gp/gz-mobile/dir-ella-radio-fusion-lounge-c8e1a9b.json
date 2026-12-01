@@ -1,0 +1,37 @@
+{
+ "station": "dir-ella-radio-fusion-lounge-c8e1a9b",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ella.stream44.radiohost.de/ella-fusion-lounge_mp3-192",
+ "measurement_id": "2Efen43Woe5u1HnGW00021b5B",
+ "tested_at": "2026-11-30T12:29:38+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "167.235.179.173",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Fusion Lounge",
+ "timings_ms": {
+  "total": 1307,
+  "dns": 1,
+  "tcp": 198,
+  "tls": 202,
+  "first_byte": 505,
+  "download": 401
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

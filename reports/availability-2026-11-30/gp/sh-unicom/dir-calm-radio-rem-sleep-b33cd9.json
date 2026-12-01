@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-rem-sleep-b33cd9",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:31524/stream",
+ "measurement_id": "2iPZYu9XdW4OdXcGK00021b6K",
+ "tested_at": "2026-11-30T13:40:32+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.103",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "REM SLEEP - Sampler",
+ "timings_ms": {
+  "total": 7522,
+  "dns": 349,
+  "tcp": 337,
+  "tls": 969,
+  "first_byte": 3054,
+  "download": 2813
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

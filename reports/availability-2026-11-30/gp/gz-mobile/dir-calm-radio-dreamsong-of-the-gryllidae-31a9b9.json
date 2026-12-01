@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-dreamsong-of-the-gryllidae-31a9b9",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:29034/stream",
+ "measurement_id": "2ZCYo1rXy8B8fFnhD00021b5k",
+ "tested_at": "2026-11-30T13:04:27+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "DREAMSONG OF THE GRYLLIDAE - SLEEPSCAPES - Sampler - royalty free",
+ "timings_ms": {
+  "total": 1135,
+  "dns": 5,
+  "tcp": 226,
+  "tls": 493,
+  "first_byte": 338,
+  "download": 73
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

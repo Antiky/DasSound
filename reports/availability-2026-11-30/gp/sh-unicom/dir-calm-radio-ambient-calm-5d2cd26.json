@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-ambient-calm-5d2cd26",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:22671/stream",
+ "measurement_id": "2MGJK4FpPBMsqqbqG00021b5N",
+ "tested_at": "2026-11-30T12:41:29+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "AMBIENT CALM - HDR - Sampler",
+ "timings_ms": {
+  "total": 3401,
+  "dns": 504,
+  "tcp": 1294,
+  "tls": 794,
+  "first_byte": 700,
+  "download": 109
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "france-francemusiquelacontemporaine",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://stream.radiofrance.fr/francemusiquelacontemporaine/francemusiquelacontemporaine.m3u8",
+ "measurement_id": "27TVHTCxvejCV7ksa00021b8D",
+ "tested_at": "2026-11-30T15:38:06+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": false,
+ "location": null,
+ "resolved": "108.160.170.52",
+ "status": null,
+ "content_type": "",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 15001,
+  "dns": 11,
+  "tcp": null,
+  "tls": 0,
+  "first_byte": null,
+  "download": null
+ },
+ "error": "Request timed out while establishing the TCP connection.",
+ "truncated": false,
+ "body_head": ""
+}

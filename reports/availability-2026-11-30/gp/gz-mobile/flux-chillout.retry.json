@@ -1,0 +1,37 @@
+{
+ "station": "flux-chillout",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://streams.fluxfm.de/chillout/aac-64/streams.fluxfm.de/",
+ "measurement_id": "27mKRrXtI8nVkyMMO00021b8M",
+ "tested_at": "2026-11-30T15:46:17+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://fluxfm.streamabc.net/flx-chillout-aacplus-64-5024703?sABC=6o0q29p6%230%23p8562r1qr00513o0r0n5r47o6rs894p3%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1796024774",
+ "resolved": "138.201.155.114",
+ "status": 302,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 663,
+  "dns": 1,
+  "tcp": 220,
+  "tls": 223,
+  "first_byte": 219,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

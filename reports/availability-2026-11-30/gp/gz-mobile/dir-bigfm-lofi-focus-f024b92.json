@@ -1,0 +1,37 @@
+{
+ "station": "dir-bigfm-lofi-focus-f024b92",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://stream.bigfm.de/lofifocus/mp3-128/radiobrowser",
+ "measurement_id": "2nPiwhvpXUOn74NAY00021b5d",
+ "tested_at": "2026-11-30T12:57:18+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://audiotainment-sw.streamabc.net/atsw-lofifocus-mp3-128-3757575?sABC=6o0q0229%230%23p8562r1qr00513o0r0n5r47o6rs894p3%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1796014633",
+ "resolved": "51.68.175.243",
+ "status": 302,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1639,
+  "dns": 1057,
+  "tcp": 187,
+  "tls": 201,
+  "first_byte": 194,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

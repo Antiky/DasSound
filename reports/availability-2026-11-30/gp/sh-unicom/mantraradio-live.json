@@ -1,0 +1,41 @@
+{
+ "station": "mantraradio-live",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://whsh4u-panel.com/proxy/gsedemag?mp=/stream",
+ "measurement_id": "2lxHCkrQY7YClJqh400021b76",
+ "tested_at": "2026-11-30T14:28:50+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "128.140.112.134",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "32",
+ "icy_name": "Mantra Radio",
+ "timings_ms": {
+  "total": 2193,
+  "dns": 1088,
+  "tcp": 205,
+  "tls": 419,
+  "first_byte": 267,
+  "download": 214
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

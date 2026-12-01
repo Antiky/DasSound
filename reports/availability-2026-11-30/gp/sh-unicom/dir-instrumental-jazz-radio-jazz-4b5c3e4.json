@@ -1,0 +1,37 @@
+{
+ "station": "dir-instrumental-jazz-radio-jazz-4b5c3e4",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://jfm1.hostingradio.ru:14536/ijstream.mp3",
+ "measurement_id": "29IMZBXejtHqxhiZ500021b6W",
+ "tested_at": "2026-11-30T13:52:44+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "23.105.253.220",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Instrumental Jazz",
+ "timings_ms": {
+  "total": 3224,
+  "dns": 990,
+  "tcp": 169,
+  "tls": 1718,
+  "first_byte": 343,
+  "download": 4
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-soul-classics-d7a3e1",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:16328/stream",
+ "measurement_id": "2FBvp7MEEvqaYQjSX00021b5T",
+ "tested_at": "2026-11-30T12:47:24+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Soul Classics",
+ "timings_ms": {
+  "total": 1436,
+  "dns": 13,
+  "tcp": 299,
+  "tls": 641,
+  "first_byte": 384,
+  "download": 99
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

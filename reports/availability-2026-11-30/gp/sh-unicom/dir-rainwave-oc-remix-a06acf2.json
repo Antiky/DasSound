@@ -1,0 +1,37 @@
+{
+ "station": "dir-rainwave-oc-remix-a06acf2",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://relay.rainwave.cc/ocremix.mp3",
+ "measurement_id": "2qPOvElvJbGY0mvXh00021b5W",
+ "tested_at": "2026-11-30T12:50:58+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "199.27.180.218",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": "OverClocked Remix Radio",
+ "timings_ms": {
+  "total": 2403,
+  "dns": 318,
+  "tcp": 238,
+  "tls": 665,
+  "first_byte": 597,
+  "download": 585
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

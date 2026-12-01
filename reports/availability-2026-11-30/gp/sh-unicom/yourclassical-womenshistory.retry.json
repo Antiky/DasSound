@@ -1,0 +1,41 @@
+{
+ "station": "yourclassical-womenshistory",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://womenshistory.stream.publicradio.org/womenshistory.mp3",
+ "measurement_id": "2e657Lujm4sMNUfXO00021b8D",
+ "tested_at": "2026-11-30T15:37:13+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.246.60.87",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "/womenshistory.mp3",
+ "timings_ms": {
+  "total": 6364,
+  "dns": 4314,
+  "tcp": 278,
+  "tls": 602,
+  "first_byte": 1169,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

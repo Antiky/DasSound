@@ -1,0 +1,41 @@
+{
+ "station": "dir-smooth-jazz-101-ru-relax-fm-curated-5fe43d5",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://pub0201.101.ru/stream/trust/mp3/128/31?",
+ "measurement_id": "2DjUdQ4expDX6cyk900021b5X",
+ "tested_at": "2026-11-30T12:51:09+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "193.232.148.45",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": "101.ru: Smooth Jazz",
+ "timings_ms": {
+  "total": 1315,
+  "dns": 393,
+  "tcp": 229,
+  "tls": 235,
+  "first_byte": 253,
+  "download": 205
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

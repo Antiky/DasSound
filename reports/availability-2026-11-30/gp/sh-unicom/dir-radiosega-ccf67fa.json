@@ -1,0 +1,41 @@
+{
+ "station": "dir-radiosega-ccf67fa",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://icecast.radiosega.net/live",
+ "measurement_id": "2w2MmZEua4aq4x6My00021b6N",
+ "tested_at": "2026-11-30T13:43:34+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "51.255.84.234",
+ "status": 200,
+ "content_type": "audio/aacp",
+ "looks_audio": true,
+ "icy_br": "256",
+ "icy_name": "RadioSEGA (HE-AAC v2)",
+ "timings_ms": {
+  "total": 1561,
+  "dns": 634,
+  "tcp": 183,
+  "tls": 193,
+  "first_byte": 325,
+  "download": 226
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-anima-amoris-trip-hop-lounge-a695485",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://amoris.sknt.ru:443/triphop",
+ "measurement_id": "2lvRNErPRw4SoQqFx00021b63",
+ "tested_at": "2026-11-30T13:23:54+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "94.19.36.145",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "160",
+ "icy_name": "Anima Amoris [Trip Hop Lounge]",
+ "timings_ms": {
+  "total": 1092,
+  "dns": 246,
+  "tcp": 166,
+  "tls": 172,
+  "first_byte": 321,
+  "download": 187
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

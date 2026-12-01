@@ -1,0 +1,37 @@
+{
+ "station": "dir-monte-carlo-the-best-of-crossover-b0fff7e",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://hls-01-montecarlo.hostingradio.ru/crossover/playlist.m3u8",
+ "measurement_id": "2svsMx6xmUyyc0VlJ00021b7h",
+ "tested_at": "2026-11-30T15:05:47+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "5.188.159.226",
+ "status": 200,
+ "content_type": "audio/mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 2125,
+  "dns": 1482,
+  "tcp": 152,
+  "tls": 315,
+  "first_byte": 175,
+  "download": 1
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXT-X-STREAM-INF:BANDWIDTH=100400,AVERAGE-BANDWIDTH=99900,CODECS=\"mp4a.40.2\"\n96/playlist.m3u8?hlssid=1c353a319ff549ec902e8d012a57fded\n#EXT-X-STREAM-INF:BANDWIDTH=68400,AVERAGE-BANDWIDTH=67900,CODECS=\"mp4a.40.5\"\n64/playlist.m3u8?hlssid=1c353a319ff549ec902e8d012a57fded\n#EXT-X-STREAM-INF:BANDWIDTH=36400,AVERAGE-BANDWIDTH=35900,CODECS=\"mp4a.40.29\"\n32/playlist.m3u8?hlssid=1c353a319ff549ec902e8d012a57fded\n"
+}

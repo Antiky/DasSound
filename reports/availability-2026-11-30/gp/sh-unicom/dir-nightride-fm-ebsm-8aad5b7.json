@@ -1,0 +1,37 @@
+{
+ "station": "dir-nightride-fm-ebsm-8aad5b7",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.nightride.fm/ebsm.mp3",
+ "measurement_id": "2bVgwAcNMWYalBKRE00021b6E",
+ "tested_at": "2026-11-30T13:35:05+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "51.89.22.183",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "Radio 019e214d-aae0-7827-8212-b7216ebee126",
+ "timings_ms": {
+  "total": 2942,
+  "dns": 864,
+  "tcp": 467,
+  "tls": 248,
+  "first_byte": 1285,
+  "download": 78
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

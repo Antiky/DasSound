@@ -1,0 +1,41 @@
+{
+ "station": "dir-radio-paradise-serenity-0756ea1",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.radioparadise.com/serenity",
+ "measurement_id": "2lIMUIM9MM8zzh8jl00021b7n",
+ "tested_at": "2026-11-30T15:11:30+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "107.155.95.114",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "64",
+ "icy_name": "Radio Paradise: Serenity (64k aac)",
+ "timings_ms": {
+  "total": 1280,
+  "dns": 43,
+  "tcp": 310,
+  "tls": 314,
+  "first_byte": 307,
+  "download": 306
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

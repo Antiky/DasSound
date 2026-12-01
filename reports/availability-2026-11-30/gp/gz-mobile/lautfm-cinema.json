@@ -1,0 +1,37 @@
+{
+ "station": "lautfm-cinema",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://stream.laut.fm/soft-lounge-cinema",
+ "measurement_id": "2ScNDPP6kKzUeKtfe00021b77",
+ "tested_at": "2026-11-30T14:29:52+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://soft-lounge-cinema.stream.laut.fm/soft-lounge-cinema?t302=2026-11-30_07-29-46&uuid=b14e86a7-88f5-d752-745a-f863959c6518",
+ "resolved": "80.255.8.200",
+ "status": 302,
+ "content_type": "text/html",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 867,
+  "dns": 4,
+  "tcp": 286,
+  "tls": 290,
+  "first_byte": 287,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

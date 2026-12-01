@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-zen-garden-502cac",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:16379/stream",
+ "measurement_id": "2wAzMgDFesbEMgpyg00021b5z",
+ "tested_at": "2026-11-30T13:19:10+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.105",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "ZEN GARDEN - Sampler",
+ "timings_ms": {
+  "total": 2912,
+  "dns": 892,
+  "tcp": 597,
+  "tls": 866,
+  "first_byte": 488,
+  "download": 69
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

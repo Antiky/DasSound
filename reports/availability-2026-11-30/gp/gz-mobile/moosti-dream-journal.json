@@ -1,0 +1,37 @@
+{
+ "station": "moosti-dream-journal",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://www.moosti.com/sound/lofi/dream-journal.ogg",
+ "measurement_id": "2HwsxvDcj271pjTLI00021b7h",
+ "tested_at": "2026-11-30T15:06:05+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.130.153",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1129,
+  "dns": 5,
+  "tcp": 206,
+  "tls": 215,
+  "first_byte": 681,
+  "download": 22
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

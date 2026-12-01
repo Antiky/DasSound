@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-halloween-hits-e79482",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:16893/stream",
+ "measurement_id": "2c26MIn166Gff7GSK00021b5C",
+ "tested_at": "2026-11-30T12:30:08+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.104",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "HALLOWEEN HITS",
+ "timings_ms": {
+  "total": 1350,
+  "dns": 45,
+  "tcp": 273,
+  "tls": 575,
+  "first_byte": 367,
+  "download": 90
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

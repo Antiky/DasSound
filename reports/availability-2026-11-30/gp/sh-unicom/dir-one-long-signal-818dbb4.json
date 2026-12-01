@@ -1,0 +1,37 @@
+{
+ "station": "dir-one-long-signal-818dbb4",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://onelongsignal.com/main.mp3",
+ "measurement_id": "2tZ9hFF2w7FXhziv400021b5E",
+ "tested_at": "2026-11-30T12:32:46+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "159.65.229.101",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "160",
+ "icy_name": "One Long Signal",
+ "timings_ms": {
+  "total": 2554,
+  "dns": 187,
+  "tcp": 416,
+  "tls": 497,
+  "first_byte": 871,
+  "download": 583
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

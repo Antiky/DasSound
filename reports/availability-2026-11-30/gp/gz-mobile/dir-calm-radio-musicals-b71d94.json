@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-musicals-b71d94",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:18728/stream",
+ "measurement_id": "2d2xJGe8U4BnYorOw00021b5V",
+ "tested_at": "2026-11-30T12:49:37+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.104",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Musicals",
+ "timings_ms": {
+  "total": 1634,
+  "dns": 4,
+  "tcp": 254,
+  "tls": 535,
+  "first_byte": 354,
+  "download": 487
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

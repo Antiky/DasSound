@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <script>
+    const read = k => { try { const value = localStorage.getItem(k); if (value !== null) return JSON.parse(value); } catch {} try { const prefix = 'das-' + k + '='; return JSON.parse(decodeURIComponent(document.cookie.split('; ').find(s => s.startsWith(prefix))?.slice(prefix.length) ?? 'null')); } catch { return null; } };
+      document.documentElement.dataset.theme = (read('das.theme') ?? read('sound-box.v1.theme')) === 'light' ? 'light' : 'dark';
+      document.documentElement.dataset.palette = read('das.palette') || 'pine';
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DasRadio 在线电台。按学习、办公、放松、冥想、助眠等十一种场景挑选电台。">
+  <meta name="theme-color" content="#0e1514">
+  <link rel="icon" href="/sound/assets/favicon.png">
+  <link rel="stylesheet" href="/sound/assets/icons.css?v=2">
+  <link rel="stylesheet" href="/sound/assets/style.css?v=11">
+  <link rel="stylesheet" href="/sound/assets/radio.css?v=20">
+  <script type="module" src="/sound/assets/app.js?v=20"></script>
+  <title>DasRadio</title>
+</head>
+<body class="radio-page" data-module="radio">
+  <header class="site-header">
+    <div class="page-width header-inner">
+      <nav class="module-nav" aria-label="切换模块">
+        <a href="/sound" aria-current="page">DasRadio</a>
+        <a href="/sound/mixer">DasSound</a>
+      </nav>
+      <button type="button" id="theme" class="icon-button" aria-label="切换至浅色主题" title="切换至浅色主题"><i class="icon icon-sun" aria-hidden="true"></i></button>
+    </div>
+  </header>
+
+  <main class="page-width" data-view-page="radio">
+    <div class="radio-header">
+      <h1>DasRadio</h1>
+      <div class="radio-tools">
+        <input type="search" id="station-search" disabled aria-label="搜索电台" placeholder="搜索电台">
+        <details id="source-filter" class="radio-facet"><summary>全部来源</summary></details>
+        <details id="genre-filter" class="radio-facet"><summary>全部曲风</summary></details>
+        <details id="region-filter" class="radio-facet"><summary>全部地区</summary></details>
+        <details id="type-filter" class="radio-facet"><summary>全部类型</summary></details>
+      </div>
+    </div>
+    <div id="scene-filters" class="scene-filters" role="group" aria-label="使用场景"></div>
+    <p id="station-count" class="station-count" role="status"></p>
+    <div id="station-list" class="station-list"></div>
+    <noscript><p>请启用 JavaScript 以收听电台。</p></noscript>
+  </main>
+
+  <footer class="page-width site-footer">Copyright © 2026 - All rights reserved by Antiky</footer>
+
+  <section data-view-extra="radio" id="radio-player" class="radio-player" aria-label="电台播放器" hidden>
+    <div class="page-width radio-player-inner">
+      <button type="button" id="radio-close" class="icon-button dock-close" aria-label="关闭电台播放器" title="关闭电台播放器"><i class="icon icon-x" aria-hidden="true"></i></button>
+      <button type="button" id="radio-toggle" class="play-button" aria-label="播放电台" aria-keyshortcuts="Space K"><i class="icon icon-player-play" aria-hidden="true"></i></button>
+      <div class="radio-station">
+        <div class="radio-channel">
+          <img id="radio-artwork" class="radio-artwork" width="64" height="64" alt="" decoding="async" hidden>
+          <div class="radio-now">
+            <button type="button" id="radio-details-open" class="radio-name" aria-haspopup="dialog" title="频道详情"></button>
+            <p id="radio-summary" class="radio-summary"></p>
+            <div id="radio-current-tags"></div>
+            <p id="radio-status" class="radio-status" role="status"></p>
+          </div>
+        </div>
+        <div class="radio-track-area">
+          <div id="radio-now-playing" class="radio-now-playing" role="group" aria-labelledby="radio-now-playing-label" hidden>
+            <p id="radio-now-playing-label" class="radio-track-label">当前曲目</p>
+            <div aria-live="polite" aria-atomic="true">
+              <p id="radio-now-playing-title" class="radio-track-title"></p>
+              <p id="radio-now-playing-artist" class="radio-track-artist" hidden></p>
+            </div>
+            <p id="radio-now-playing-time" class="radio-track-time" hidden></p>
+          </div>
+          <div id="radio-queue" class="radio-queue" role="group" aria-label="曲目控制" hidden>
+            <button type="button" id="radio-previous" class="icon-button queue-skip" aria-label="上一首" title="上一首">
+              <span class="queue-skip-icon" aria-hidden="true"></span>
+            </button>
+            <button type="button" id="radio-queue-open" class="queue-current" aria-haspopup="dialog" aria-controls="radio-queue-dialog">
+              <span id="radio-queue-position" class="queue-position"></span>
+              <span id="radio-queue-title" class="queue-title"></span>
+            </button>
+            <button type="button" id="radio-next" class="icon-button queue-skip" aria-label="下一首" title="下一首">
+              <span class="queue-skip-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <dl class="radio-stats" aria-label="播放统计">
+        <div><dt>已播放</dt><dd id="radio-elapsed">—</dd></div>
+        <div><dt id="radio-rate-label">串流网速</dt><dd id="radio-rate">—</dd></div>
+        <div><dt id="radio-bytes-label">累计流量</dt><dd id="radio-bytes">—</dd></div>
+        <div><dt>音频规格</dt><dd id="radio-format">—</dd></div>
+      </dl>
+      <div class="dock-volume">
+        <button type="button" id="radio-mute" class="icon-button mute-button" aria-label="静音" aria-pressed="false"><i class="icon icon-volume" aria-hidden="true"></i></button>
+        <input type="range" id="radio-volume" min="0" max="100" value="70" aria-label="电台音量">
+        <span id="radio-volume-note" class="radio-volume-note" title="此音源请用设备音量键调节" hidden>设备音量</span>
+      </div>
+      <button type="button" id="radio-info" class="text-button dock-action" aria-haspopup="dialog">详情</button>
+      <div class="radio-seek" id="radio-seek" hidden>
+        <button type="button" id="radio-seek-back" class="text-button radio-seek-step" aria-label="后退 10 秒" title="后退 10 秒">−10</button>
+        <span id="radio-position">00:00</span>
+        <label class="sr-only" for="radio-progress">播放进度</label>
+        <input type="range" id="radio-progress" min="0" max="0" step="0.1" value="0">
+        <span id="radio-duration">00:00</span>
+        <button type="button" id="radio-seek-forward" class="text-button radio-seek-step" aria-label="前进 10 秒" title="前进 10 秒">+10</button>
+      </div>
+    </div>
+  </section>
+
+  <dialog data-view-extra="radio" id="radio-queue-dialog" aria-labelledby="radio-queue-heading">
+    <div class="dialog-heading">
+      <div>
+        <h2 id="radio-queue-heading">播放列表</h2>
+        <p id="radio-queue-station" class="details-note"></p>
+      </div>
+      <form method="dialog">
+        <button class="icon-button" aria-label="关闭播放列表"><i class="icon icon-x" aria-hidden="true"></i></button>
+      </form>
+    </div>
+    <ol id="radio-queue-list" class="queue-list"></ol>
+  </dialog>
+
+  <dialog data-view-extra="radio" id="radio-details" aria-labelledby="details-name">
+    <div class="dialog-heading">
+      <h2 id="details-name"></h2>
+      <button type="button" id="close-details" class="icon-button" aria-label="关闭"><i class="icon icon-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="station-profile">
+      <img id="details-cover" alt="电台封面" hidden>
+      <div>
+        <p id="details-description"></p>
+        <p id="cover-note" class="details-note" hidden>暂无可用封面</p>
+        <a id="radio-origin" class="station-origin" target="_blank" rel="noopener noreferrer">打开来源</a>
+      </div>
+    </div>
+    <div id="details-track" class="track-profile" hidden>
+      <img id="track-cover" alt="曲目封面" hidden>
+      <div>
+        <p id="track-title"></p>
+        <p id="track-artist"></p>
+        <p id="track-time"></p>
+      </div>
+    </div>
+    <section id="recent-tracks" class="recent-tracks" aria-labelledby="recent-tracks-heading" hidden>
+      <h3 id="recent-tracks-heading">最近播出</h3>
+      <ul id="recent-track-list"></ul>
+    </section>
+    <dl class="station-facts" id="station-facts"></dl>
+    <p id="details-traffic" class="details-note"></p>
+    <p class="details-note radio-shortcut-hint">空格播放或暂停 · ← / → 跳转 · ↑ / ↓ 音量 · [ / ] 切曲或切台 · M 静音</p>
+  </dialog>
+
+</body>
+</html>

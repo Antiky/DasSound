@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-sleepy-forest-f8068e",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:27038/stream",
+ "measurement_id": "2A89R608TM0R9do4700021b6G",
+ "tested_at": "2026-11-30T13:36:34+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.103",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "SLEEPY FOREST - Sampler",
+ "timings_ms": {
+  "total": 2307,
+  "dns": 50,
+  "tcp": 1269,
+  "tls": 540,
+  "first_byte": 361,
+  "download": 87
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

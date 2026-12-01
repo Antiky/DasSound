@@ -1,0 +1,37 @@
+{
+ "station": "dir-rova-chill-hop-6bccd64",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROVA_CHILLHOP_S01AAC.aac",
+ "measurement_id": "2np0XZhvcD6tjqu3Z00021b6g",
+ "tested_at": "2026-11-30T14:02:49+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://18533.live.streamtheworld.com:443/ROVA_CHILLHOP_S01AAC.aac",
+ "resolved": "192.173.28.17",
+ "status": 302,
+ "content_type": "",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 695,
+  "dns": 42,
+  "tcp": 187,
+  "tls": 202,
+  "first_byte": 264,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

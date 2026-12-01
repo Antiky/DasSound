@@ -1,0 +1,41 @@
+{
+ "station": "dir-radio-orpheus-symphonic-music-825fb33",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://radio.orpheus.ru:8000/Chan_74_256.mp3",
+ "measurement_id": "2LluiqgWIYjxNOkAB00021b69",
+ "tested_at": "2026-11-30T13:29:53+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "212.12.70.148",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "256",
+ "icy_name": "http://fonotron.ru",
+ "timings_ms": {
+  "total": 1695,
+  "dns": 654,
+  "tcp": 208,
+  "tls": 218,
+  "first_byte": 284,
+  "download": 331
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

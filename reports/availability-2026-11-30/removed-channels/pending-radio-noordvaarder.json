@@ -1,0 +1,50 @@
+{
+ "note": "待恢复的频道：流服务器证书续签后，用 tools/availability/stream_probe.py 验证四条线路可播，再把 stations 里的条目和 source 加回 radio-retest-sources.js，重建并发布。",
+ "checked_on": "2026-12-01",
+ "reason": "流主机 stream.radionoordvaarder.nl 的 Let's Encrypt 证书 2026-07-06 过期；明文 HTTP 可用，但本站是 HTTPS，浏览器会拦截 http:// 音频。",
+ "source": {
+  "name": "Radio Noordvaarder",
+  "url": "https://radionoordvaarder.nl/"
+ },
+ "stations": [
+  {
+   "id": "dir-radio-noordvaarder-reiki-400ba35",
+   "name": "Radio Noordvaarder - Reiki",
+   "description": "灵气台",
+   "scene": "meditation",
+   "genre": "meditation",
+   "languageCode": "zxx",
+   "source": "radio-noordvaarder",
+   "mode": "live",
+   "url": "https://stream.radionoordvaarder.nl:8050/;",
+   "origin": "https://radionoordvaarder.nl/reiki-2/",
+   "details": "荷兰 Radio Noordvaarder 灵气频道，播放 Deuter 等灵气音乐人作品，全天候疗愈器乐。",
+   "country": "荷兰",
+   "bitrate": 128,
+   "retestAvailability": "上海、广州短时探针返回音频或播放清单，北京浏览器复测未开播",
+   "languageBasis": "官方 Reiki 音乐频道介绍与节目选曲"
+  },
+  {
+   "id": "dir-radio-noordvaarder-healing-wellness-d4ba1af",
+   "name": "Radio Noordvaarder - Healing Wellness",
+   "description": "疗愈健康台",
+   "scene": "meditation",
+   "genre": "meditation",
+   "languageCode": "zxx",
+   "source": "radio-noordvaarder",
+   "mode": "live",
+   "url": "https://stream.radionoordvaarder.nl:8300/;",
+   "origin": "https://radionoordvaarder.nl/",
+   "details": "荷兰 Radio Noordvaarder 旗下疗愈频道，持续播放 Aeoliah 等疗愈音乐人的新世纪器乐作品。",
+   "country": "荷兰",
+   "bitrate": 128,
+   "retestAvailability": "上海、广州短时探针返回音频或播放清单，北京浏览器复测未开播",
+   "languageBasis": "原流的 Healing 分类与已记录的新世纪器乐作品",
+   "genres": [
+    "meditation",
+    "ambient"
+   ]
+  }
+ ],
+ "verify": "for p in 8050 8300; do curl -s -m 8 -o /dev/null -w \"%{http_code}\\\\n\" \"https://stream.radionoordvaarder.nl:$p/;\"; done   # 两个都返回 200 才说明证书已续"
+}

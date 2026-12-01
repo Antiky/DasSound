@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-cozy-christmas-carols-2ff20b",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:18856/stream",
+ "measurement_id": "2H9J61IqtOxMEjyyE00021b7f",
+ "tested_at": "2026-11-30T15:03:11+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.101",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "COZY CHRISTMAS CAROLS - Sampler",
+ "timings_ms": {
+  "total": 1550,
+  "dns": 6,
+  "tcp": 273,
+  "tls": 558,
+  "first_byte": 671,
+  "download": 42
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

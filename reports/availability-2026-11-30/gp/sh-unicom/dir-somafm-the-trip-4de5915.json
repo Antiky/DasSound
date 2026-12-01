@@ -1,0 +1,41 @@
+{
+ "station": "dir-somafm-the-trip-4de5915",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ice2.somafm.com/thetrip-128-mp3",
+ "measurement_id": "2pmS5JcCqsJxCcUVS00021b6G",
+ "tested_at": "2026-11-30T13:36:47+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "173.239.76.149",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "The Trip: [SomaFM]",
+ "timings_ms": {
+  "total": 1731,
+  "dns": 736,
+  "tcp": 193,
+  "tls": 246,
+  "first_byte": 555,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "dir-hi-fi-radio-henan-radio-5b0ad06",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://play-radio-stream3.hndt.com/now/JxkyN5mR/chunklist.m3u8",
+ "measurement_id": "2S4AOXRkPnu2aaPa600021b6q",
+ "tested_at": "2026-11-30T14:13:03+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "211.95.52.145",
+ "status": 200,
+ "content_type": "application/vnd.apple.mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 335,
+  "dns": 226,
+  "tcp": 4,
+  "tls": 8,
+  "first_byte": 66,
+  "download": 31
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:11\n#EXT-X-MEDIA-SEQUENCE:5078\n#EXT-X-DISCONTINUITY-SEQUENCE:0\n#EXTINF:9.953,\nmedia-uexdokfpj_5078.mp3\n#EXTINF:10.031,\nmedia-uexdokfpj_5079.mp3\n#EXTINF:9.953,\nmedia-uexdokfpj_5080.mp3\n"
+}

@@ -1,0 +1,41 @@
+{
+ "station": "dir-cpc-scene-radio-639d237",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://a1.asurahosting.com/listen/cpc_scene_radio/radio.mp3",
+ "measurement_id": "2NyoMEleUYFAgvLQy00021b6f",
+ "tested_at": "2026-11-30T14:01:42+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "65.21.139.147",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CPC Scene Radio",
+ "timings_ms": {
+  "total": 1823,
+  "dns": 214,
+  "tcp": 328,
+  "tls": 618,
+  "first_byte": 364,
+  "download": 299
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

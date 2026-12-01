@@ -1,0 +1,37 @@
+{
+ "station": "dir-klassik-radio-movie-cdc4987",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://live.streams.klassikradio.de/klassikradio-movie",
+ "measurement_id": "2JKj7yRJdiU3em0gL00021b6T",
+ "tested_at": "2026-11-30T13:50:03+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://klassikr.streamabc.net/klr-movienational-aac-128-2085172?listenerid=8c117f90dfe1f79d67c9c6db02186572",
+ "resolved": "57.129.94.133",
+ "status": 302,
+ "content_type": "text/html",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1107,
+  "dns": 463,
+  "tcp": 218,
+  "tls": 215,
+  "first_byte": 210,
+  "download": 1
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

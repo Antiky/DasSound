@@ -1,0 +1,37 @@
+{
+ "station": "flow-acoustic-memories",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/220389239.m4a",
+ "measurement_id": "2cvdfjy6diFs3zQnZ00021b6H",
+ "tested_at": "2026-11-30T13:37:29+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.210.162",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1711,
+  "dns": 2,
+  "tcp": 1236,
+  "tls": 241,
+  "first_byte": 224,
+  "download": 8
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

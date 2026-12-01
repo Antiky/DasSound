@@ -1,0 +1,37 @@
+{
+ "station": "asp",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://radio.stereoscenic.com/asp-s",
+ "measurement_id": "2hZbQIoB5UUGCj5M800021b5g",
+ "tested_at": "2026-11-30T13:00:33+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "163.172.169.217",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Ambient Sleeping Pill",
+ "timings_ms": {
+  "total": 3632,
+  "dns": 223,
+  "tcp": 454,
+  "tls": 1898,
+  "first_byte": 610,
+  "download": 447
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "flow-deep-sea-sleep",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/eebyzh.m4a",
+ "measurement_id": "2cxiGB4G0cuJZZLdi00021b70",
+ "tested_at": "2026-11-30T14:22:03+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.210.162",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 871,
+  "dns": 67,
+  "tcp": 267,
+  "tls": 268,
+  "first_byte": 261,
+  "download": 8
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

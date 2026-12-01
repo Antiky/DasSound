@@ -1,0 +1,37 @@
+{
+ "station": "dir-bigfm-lofi-focus-f024b92",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.bigfm.de/lofifocus/mp3-128/radiobrowser",
+ "measurement_id": "2nykAH1LRdNiSMwrZ00021b5r",
+ "tested_at": "2026-11-30T13:11:27+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://audiotainment-sw.streamabc.net/atsw-lofifocus-mp3-128-3757575?sABC=6o0q057r%230%232q809s8547or1n54547p78nq465qop30%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1796015486",
+ "resolved": "51.15.100.196",
+ "status": 302,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 2658,
+  "dns": 1872,
+  "tcp": 277,
+  "tls": 226,
+  "first_byte": 283,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

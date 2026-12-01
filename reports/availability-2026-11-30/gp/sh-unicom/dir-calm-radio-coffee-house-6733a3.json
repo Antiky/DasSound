@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-coffee-house-6733a3",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:24428/stream",
+ "measurement_id": "29VzLd1x4SVZL8G3y00021b7I",
+ "tested_at": "2026-11-30T14:40:17+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.101",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Coffee House",
+ "timings_ms": {
+  "total": 1374,
+  "dns": 22,
+  "tcp": 269,
+  "tls": 614,
+  "first_byte": 377,
+  "download": 92
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

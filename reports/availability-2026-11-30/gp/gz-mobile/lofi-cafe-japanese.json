@@ -1,0 +1,35 @@
+{
+ "station": "lofi-cafe-japanese",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://radio.loficafe.net/listen/japanese-lofi/radio.mp3",
+ "measurement_id": "2E573LRXhU6SnDwJb00021b54",
+ "tested_at": "2026-11-30T12:22:11+0800",
+ "ok": true,
+ "probe": {
+  "city": null,
+  "asn": null,
+  "network": null,
+  "tags": null
+ },
+ "location": null,
+ "resolved": "172.67.186.208",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Japanese Lofi",
+ "timings_ms": {
+  "total": 1366,
+  "dns": 3,
+  "tcp": 164,
+  "tls": 177,
+  "first_byte": 867,
+  "download": 155
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "moosti-sunset-rooftop",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://www.moosti.com/sound/lofi/sunset-rooftop.ogg",
+ "measurement_id": "25wZnY1gviXp3epqY00021b62",
+ "tested_at": "2026-11-30T13:23:02+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.8.190",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 2064,
+  "dns": 247,
+  "tcp": 230,
+  "tls": 261,
+  "first_byte": 1325,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

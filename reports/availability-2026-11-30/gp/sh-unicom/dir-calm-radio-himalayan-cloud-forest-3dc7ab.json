@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-himalayan-cloud-forest-3dc7ab",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:10222/stream",
+ "measurement_id": "2Z8jCaucok0uVqH7J00021b80",
+ "tested_at": "2026-11-30T15:24:57+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "HIMALAYAN CLOUD FOREST - NATURE SOUND - Sampler",
+ "timings_ms": {
+  "total": 1488,
+  "dns": 74,
+  "tcp": 298,
+  "tls": 638,
+  "first_byte": 390,
+  "download": 88
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

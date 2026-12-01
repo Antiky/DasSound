@@ -1,0 +1,37 @@
+{
+ "station": "dir-nightride-fm-horrorsynth-ed9124e",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.nightride.fm/horrorsynth.mp3",
+ "measurement_id": "217EH42KnIIti5vbf00021b6J",
+ "tested_at": "2026-11-30T13:39:46+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "51.81.187.218",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "Radio 019e214d-ab94-7093-b74a-f623b66174a3",
+ "timings_ms": {
+  "total": 1511,
+  "dns": 476,
+  "tcp": 265,
+  "tls": 288,
+  "first_byte": 419,
+  "download": 63
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

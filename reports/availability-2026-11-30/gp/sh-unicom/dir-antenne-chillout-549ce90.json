@@ -1,0 +1,41 @@
+{
+ "station": "dir-antenne-chillout-549ce90",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://s8-webradio.antenne.de/chillout",
+ "measurement_id": "2YArYdP32jyVVOuHU00021b78",
+ "tested_at": "2026-11-30T14:30:39+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "194.97.151.139",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CHILLOUT ANTENNE",
+ "timings_ms": {
+  "total": 2766,
+  "dns": 715,
+  "tcp": 171,
+  "tls": 178,
+  "first_byte": 1531,
+  "download": 171
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

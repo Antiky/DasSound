@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-calm-christmas-f7807f",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:21662/stream",
+ "measurement_id": "294msjU4W9AV0xnEV00021b6U",
+ "tested_at": "2026-11-30T13:50:21+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.101",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALM CHRISTMAS - Sampler",
+ "timings_ms": {
+  "total": 1823,
+  "dns": 73,
+  "tcp": 255,
+  "tls": 583,
+  "first_byte": 365,
+  "download": 547
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

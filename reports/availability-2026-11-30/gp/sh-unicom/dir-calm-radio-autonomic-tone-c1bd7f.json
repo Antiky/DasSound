@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-autonomic-tone-c1bd7f",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:28486/stream",
+ "measurement_id": "2DB9Cq8foSh9Xw3FE00021b5G",
+ "tested_at": "2026-11-30T12:34:55+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.105",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "AUTONOMIC TONE - Sampler",
+ "timings_ms": {
+  "total": 7122,
+  "dns": 1,
+  "tcp": 1456,
+  "tls": 3617,
+  "first_byte": 606,
+  "download": 1442
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

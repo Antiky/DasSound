@@ -1,0 +1,41 @@
+{
+ "station": "dir-pueblo-vista-fm-a55e0ad",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://pueblovista.net/listen/pueblo_vista_fm/standard.mp3",
+ "measurement_id": "2cJntAoM7t9F8WnVk00021b63",
+ "tested_at": "2026-11-30T13:23:33+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "64.227.39.101",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Pueblo Vista FM",
+ "timings_ms": {
+  "total": 2725,
+  "dns": 431,
+  "tcp": 390,
+  "tls": 1141,
+  "first_byte": 386,
+  "download": 377
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

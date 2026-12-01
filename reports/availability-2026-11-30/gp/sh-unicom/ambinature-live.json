@@ -1,0 +1,37 @@
+{
+ "station": "ambinature-live",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://nature-rex.radioca.st/stream",
+ "measurement_id": "2olXpBXpbCtAD8W8O00021b7X",
+ "tested_at": "2026-11-30T14:55:38+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "213.133.97.249",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "Ambi Nature Radio (Sleep, Relaxation & Meditation)",
+ "timings_ms": {
+  "total": 2079,
+  "dns": 1095,
+  "tcp": 155,
+  "tls": 321,
+  "first_byte": 507,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

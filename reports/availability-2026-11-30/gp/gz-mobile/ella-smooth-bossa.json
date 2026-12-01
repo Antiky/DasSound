@@ -1,0 +1,37 @@
+{
+ "station": "ella-smooth-bossa",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://stream.ella-radio.de/ella-smooth-bossa-nova/mp3-192/",
+ "measurement_id": "2Q8pGr5CsNg3su4mB00021b6t",
+ "tested_at": "2026-11-30T14:15:36+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://ella.stream46.radiohost.de/ella-smooth-bossa-nova_mp3-192?upd-meta=1&upd-scheme=https&_art=dD0xNzk2MDE5NjMwJmQ9MWI1ZGY0ZTI5ZDE5ZDU2NWI3MDc",
+ "resolved": "46.224.64.116",
+ "status": 302,
+ "content_type": "text/html",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1165,
+  "dns": 0,
+  "tcp": 215,
+  "tls": 453,
+  "first_byte": 497,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

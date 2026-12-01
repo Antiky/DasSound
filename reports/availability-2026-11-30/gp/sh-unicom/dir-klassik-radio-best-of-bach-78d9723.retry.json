@@ -1,0 +1,37 @@
+{
+ "station": "dir-klassik-radio-best-of-bach-78d9723",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://klassikr.streamabc.net/klassikr-purebach-mp3-192-5022412?sABC=6o0q201n%230%230qp26pnqr02qsrosr98popo030p6o1q9%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1796022298",
+ "measurement_id": "2fRg0AFiY7Uk6GNLT00021b8N",
+ "tested_at": "2026-11-30T15:47:48+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "176.9.29.139",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Best of Bach",
+ "timings_ms": {
+  "total": 638,
+  "dns": 2,
+  "tcp": 178,
+  "tls": 180,
+  "first_byte": 276,
+  "download": 2
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

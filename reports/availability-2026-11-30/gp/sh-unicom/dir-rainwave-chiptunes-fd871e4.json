@@ -1,0 +1,41 @@
+{
+ "station": "dir-rainwave-chiptunes-fd871e4",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://relay.rainwave.cc/chiptune.mp3",
+ "measurement_id": "2c9MFF8Ubz08BgPiw00021b5S",
+ "tested_at": "2026-11-30T12:46:18+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "199.27.180.218",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": "Rainwave Chiptunes",
+ "timings_ms": {
+  "total": 2493,
+  "dns": 519,
+  "tcp": 267,
+  "tls": 239,
+  "first_byte": 679,
+  "download": 789
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

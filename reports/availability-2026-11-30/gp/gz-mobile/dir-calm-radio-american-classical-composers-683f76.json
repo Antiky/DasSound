@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-american-classical-composers-683f76",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:24843/stream",
+ "measurement_id": "2Zm2kfNxOoWjueA7f00021b7g",
+ "tested_at": "2026-11-30T15:04:47+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "AMERICAN CLASSICAL COMPOSERS - Sampler",
+ "timings_ms": {
+  "total": 1356,
+  "dns": 0,
+  "tcp": 232,
+  "tls": 476,
+  "first_byte": 350,
+  "download": 298
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

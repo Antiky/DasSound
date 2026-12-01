@@ -1,0 +1,37 @@
+{
+ "station": "flow-spirits-of-the-wind",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/fc9f8ae3-49ce-4c34-bd11-63e46ed7fdbf.m4a",
+ "measurement_id": "2BxSUoheU1F2SPCJV00021b7F",
+ "tested_at": "2026-11-30T14:37:25+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.210.162",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 726,
+  "dns": 23,
+  "tcp": 239,
+  "tls": 229,
+  "first_byte": 226,
+  "download": 9
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

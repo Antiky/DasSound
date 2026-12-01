@@ -1,0 +1,37 @@
+{
+ "station": "dir-music-radio-sleep-ee29909",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://radio.musicradio.ai/listen/music_radio_sleep/radio.mp3",
+ "measurement_id": "2L8CEMFY22udOkzpc00021b5h",
+ "tested_at": "2026-11-30T13:01:25+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.138.237",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Music Radio Sleep",
+ "timings_ms": {
+  "total": 3534,
+  "dns": 925,
+  "tcp": 398,
+  "tls": 291,
+  "first_byte": 1383,
+  "download": 537
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-coolfm-filmzenek-28eef43",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://mediagw.e-tiger.net/stream/zc01",
+ "measurement_id": "2doWWaL8ZRe2dbEQo00021b79",
+ "tested_at": "2026-11-30T14:31:23+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "193.23.139.18",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "COOLFM Filmzenek",
+ "timings_ms": {
+  "total": 1542,
+  "dns": 319,
+  "tcp": 287,
+  "tls": 607,
+  "first_byte": 328,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "work-office",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://pub0201.101.ru/stream/pro/aac/64/30?",
+ "measurement_id": "2b3AHLio2YDxlu46H00021b6i",
+ "tested_at": "2026-11-30T14:04:35+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "193.232.148.45",
+ "status": 200,
+ "content_type": "audio/aacp",
+ "looks_audio": true,
+ "icy_br": "64",
+ "icy_name": "Radio101",
+ "timings_ms": {
+  "total": 945,
+  "dns": 215,
+  "tcp": 180,
+  "tls": 186,
+  "first_byte": 211,
+  "download": 153
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

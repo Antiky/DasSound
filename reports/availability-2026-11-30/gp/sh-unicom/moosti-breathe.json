@@ -1,0 +1,41 @@
+{
+ "station": "moosti-breathe",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://www.moosti.com/sound/meditation/guided/breathe.ogg",
+ "measurement_id": "2X4veqoNNwFhfVzbM00021b6V",
+ "tested_at": "2026-11-30T13:51:56+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.130.153",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 15000,
+  "dns": 68,
+  "tcp": 230,
+  "tls": 1420,
+  "first_byte": 476,
+  "download": null
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

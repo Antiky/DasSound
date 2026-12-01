@@ -1,0 +1,37 @@
+{
+ "station": "dir-ella-radio-piano-trios-f024144",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ella.stream44.radiohost.de/ella-piano-trios_mp3-192",
+ "measurement_id": "2spKoSBD8KiP6RSwI00021b78",
+ "tested_at": "2026-11-30T14:30:57+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "167.235.179.173",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Piano Trios",
+ "timings_ms": {
+  "total": 1246,
+  "dns": 1,
+  "tcp": 202,
+  "tls": 212,
+  "first_byte": 418,
+  "download": 413
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

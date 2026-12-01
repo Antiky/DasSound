@@ -1,0 +1,37 @@
+{
+ "station": "work-chill",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://radiorecord.hostingradio.ru/chil96.aacp",
+ "measurement_id": "2QVhpfBYmHilfH2Ry00021b6D",
+ "tested_at": "2026-11-30T13:34:01+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "23.111.104.132",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": "Record Chillout",
+ "timings_ms": {
+  "total": 1872,
+  "dns": 3,
+  "tcp": 248,
+  "tls": 1292,
+  "first_byte": 329,
+  "download": 0
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

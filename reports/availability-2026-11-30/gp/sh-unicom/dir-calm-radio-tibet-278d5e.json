@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-tibet-278d5e",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:6528/stream",
+ "measurement_id": "27vU4tQCx6nFkwzYV00021b5m",
+ "tested_at": "2026-11-30T13:06:22+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.103",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Tibet",
+ "timings_ms": {
+  "total": 1499,
+  "dns": 48,
+  "tcp": 307,
+  "tls": 655,
+  "first_byte": 405,
+  "download": 84
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

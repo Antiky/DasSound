@@ -1,0 +1,41 @@
+{
+ "station": "dir-gugak-fm-gugakfm-273e007",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8",
+ "measurement_id": "2sL4I51mlxG1bh2RS00021b6A",
+ "tested_at": "2026-11-30T13:30:05+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "139.150.254.4",
+ "status": 200,
+ "content_type": "application/vnd.apple.mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 991,
+  "dns": 155,
+  "tcp": 150,
+  "tls": 524,
+  "first_byte": 162,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=194854,CODECS=\"mp4a.40.2\"\nchunklist_w1494075182.m3u8\n"
+}

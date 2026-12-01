@@ -1,0 +1,37 @@
+{
+ "station": "dir-ella-radio-cool-jazz-2f9e257",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ella.stream44.radiohost.de/ella-cool-jazz_mp3-192",
+ "measurement_id": "2Nldfva0k87hjJmUN00021b5N",
+ "tested_at": "2026-11-30T12:41:13+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "167.235.179.173",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Cool Jazz",
+ "timings_ms": {
+  "total": 2378,
+  "dns": 1058,
+  "tcp": 168,
+  "tls": 198,
+  "first_byte": 336,
+  "download": 618
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

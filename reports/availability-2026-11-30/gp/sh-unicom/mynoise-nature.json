@@ -1,0 +1,37 @@
+{
+ "station": "mynoise-nature",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://purenature-mynoise.radioca.st/stream",
+ "measurement_id": "2W8mYrc5ObgCIIfUn00021b7b",
+ "tested_at": "2026-11-30T14:59:56+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "88.198.5.134",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "160",
+ "icy_name": "Pure Nature (myNoise Radio)",
+ "timings_ms": {
+  "total": 1746,
+  "dns": 630,
+  "tcp": 159,
+  "tls": 363,
+  "first_byte": 594,
+  "download": 0
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

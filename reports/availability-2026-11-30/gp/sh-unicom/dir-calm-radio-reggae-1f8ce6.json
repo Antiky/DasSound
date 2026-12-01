@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-reggae-1f8ce6",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:18928/stream",
+ "measurement_id": "2HC4DHzIeCswQhsMg00021b5x",
+ "tested_at": "2026-11-30T13:18:01+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Reggae",
+ "timings_ms": {
+  "total": 1665,
+  "dns": 2,
+  "tcp": 341,
+  "tls": 814,
+  "first_byte": 410,
+  "download": 98
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

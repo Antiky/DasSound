@@ -1,0 +1,37 @@
+{
+ "station": "dir-rekt-network-7ea02dc",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.rekt.network/rekt.mp3",
+ "measurement_id": "2MU8IRxotXgAWaHEt00021b6S",
+ "tested_at": "2026-11-30T13:48:46+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "51.89.22.183",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "Radio 019e214d-b610-7008-8b7f-352398693d5d",
+ "timings_ms": {
+  "total": 881,
+  "dns": 305,
+  "tcp": 164,
+  "tls": 188,
+  "first_byte": 182,
+  "download": 42
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

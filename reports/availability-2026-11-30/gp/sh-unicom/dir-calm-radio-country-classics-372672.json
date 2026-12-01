@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-country-classics-372672",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:13528/stream",
+ "measurement_id": "22ls4pUdUV4w2fVZ100021b7o",
+ "tested_at": "2026-11-30T15:12:56+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.105",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Country Classics",
+ "timings_ms": {
+  "total": 2038,
+  "dns": 588,
+  "tcp": 299,
+  "tls": 664,
+  "first_byte": 392,
+  "download": 95
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

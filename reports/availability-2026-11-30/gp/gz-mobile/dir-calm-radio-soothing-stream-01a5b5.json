@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-soothing-stream-01a5b5",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:24277/stream",
+ "measurement_id": "2NsBxqXiW4cQ5Aqcu00021b5y",
+ "tested_at": "2026-11-30T13:18:32+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.105",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "SOOTHING STREAM - SLEEPSCAPES - Sampler - royalty free",
+ "timings_ms": {
+  "total": 1754,
+  "dns": 0,
+  "tcp": 273,
+  "tls": 528,
+  "first_byte": 348,
+  "download": 605
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

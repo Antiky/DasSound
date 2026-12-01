@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-waves-for-sleep-c39c82",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:31285/stream",
+ "measurement_id": "2Pp1f7jFUXE0mNSJT00021b6H",
+ "tested_at": "2026-11-30T13:37:56+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "WAVES FOR SLEEP - Sampler",
+ "timings_ms": {
+  "total": 3122,
+  "dns": 0,
+  "tcp": 246,
+  "tls": 1845,
+  "first_byte": 527,
+  "download": 504
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,35 @@
+{
+ "station": "moosti-forest-cabin-beats",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://www.moosti.com/sound/lofi/forest-cabin-beats.ogg",
+ "measurement_id": "23iV7gQgLNCgQXQJs00021b4v",
+ "tested_at": "2026-11-30T12:13:37+0800",
+ "ok": true,
+ "probe": {
+  "city": null,
+  "asn": null,
+  "network": null,
+  "tags": null
+ },
+ "location": null,
+ "resolved": "104.21.8.190",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 772,
+  "dns": 194,
+  "tcp": 170,
+  "tls": 179,
+  "first_byte": 217,
+  "download": 12
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

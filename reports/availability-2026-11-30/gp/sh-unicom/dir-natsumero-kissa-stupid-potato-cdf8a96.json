@@ -1,0 +1,37 @@
+{
+ "station": "dir-natsumero-kissa-stupid-potato-cdf8a96",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stupidpotato.com/natsumero-kissa/live",
+ "measurement_id": "2ASDZ3VUe2k9fN1S900021b7z",
+ "tested_at": "2026-11-30T15:23:32+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "13.140.243.115",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "懐メロ喫茶 Natsumero Kissa",
+ "timings_ms": {
+  "total": 1481,
+  "dns": 208,
+  "tcp": 241,
+  "tls": 218,
+  "first_byte": 570,
+  "download": 244
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

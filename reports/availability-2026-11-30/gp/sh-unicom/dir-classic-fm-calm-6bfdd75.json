@@ -1,0 +1,41 @@
+{
+ "station": "dir-classic-fm-calm-6bfdd75",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://media-ice.musicradio.com/ClassicFMCalmMP3",
+ "measurement_id": "2X2dUOfnYSlmgBeow00021b7H",
+ "tested_at": "2026-11-30T14:39:39+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "81.20.49.120",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "ClassicFM Calm",
+ "timings_ms": {
+  "total": 905,
+  "dns": 211,
+  "tcp": 172,
+  "tls": 179,
+  "first_byte": 175,
+  "download": 168
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

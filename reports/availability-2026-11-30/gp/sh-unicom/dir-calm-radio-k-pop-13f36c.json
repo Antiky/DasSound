@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-k-pop-13f36c",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:22028/stream",
+ "measurement_id": "2dFzdKcrs8BXTbPLA00021b73",
+ "tested_at": "2026-11-30T14:25:14+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - K Pop",
+ "timings_ms": {
+  "total": 3380,
+  "dns": 505,
+  "tcp": 1296,
+  "tls": 905,
+  "first_byte": 382,
+  "download": 292
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

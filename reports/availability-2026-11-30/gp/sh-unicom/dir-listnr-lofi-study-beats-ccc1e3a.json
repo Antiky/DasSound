@@ -1,0 +1,41 @@
+{
+ "station": "dir-listnr-lofi-study-beats-ccc1e3a",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://sa46.scastream.com.au/live/lo-fi.stream/playlist.m3u8",
+ "measurement_id": "2RUUpoPQmwkzzZX2V00021b71",
+ "tested_at": "2026-11-30T14:23:29+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "66.85.89.171",
+ "status": 200,
+ "content_type": "application/vnd.apple.mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 3365,
+  "dns": 1468,
+  "tcp": 260,
+  "tls": 461,
+  "first_byte": 1176,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\r\n#EXT-X-STREAM-INF:BANDWIDTH=64000,CODECS=\"mp4a.40.5\"\r\nhttps://sa46.scastream.com.au:443/live/lo-fi.stream/playlist.m3u8?listeningSessionID=6ab4da2200697115_5782589_FodaBAeu_NjYuODUuODkuMTcxOjgw_000000e3FxM&downloadSessionID=0\r\n"
+}

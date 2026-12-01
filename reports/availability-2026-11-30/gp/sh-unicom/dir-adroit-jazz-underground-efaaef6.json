@@ -1,0 +1,37 @@
+{
+ "station": "dir-adroit-jazz-underground-efaaef6",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://icecast.walmradio.com:8443/jazz",
+ "measurement_id": "2XuKpiPXN5GMnvfWd00021b5g",
+ "tested_at": "2026-11-30T13:00:43+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "185.231.223.50",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "Adroit Jazz Underground",
+ "timings_ms": {
+  "total": 3045,
+  "dns": 871,
+  "tcp": 332,
+  "tls": 1170,
+  "first_byte": 451,
+  "download": 221
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

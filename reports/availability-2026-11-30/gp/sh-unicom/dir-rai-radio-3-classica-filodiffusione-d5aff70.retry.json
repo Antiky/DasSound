@@ -1,0 +1,41 @@
+{
+ "station": "dir-rai-radio-3-classica-filodiffusione-d5aff70",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S53422322/bTdUFhYMnnra/icecast",
+ "measurement_id": "2ksFyqV2nO3NePPPI00021b8D",
+ "tested_at": "2026-11-30T15:37:38+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "178.248.49.201",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "256",
+ "icy_name": "Radio Classica",
+ "timings_ms": {
+  "total": 911,
+  "dns": 356,
+  "tcp": 174,
+  "tls": 177,
+  "first_byte": 181,
+  "download": 23
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

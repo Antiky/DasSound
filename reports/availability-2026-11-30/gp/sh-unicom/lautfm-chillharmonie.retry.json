@@ -1,0 +1,41 @@
+{
+ "station": "lautfm-chillharmonie",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://chillharmonie.stream.laut.fm/chillharmonie?t302=2026-11-30_07-46-48&uuid=c9de3231-c21d-9a83-1359-30d348dcb5b3",
+ "measurement_id": "2sJNymRlxMNgV7DQU00021b8L",
+ "tested_at": "2026-11-30T15:45:37+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "80.255.8.196",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Chillharmonie",
+ "timings_ms": {
+  "total": 1435,
+  "dns": 611,
+  "tcp": 204,
+  "tls": 211,
+  "first_byte": 409,
+  "download": 0
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

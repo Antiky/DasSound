@@ -1,0 +1,37 @@
+{
+ "station": "france-fipjazz",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "fallback",
+ "via": "direct",
+ "url": "https://icecast.radiofrance.fr/fipjazz-hifi.aac",
+ "measurement_id": "2LjoUrNetOucmxmnO00021b8R",
+ "tested_at": "2026-11-30T15:51:24+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": null,
+ "resolved": "157.240.17.35",
+ "status": null,
+ "content_type": "",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 15000,
+  "dns": 978,
+  "tcp": null,
+  "tls": 0,
+  "first_byte": null,
+  "download": null
+ },
+ "error": "Request timed out while establishing the TCP connection.",
+ "truncated": false,
+ "body_head": ""
+}

@@ -1,0 +1,4666 @@
+[
+ {
+  "id": "lofi-box",
+  "name": "Lofi Box",
+  "description": "Box 家 Lofi 节拍",
+  "before": "UNKNOWN",
+  "after": "GH",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://api.github.com/users/joeyboli",
+    "quote": "name \"Joey\"; location \"Accra, Ghana\"; blog \"https://boxradio.net\"; company \"@RadioPlatform @RadioAPI @ElliePHP @LunchOrbit\"; account created 2018-10-08"
+   },
+   {
+    "source": "https://api.github.com/users/joeyboli/repos",
+    "quote": "own repos: \"boxplayer — BoxPlayer For Box Radio Limited\" (2021-03-27), \"boxradiome\" (2021-11), \"boxradioplayer\" (2022-05), \"boxradioplayer2\" (2022-03), \"RadioAPISDK — Radio API PHP Package\""
+   },
+   {
+    "source": "https://boxradio.net/en/partners and https://boxradio.net/en/download",
+    "quote": "Partners: \"Radio API\" (https://radioapi.me), \"RadioPlatform\", Audicy — the same two companies as joeyboli's GitHub 'company' field; Android app id \"com.boxradio.gh\""
+   }
+  ]
+ },
+ {
+  "id": "lofi-cafe-studying",
+  "name": "Lofi Studying",
+  "description": "无词学习节拍",
+  "before": "UNKNOWN",
+  "after": "TR",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://loficafe.net/_next/static/chunks/3pob2_zmj_s-w.js (site bundle: builder badge)",
+    "quote": "aria-label \"Built by Serkan Durgun — visit portfolio\" -> https://serkandurgun.com?utm_source=loficafe&utm_medium=referral&utm_campaign=loficafe"
+   },
+   {
+    "source": "https://serkandurgun.com/about",
+    "quote": "\"I studied Accounting Information Systems at Bilkent University\" (Ankara, Türkiye) / \"My recent work includes Glympt, a technographic data platform; Lofi Cafe, a live radio and workspace app; and Qrateful, a QR menu app for restaurants.\""
+   },
+   {
+    "source": "https://radio.loficafe.net/api/stations (AzuraCast public API, instance name \"Loficafe\")",
+    "quote": "6 stations; timezone Europe/Istanbul for studying / chilling / gaming / japanese-lofi, UTC for sleeping / working"
+   }
+  ]
+ },
+ {
+  "id": "jazz-box",
+  "name": "Jazz Box",
+  "description": "器乐爵士电台",
+  "before": "UNKNOWN",
+  "after": "GH",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://api.github.com/users/joeyboli",
+    "quote": "name \"Joey\"; location \"Accra, Ghana\"; blog \"https://boxradio.net\"; company \"@RadioPlatform @RadioAPI @ElliePHP @LunchOrbit\"; account created 2018-10-08"
+   },
+   {
+    "source": "https://api.github.com/users/joeyboli/repos",
+    "quote": "own repos: \"boxplayer — BoxPlayer For Box Radio Limited\" (2021-03-27), \"boxradiome\" (2021-11), \"boxradioplayer\" (2022-05), \"boxradioplayer2\" (2022-03), \"RadioAPISDK — Radio API PHP Package\""
+   },
+   {
+    "source": "https://boxradio.net/en/partners and https://boxradio.net/en/download",
+    "quote": "Partners: \"Radio API\" (https://radioapi.me), \"RadioPlatform\", Audicy — the same two companies as joeyboli's GitHub 'company' field; Android app id \"com.boxradio.gh\""
+   }
+  ]
+ },
+ {
+  "id": "chill-wave",
+  "name": "Chill Wave",
+  "description": "Chillwave 合成器",
+  "before": "UNKNOWN",
+  "after": "GH",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://api.github.com/users/joeyboli",
+    "quote": "name \"Joey\"; location \"Accra, Ghana\"; blog \"https://boxradio.net\"; company \"@RadioPlatform @RadioAPI @ElliePHP @LunchOrbit\"; account created 2018-10-08"
+   },
+   {
+    "source": "https://api.github.com/users/joeyboli/repos",
+    "quote": "own repos: \"boxplayer — BoxPlayer For Box Radio Limited\" (2021-03-27), \"boxradiome\" (2021-11), \"boxradioplayer\" (2022-05), \"boxradioplayer2\" (2022-03), \"RadioAPISDK — Radio API PHP Package\""
+   },
+   {
+    "source": "https://boxradio.net/en/partners and https://boxradio.net/en/download",
+    "quote": "Partners: \"Radio API\" (https://radioapi.me), \"RadioPlatform\", Audicy — the same two companies as joeyboli's GitHub 'company' field; Android app id \"com.boxradio.gh\""
+   }
+  ]
+ },
+ {
+  "id": "lofi-cafe-chilling",
+  "name": "Lofi Chilling",
+  "description": "松弛慢拍节拍",
+  "before": "UNKNOWN",
+  "after": "TR",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://loficafe.net/_next/static/chunks/3pob2_zmj_s-w.js (site bundle: builder badge)",
+    "quote": "aria-label \"Built by Serkan Durgun — visit portfolio\" -> https://serkandurgun.com?utm_source=loficafe&utm_medium=referral&utm_campaign=loficafe"
+   },
+   {
+    "source": "https://serkandurgun.com/about",
+    "quote": "\"I studied Accounting Information Systems at Bilkent University\" (Ankara, Türkiye) / \"My recent work includes Glympt, a technographic data platform; Lofi Cafe, a live radio and workspace app; and Qrateful, a QR menu app for restaurants.\""
+   },
+   {
+    "source": "https://radio.loficafe.net/api/stations (AzuraCast public API, instance name \"Loficafe\")",
+    "quote": "6 stations; timezone Europe/Istanbul for studying / chilling / gaming / japanese-lofi, UTC for sleeping / working"
+   }
+  ]
+ },
+ {
+  "id": "paradise",
+  "name": "Paradise",
+  "description": "DJ 混播轻柔盘",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://strapi.radioparadise.com/api/pages?populate=* (CMS content of https://radioparadise.com/about/contact-us)",
+    "quote": "\"Are you really just looking for our address to send us a postcard ... Radio Paradise, 531 3rd Street, Eureka, California 95501 ... We host an open house at our office on the first Saturday of every month\""
+   },
+   {
+    "source": "same API, page /about/rp (About RP)",
+    "quote": "\"Once upon a time —way back in the 20th century — a man named William Goldsmith sat in a modest garage in a town called Paradise, California.\""
+   },
+   {
+    "source": "radio-browser: country/countrycode (de1.api.radio-browser.info, pre-fetched lead)",
+    "quote": "The United States Of America / US, state California (votes 16078; homepage https://radioparadise.com/)"
+   }
+  ]
+ },
+ {
+  "id": "rain-sounds",
+  "name": "Rain Sounds",
+  "description": "绵长雨声雷雨",
+  "before": "UNKNOWN",
+  "after": "GH",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://api.github.com/users/joeyboli",
+    "quote": "name \"Joey\"; location \"Accra, Ghana\"; blog \"https://boxradio.net\"; company \"@RadioPlatform @RadioAPI @ElliePHP @LunchOrbit\"; account created 2018-10-08"
+   },
+   {
+    "source": "https://api.github.com/users/joeyboli/repos",
+    "quote": "own repos: \"boxplayer — BoxPlayer For Box Radio Limited\" (2021-03-27), \"boxradiome\" (2021-11), \"boxradioplayer\" (2022-05), \"boxradioplayer2\" (2022-03), \"RadioAPISDK — Radio API PHP Package\""
+   },
+   {
+    "source": "https://boxradio.net/en/partners and https://boxradio.net/en/download",
+    "quote": "Partners: \"Radio API\" (https://radioapi.me), \"RadioPlatform\", Audicy — the same two companies as joeyboli's GitHub 'company' field; Android app id \"com.boxradio.gh\""
+   }
+  ]
+ },
+ {
+  "id": "lofi-cafe-sleeping",
+  "name": "Lofi Sleeping",
+  "description": "慢速助眠节拍",
+  "before": "UNKNOWN",
+  "after": "TR",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://loficafe.net/_next/static/chunks/3pob2_zmj_s-w.js (site bundle: builder badge)",
+    "quote": "aria-label \"Built by Serkan Durgun — visit portfolio\" -> https://serkandurgun.com?utm_source=loficafe&utm_medium=referral&utm_campaign=loficafe"
+   },
+   {
+    "source": "https://serkandurgun.com/about",
+    "quote": "\"I studied Accounting Information Systems at Bilkent University\" (Ankara, Türkiye) / \"My recent work includes Glympt, a technographic data platform; Lofi Cafe, a live radio and workspace app; and Qrateful, a QR menu app for restaurants.\""
+   },
+   {
+    "source": "https://radio.loficafe.net/api/stations (AzuraCast public API, instance name \"Loficafe\")",
+    "quote": "6 stations; timezone Europe/Istanbul for studying / chilling / gaming / japanese-lofi, UTC for sleeping / working"
+   }
+  ]
+ },
+ {
+  "id": "asp",
+  "name": "ASP",
+  "description": "无节拍助眠氛围",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://ambientsleepingpill.com/about",
+    "quote": "\"From 2005 to 2008, I had a radio show in college on Rutgers' radio WRSU. ... It was not until January 2013 that I finally launched Ambient Sleeping Pill.\" / \"We both make music of our own and run a small record label\" (Andrew J Klimek; Angela as poemme; label Stereoscenic)"
+   },
+   {
+    "source": "https://api.github.com/users/andrewklimek",
+    "quote": "bio \"I run Stereoscenic Records and Ambient Sleeping Pill radio\"; blog https://stereoscenic.com; location field empty"
+   },
+   {
+    "source": "radio-browser search name=ambient sleeping pill (de1.api.radio-browser.info)",
+    "quote": "\"Ambient Sleeping Pill | The United States Of America / US | Ohio | http://ambientsleepingpill.com/ | http://radio.stereoscenic.com/asp-h (votes 55276)\" and \"Ambient Sleeping Pill | 128 kbps mp3 | US | https://radio.stereoscenic.com/asp-s (votes 574)\""
+   }
+  ]
+ },
+ {
+  "id": "jazz-groove",
+  "name": "Jazz Groove",
+  "description": "慵懒律动爵士",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://jazzgroove.org/static/js/main.a5275fe1.js (site bundle, 'Tax-deductible' footnote on the support page)",
+    "quote": "\"JazzGroove.org is a service of the 501(c)(3) non-profit organization, Foundation to Advance Jazz (EIN #81-1511864), therefore your donation is fully tax-deductible in the United States\""
+   },
+   {
+    "source": "radio-browser: country/countrycode (de1.api.radio-browser.info, pre-fetched lead)",
+    "quote": "The United States Of America / US (votes 1182; homepage http://www.jazzgroove.org/)"
+   }
+  ]
+ },
+ {
+  "id": "jazz-smooth",
+  "name": "Jazz Smooth",
+  "description": "萨克斯顺滑爵士",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://www.smoothjazz.com/connect (team bios)",
+    "quote": "\"As an officer and partner at SmoothJazz.com Global, Mr. Ratfield oversees the company's legal department ... is a member of the State Bar of California ... practices private law in Contra Costa County\""
+   },
+   {
+    "source": "https://www.smoothjazz.com/connect (president/founder bio)",
+    "quote": "\"The California radio personality, concert event producer and global music innovator has been on the radio since she was 15 years old, starting her career on John Steinbeck's Cannery Row in Monterey, California in 1979 ... KTWV The Wave in Los Angeles and KKSF in San Francisco.\" (president/founder Sandy Shore)"
+   },
+   {
+    "source": "https://www.smoothjazz.com/ (footer) + /privacy",
+    "quote": "\"©1995-2026 All Rights Reserved SmoothJazz.com Global\" — no postal address on the site; smoothjazz.cdnstream1.com is a CDN host (not evidence)"
+   }
+  ]
+ },
+ {
+  "id": "rap",
+  "name": "Rap Beats",
+  "description": "英文说唱节拍",
+  "before": "UNKNOWN",
+  "after": "GH",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://api.github.com/users/joeyboli",
+    "quote": "name \"Joey\"; location \"Accra, Ghana\"; blog \"https://boxradio.net\"; company \"@RadioPlatform @RadioAPI @ElliePHP @LunchOrbit\"; account created 2018-10-08"
+   },
+   {
+    "source": "https://api.github.com/users/joeyboli/repos",
+    "quote": "own repos: \"boxplayer — BoxPlayer For Box Radio Limited\" (2021-03-27), \"boxradiome\" (2021-11), \"boxradioplayer\" (2022-05), \"boxradioplayer2\" (2022-03), \"RadioAPISDK — Radio API PHP Package\""
+   },
+   {
+    "source": "https://boxradio.net/en/partners and https://boxradio.net/en/download",
+    "quote": "Partners: \"Radio API\" (https://radioapi.me), \"RadioPlatform\", Audicy — the same two companies as joeyboli's GitHub 'company' field; Android app id \"com.boxradio.gh\""
+   }
+  ]
+ },
+ {
+  "id": "lofi-cafe-gaming",
+  "name": "Lofi Gaming",
+  "description": "游戏区低保真节拍",
+  "before": "UNKNOWN",
+  "after": "TR",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://loficafe.net/_next/static/chunks/3pob2_zmj_s-w.js (site bundle: builder badge)",
+    "quote": "aria-label \"Built by Serkan Durgun — visit portfolio\" -> https://serkandurgun.com?utm_source=loficafe&utm_medium=referral&utm_campaign=loficafe"
+   },
+   {
+    "source": "https://serkandurgun.com/about",
+    "quote": "\"I studied Accounting Information Systems at Bilkent University\" (Ankara, Türkiye) / \"My recent work includes Glympt, a technographic data platform; Lofi Cafe, a live radio and workspace app; and Qrateful, a QR menu app for restaurants.\""
+   },
+   {
+    "source": "https://radio.loficafe.net/api/stations (AzuraCast public API, instance name \"Loficafe\")",
+    "quote": "6 stations; timezone Europe/Istanbul for studying / chilling / gaming / japanese-lofi, UTC for sleeping / working"
+   }
+  ]
+ },
+ {
+  "id": "work-nature",
+  "name": "自然之声",
+  "description": "鸟鸣雨声溪流",
+  "before": "UNKNOWN",
+  "after": "RU",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Music for Work 转播的俄罗斯电台（AMG / Monte Carlo / 101.ru / MyRadio24 俄文台）"
+   }
+  ]
+ },
+ {
+  "id": "work-nights",
+  "name": "Monte Carlo Nights",
+  "description": "夜间都市酒廊",
+  "before": "UNKNOWN",
+  "after": "RU",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Music for Work 转播的俄罗斯电台（AMG / Monte Carlo / 101.ru / MyRadio24 俄文台）"
+   }
+  ]
+ },
+ {
+  "id": "work-office",
+  "name": "Office Lounge",
+  "description": "职场轻酒廊",
+  "before": "UNKNOWN",
+  "after": "RU",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Music for Work 转播的俄罗斯电台（AMG / Monte Carlo / 101.ru / MyRadio24 俄文台）"
+   }
+  ]
+ },
+ {
+  "id": "work-travel",
+  "name": "旅行电台",
+  "description": "环球旅行轻音乐",
+  "before": "UNKNOWN",
+  "after": "WORLD",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "世界音乐与氛围音景"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-lofi-hip-hop",
+  "name": "LoFi Hip Hop",
+  "description": "经典嘻哈拍",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-chillhop",
+  "name": "Chillhop",
+  "description": "爵士嘻哈节拍",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-jazzhop",
+  "name": "Jazzhop",
+  "description": "钢琴与黑胶",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-study-beats",
+  "name": "Study Beats",
+  "description": "平稳学习节奏",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-reading-lofi",
+  "name": "Reading Lofi",
+  "description": "书页旁轻音乐",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-sleep-lofi",
+  "name": "Sleep Lofi",
+  "description": "柔软入睡节奏",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-relax-lofi",
+  "name": "Relax Lofi",
+  "description": "放松低保真",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-piano-lofi",
+  "name": "Piano Lofi",
+  "description": "轻柔独奏钢琴",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-rainy-lofi",
+  "name": "Rainy Lofi",
+  "description": "雨天伴奏",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-night-lofi",
+  "name": "Night Lofi",
+  "description": "深夜慢拍",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-cozy-lofi",
+  "name": "Cozy Lofi",
+  "description": "温暖居家氛围",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-sad-lofi",
+  "name": "Sad Lofi",
+  "description": "细腻忧郁旋律",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-morning-lofi",
+  "name": "Morning Lofi",
+  "description": "清晨轻快节拍",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-focus-lofi",
+  "name": "Focus Lofi",
+  "description": "无词专注节拍",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-meditation-lofi",
+  "name": "Meditation Lofi",
+  "description": "冥想轻氛围",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-vaporwave-lofi",
+  "name": "Vaporwave Lofi",
+  "description": "蒸汽波合成器",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-oldschool-lofi",
+  "name": "Old School Lofi",
+  "description": "复古黑胶嘻哈",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-coffee-lofi",
+  "name": "Coffee Lofi",
+  "description": "咖啡店轻爵士",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-work-lofi",
+  "name": "Work Lofi",
+  "description": "工作深度节拍",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-gaming-lofi",
+  "name": "Gaming Lofi",
+  "description": "游戏背景节拍",
+  "before": "UNKNOWN",
+  "after": "JP",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道站内曲目单 / 页面",
+    "quote": "曲目单约 2/3 为任天堂/世嘉/史克威尔游戏主题曲 lofi 版，封面日文"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-dream-lofi",
+  "name": "Dream Lofi",
+  "description": "空灵梦境节拍",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-synthwave",
+  "name": "Synthwave",
+  "description": "霓虹复古电子",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-winter-lofi",
+  "name": "Winter Lofi",
+  "description": "雪天安静器乐",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-christmas-lofi",
+  "name": "Christmas LoFi",
+  "description": "圣诞暖调爵士",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "lofi24-newyear-lofi",
+  "name": "New Year LoFi",
+  "description": "新年温暖节奏",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://lofiradio24.com/about ; https://lofiradio24.com/contacts (fetched 2026-12-01 via HK proxy)",
+    "quote": "\"LoFiRadio24 is a small independent project, and your message goes straight to the people who build the stations.\" ... \"There is no separate app or social media account – email is the only channel.\" mailto contact@lofiradio24.com; footer \"Copyright © 2026 lofiradio24 All rights reserved\" – no person, company, address or country anywhere"
+   },
+   {
+    "source": "https://lofiradio24.com/privacy-policy (Last updated: April 28, 2026) ; /terms-and-conditions ; /cookies-policy ; /dmca-disclaimer",
+    "quote": "\"The site may rely on hosting, analytics, media streaming, and other technical providers.\" – no legal entity, governing law, jurisdiction or provider named on any of the four legal pages"
+   }
+  ]
+ },
+ {
+  "id": "flow-chill-lo-fi-beats",
+  "name": "Chill Lo-fi Beats",
+  "description": "轻柔低保真嘻哈",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-lo-fi-lounge",
+  "name": "Lo-fi Lounge",
+  "description": "慵懒客厅节拍",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-jazz-whispers",
+  "name": "Jazz Whispers",
+  "description": "柔和原声爵士",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-chill-synth-grooves",
+  "name": "Chill Synth Grooves",
+  "description": "松弛合成器节拍",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-rainy-city-jazz",
+  "name": "Rainy City Jazz",
+  "description": "雨夜城市爵士",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-cinematic-piano-sessions",
+  "name": "Cinematic Piano Sessions",
+  "description": "电影感钢琴",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-cosmic-pulse",
+  "name": "Cosmic Pulse",
+  "description": "太空低保真",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-vintage-lo-fi-tapes",
+  "name": "Vintage Lo-fi Tapes",
+  "description": "复古磁带嘻哈",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-sweet-dreams",
+  "name": "Sweet Dreams",
+  "description": "轻柔梦乡氛围",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-deep-sea-sleep",
+  "name": "Deep Sea Sleep",
+  "description": "深海入睡氛围",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-downtempo-lounge",
+  "name": "Downtempo Lounge",
+  "description": "慢拍爵士",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-organic-house",
+  "name": "Organic House",
+  "description": "轻盈有机浩室",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-spirits-of-the-wind",
+  "name": "Spirits of the Wind",
+  "description": "自然长笛",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-indie-meadow",
+  "name": "Indie Meadow",
+  "description": "梦幻独立吉他",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-calm-within",
+  "name": "Calm Within",
+  "description": "瑜伽冥想轻音乐",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-signal-drift",
+  "name": "Signal Drift",
+  "description": "电影感氛围电子",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-bass-ignition",
+  "name": "Bass Ignition",
+  "description": "强拍电子舞曲",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-pianissimo",
+  "name": "Pianissimo",
+  "description": "安静氛围钢琴",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-solo-guitar-daydreams",
+  "name": "Solo Guitar Daydreams",
+  "description": "原声吉他独奏",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-arcade-love-2",
+  "name": "Pixel Arcade",
+  "description": "像素街机节拍",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-grand-symphony",
+  "name": "Grand Symphony",
+  "description": "古典交响乐",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-orchestra-of-fire",
+  "name": "Orchestra of Fire",
+  "description": "热烈重金属",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-haunted-soul",
+  "name": "Haunted Soul",
+  "description": "暗调新灵魂乐",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-grit-groove",
+  "name": "Grit & Groove",
+  "description": "放克与陷阱节拍",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-velvet-jazz-session",
+  "name": "Velvet Jazz Session",
+  "description": "丝绒爵士四重奏",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-celestial-flow",
+  "name": "Celestial Flow",
+  "description": "静谧空灵音景",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-electric-stringscape",
+  "name": "Electric Stringscape",
+  "description": "氛围电吉他",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-study-in-noire",
+  "name": "Study in Noire",
+  "description": "暗调新古典",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-acoustic-breeze",
+  "name": "Acoustic Breeze",
+  "description": "轻盈独立民谣",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-brasshopper",
+  "name": "Brasshopper",
+  "description": "电子爵士嘻哈",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-epic-cinematic-soundtracks",
+  "name": "Epic Cinematic Soundtracks",
+  "description": "史诗电影配乐",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-improvised-piano-solitude",
+  "name": "Improvised Piano Solitude",
+  "description": "即兴爵士钢琴",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-mellow-pop-strings",
+  "name": "Mellow Pop Strings",
+  "description": "原声流行吉他",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-aero-dreams",
+  "name": "Aero Dreams",
+  "description": "轻电办公配乐",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-acoustic-memories",
+  "name": "Acoustic Memories",
+  "description": "怀旧原声吉他",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-arcade-love",
+  "name": "Arcade Love",
+  "description": "复古游戏节拍",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "FlowTunes — Mitch Crowe（加拿大 BC 省；应用内 About：\"Made in Canada by Mitch Crowe\"）"
+   }
+  ]
+ },
+ {
+  "id": "flow-bolly-beats",
+  "name": "Bolly Beats",
+  "description": "宝莱坞律动",
+  "before": "UNKNOWN",
+  "after": "IN",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "印度曲种/主题：宝莱坞"
+   }
+  ]
+ },
+ {
+  "id": "flow-heartland-harmonies",
+  "name": "Heartland Harmonies",
+  "description": "乡村民谣",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "FlowTunes 副标题 \"Country folk\"（美国乡村民谣）"
+   }
+  ]
+ },
+ {
+  "id": "nts-poolside",
+  "name": "Poolside",
+  "description": "海边慢拍",
+  "before": "GB",
+  "after": "MEDITERRANEAN",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "巴利阿里舞曲（Ibiza）"
+   }
+  ]
+ },
+ {
+  "id": "nts-island-time",
+  "name": "Island Time",
+  "description": "雷鬼与回响",
+  "before": "GB",
+  "after": "JM",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "单一国籍曲种：雷鬼"
+   }
+  ]
+ },
+ {
+  "id": "nts-otaku",
+  "name": "Otaku",
+  "description": "动画游戏原声",
+  "before": "GB",
+  "after": "JP",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "Otaku / 动画游戏原声（日本主题）"
+   }
+  ]
+ },
+ {
+  "id": "emergent-stream",
+  "name": "Emergent Lo-fi Hip Hop",
+  "description": "整点简讯 Lo-fi 嘻哈",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Emergent.FM — Red Sovereign LLC（美国北卡罗来纳；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "emergent-chillhop",
+  "name": "Emergent Chillhop",
+  "description": "整点简讯 Chillhop",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Emergent.FM — Red Sovereign LLC（美国北卡罗来纳；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "emergent-chillstep",
+  "name": "Emergent Chillstep",
+  "description": "整点简讯 Chillstep",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Emergent.FM — Red Sovereign LLC（美国北卡罗来纳；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "emergent-ambient",
+  "name": "Emergent Ambient",
+  "description": "整点简讯氛围电子",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Emergent.FM — Red Sovereign LLC（美国北卡罗来纳；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "emergent-piano",
+  "name": "Emergent Piano",
+  "description": "整点简讯新古典钢琴",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Emergent.FM — Red Sovereign LLC（美国北卡罗来纳；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "france-francemusiqueocoramonde",
+  "name": "Ocora Monde",
+  "description": "世界传统音乐台",
+  "before": "FR",
+  "after": "WORLD",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "Ocora 世界传统音乐"
+   }
+  ]
+ },
+ {
+  "id": "loficafe-working",
+  "name": "Lofi Working",
+  "description": "办公低保真",
+  "before": "UNKNOWN",
+  "after": "TR",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Lofi Cafe — Serkan Durgun（土耳其；Bilkent 大学）"
+   }
+  ]
+ },
+ {
+  "id": "positivity-sleepclassical",
+  "name": "Sleep Classical",
+  "description": "古典助眠",
+  "before": "UNKNOWN",
+  "after": "AE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Positivity Radio — Aroha Ltd（阿联酋迪拜；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "positivity-sleeprelax",
+  "name": "Sleep Relax",
+  "description": "放松助眠",
+  "before": "UNKNOWN",
+  "after": "AE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Positivity Radio — Aroha Ltd（阿联酋迪拜；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "positivity-sleeptones",
+  "name": "Sleep Tones",
+  "description": "助眠音色",
+  "before": "UNKNOWN",
+  "after": "AE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Positivity Radio — Aroha Ltd（阿联酋迪拜；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "positivity-posisleepy",
+  "name": "Positively Sleepy",
+  "description": "安眠电台",
+  "before": "UNKNOWN",
+  "after": "AE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Positivity Radio — Aroha Ltd（阿联酋迪拜；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "positivity-sleepkids",
+  "name": "Sleep Kids",
+  "description": "儿童助眠",
+  "before": "UNKNOWN",
+  "after": "AE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Positivity Radio — Aroha Ltd（阿联酋迪拜；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "positivity-maxrichter",
+  "name": "Sleep Max Richter",
+  "description": "里希特助眠",
+  "before": "UNKNOWN",
+  "after": "GB",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "见 stationsByRegion"
+   }
+  ]
+ },
+ {
+  "id": "cliamp-lofi",
+  "name": "CLIAMP Lofi Hip Hop",
+  "description": "终端玩家 Lofi 台",
+  "before": "UNKNOWN",
+  "after": "NO",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "cliamp — White Rose / Bjarne Øverli（挪威奥斯陆）"
+   }
+  ]
+ },
+ {
+  "id": "isekoi-ambient",
+  "name": "ISEKOI Ambient",
+  "description": "宇宙氛围电台",
+  "before": "UNKNOWN",
+  "after": "FR",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://shop.isekoi.com/informations-legales/ (legal notice of the ISEKOI shop)",
+    "quote": "Dénomination : Constellation du Renard (association loi 1901), exploitant la marque ISEKOI ... Siège social : 12 bis rue des Bouchers, 59800 Lille, France ... SIREN : 909 600 306 ... Directeur de la publication Monsieur Hugo Montels, en qualité de président de l'association. ... La Boutique est auto-hébergée sur l'infrastructure technique propre de l'éditeur, située en France."
+   },
+   {
+    "source": "https://isekoi-radio.com/about/ (channel list; the in-scope stream is the 'Non-Stop Ambient' feed)",
+    "quote": "47-Ursae-Majoris-b (Non-Stop Ambient): ... • FLAC: https://public.isekoi-radio.com/listen/ambient/ambientradio.flac"
+   },
+   {
+    "source": "https://isekoi.com/events/ (footer; brand bundles label, radio, shop)",
+    "quote": "ISEKOI © 2026 | Records / Radio / Events / Visuals"
+   }
+  ]
+ },
+ {
+  "id": "ambinature-live",
+  "name": "Ambi Nature",
+  "description": "自然声电台",
+  "before": "UNKNOWN",
+  "after": "CH",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://www.starsoverfoy.com/who-is-stars-over-foy/ (producer of the label's CDs; same webmaster/photographer credits as the station site)",
+    "quote": "Stars Over Foy was founded in 2015 to create relaxation, meditation and sleep music for the audio CD series World of Ambient by Swiss based radio station Planet Ambi HD Radio ."
+   },
+   {
+    "source": "https://www.ambinatureradio.com/about/ (ambinature.xyz/about/ redirects here)",
+    "quote": "A Planet Ambi station ... Planet Ambi is a music label and 24/7 non stop online listener-supported radio station with the focus on relaxing ambient music. ... Ambi Nature Radio (Sleep, Relaxation & Meditation) is a station with the focus on providing natural relaxation sounds. ... © 2015 - 2021 - Ambi Nature Radio - Ambitainment Productions."
+   },
+   {
+    "source": "https://www.starsoverfoy.com/who-is-stars-over-foy/",
+    "quote": "Stars Over Foy is a Dutch Ambient music producer with Australian descent."
+   }
+  ]
+ },
+ {
+  "id": "181fm-chilled",
+  "name": "181.FM Chilled Out",
+  "description": "慵懒人声慢拍",
+  "before": "US",
+  "after": "GB",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "慢拍电子与 Trip-hop 人声曲（Massive Attack、Morcheeba）"
+   }
+  ]
+ },
+ {
+  "id": "musicradio-lofi",
+  "name": "Music Radio Lo-Fi",
+  "description": "AI 低保真节拍",
+  "before": "UNKNOWN",
+  "after": "FR",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Music Radio — AKINAÏ EURL（法国 Isère；mentions légales）"
+   }
+  ]
+ },
+ {
+  "id": "musicradio-chillout",
+  "name": "Music Radio Chillout",
+  "description": "AI 慢速氛围曲",
+  "before": "UNKNOWN",
+  "after": "FR",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Music Radio — AKINAÏ EURL（法国 Isère；mentions légales）"
+   }
+  ]
+ },
+ {
+  "id": "symphoniya-wave",
+  "name": "Symphoniya Wave",
+  "description": "交响冥想台",
+  "before": "UNKNOWN",
+  "after": "CH",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://symphoniya.com/en/wave/",
+    "quote": "Symphoniya Wave is the radio station of Symphoniya, a Swiss cultural association founded by composer Yves Ruhlmann."
+   },
+   {
+    "source": "https://symphoniya.com/en/wave/ (press block)",
+    "quote": "City Les Charbonnières (Vallée de Joux), Switzerland ... Language French ... Publisher Symphoniya, a Swiss cultural association"
+   },
+   {
+    "source": "https://symphoniya.com/en/wave/ (footer)",
+    "quote": "Symphoniya — Cultural association · Route de Mouthe 18B, 1343 Les Charbonnières, Switzerland"
+   }
+  ]
+ },
+ {
+  "id": "nature-sleep-sleep",
+  "name": "Nature Radio Sleep",
+  "description": "自然助眠台",
+  "before": "UNKNOWN",
+  "after": "IT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://az1.mediacp.eu/api/nowplaying/natureradiosleep (the operator's own AzuraCast station profile)",
+    "quote": "'name': 'Nature Radio Sleep', 'url': 'https://natureradiosleep.weebly.com/', 'timezone': 'Europe/Rome'"
+   },
+   {
+    "source": "radio-browser lead pre-fetched in scope file (community-maintained)",
+    "quote": "NATURE RADIO SLEEP | Italy / IT | language english,italian | votes 491"
+   }
+  ]
+ },
+ {
+  "id": "ambientfm-live",
+  "name": "ambient.fm",
+  "description": "氛围电台",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://ambient.fm/ (head)",
+    "quote": "<html lang=\"en\"> <meta name=\"description\" content=\"Ambient music broadcasting from the High Desert\">"
+   },
+   {
+    "source": "https://ambient.fm/ (lead paragraph)",
+    "quote": "Ambient.FM: A Sonic Journey through the Nevada Desert"
+   },
+   {
+    "source": "https://ambient.fm/ (privacy notice)",
+    "quote": "This station is required to make ... FCC public inspection file: https://publicfiles.fcc.gov/fm-profile/krxx"
+   }
+  ]
+ },
+ {
+  "id": "moosti-analog-memories",
+  "name": "Analog Memories",
+  "description": "磁带怀旧氛围节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-autumn-reading",
+  "name": "Autumn Reading",
+  "description": "秋日阅读节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-cloudy-afternoon",
+  "name": "Cloudy Afternoon",
+  "description": "阴天午后氛围节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-deep-focus-library",
+  "name": "Deep Focus Library",
+  "description": "图书馆专注节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-dream-journal",
+  "name": "Dream Journal",
+  "description": "梦境日记氛围节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-exam-preparation",
+  "name": "Exam Preparation",
+  "description": "备考专注节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-forest-cabin-beats",
+  "name": "Forest Cabin Beats",
+  "description": "森林小屋节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-late-night-coding",
+  "name": "Late Night Coding",
+  "description": "深夜编程低保真",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-midnight-coffee-shop",
+  "name": "Midnight Coffee Shop",
+  "description": "午夜咖啡馆节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-moonlit-bedroom",
+  "name": "Moonlit Bedroom",
+  "description": "月光卧室氛围节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-ocean-view-desk",
+  "name": "Ocean View Desk",
+  "description": "看海书桌节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-old-bookstore",
+  "name": "Old Bookstore",
+  "description": "旧书店阅读伴奏",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-peaceful-workspace",
+  "name": "Peaceful Workspace",
+  "description": "安静工位节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-quiet-train-ride",
+  "name": "Quiet Train Ride",
+  "description": "静谧列车氛围节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-rainy-window-study",
+  "name": "Rainy Window Study",
+  "description": "雨窗自习节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-slow-morning-routine",
+  "name": "Slow Morning Routine",
+  "description": "慢节奏清晨伴奏",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-sunday-morning",
+  "name": "Sunday Morning",
+  "description": "周日早晨伴奏",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-sunset-rooftop",
+  "name": "Sunset Rooftop",
+  "description": "屋顶落日氛围节拍",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-tokyo-night-walk",
+  "name": "Tokyo Night Walk",
+  "description": "东京夜游氛围节拍",
+  "before": "UNKNOWN",
+  "after": "JP",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "频道以东京夜游为主题"
+   }
+  ]
+ },
+ {
+  "id": "moosti-winter-homework",
+  "name": "Winter Homework",
+  "description": "冬日作业伴奏",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-anxiety",
+  "name": "Anxiety",
+  "description": "缓解焦虑冥想",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-awakening",
+  "name": "Awakening",
+  "description": "清醒冥想引导",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-be-grateful",
+  "name": "Be Grateful",
+  "description": "感恩励志独白",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-breathe",
+  "name": "Breathe",
+  "description": "呼吸练习引导",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-dont-quit",
+  "name": "Dont Quit",
+  "description": "坚持到底励志独白",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-last-day",
+  "name": "Last Day",
+  "description": "最后一天励志独白",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-overcoming-problems",
+  "name": "Overcoming Problems",
+  "description": "克服困难励志独白",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-relaxing",
+  "name": "Relaxing",
+  "description": "身心放松引导",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-self-love",
+  "name": "Self Love",
+  "description": "自我关怀冥想",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-sleep",
+  "name": "Sleep",
+  "description": "睡前冥想引导",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-stop-excuses",
+  "name": "Stop Excuses",
+  "description": "停止借口励志独白",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-stress",
+  "name": "Stress",
+  "description": "减压冥想引导",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-work",
+  "name": "Work",
+  "description": "工作主题冥想引导",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-deep",
+  "name": "Deep",
+  "description": "低沉持续长音",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-frequency",
+  "name": "Frequency",
+  "description": "单一频率持续音",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-highway",
+  "name": "Highway",
+  "description": "公路环境声",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-lightrain",
+  "name": "LightRain",
+  "description": "轻柔小雨环境声",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-noise",
+  "name": "Noise",
+  "description": "连续背景噪声",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-oceanwaves",
+  "name": "OceanWaves",
+  "description": "循环海浪声",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "moosti-rain",
+  "name": "Rain",
+  "description": "持续雨声",
+  "before": "UNKNOWN",
+  "after": "PT",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Moosti — Erick Jung（葡萄牙 Porto；GitHub 位置 + 时区）"
+   }
+  ]
+ },
+ {
+  "id": "lofifm-main",
+  "name": "Lofi FM",
+  "description": "梦幻低保真",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "https://lofi.fm/ (every outbound link on the page is *.purrplecat.com)",
+    "quote": "💜 All Music By Purrple Cat 💜"
+   },
+   {
+    "source": "https://musicbrainz.org/ws/2/artist/553d1b5f-7cb6-4df7-8a69-e78b4bc4f7a5?fmt=json (MBID cited in https://purrplecat.com/llms.txt)",
+    "quote": "name: Purrple Cat | type: Person | country: US | area: Los Angeles"
+   }
+  ]
+ },
+ {
+  "id": "lofiai-daily-station-2026-07-10",
+  "name": "Clouds leaning on rooftops",
+  "description": "Lo-fi 慢拍精选",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "https://rdap.org/domain/lofi.ai (registry Identity Digital; registrar Cloudflare) — registrant vcard adr",
+    "quote": "[\"\", \"\", [\"DATA REDACTED\", \"\", \"\"], \"DATA REDACTED\", \"CA\", \"DATA REDACTED\", \"\"]"
+   },
+   {
+    "source": "https://rdap.org/domain/x.ai (format comparison, same registry) — registrant vcard adr",
+    "quote": "[\"\", \"\", [\"3450 Sacramento Street\", \"Suite 405\", \"\"], \"San Francisco\", \"CA\", \"94118\", \"\"]"
+   },
+   {
+    "source": "https://rdap.org/domain/mistral.ai (format comparison, same registrar) — registrant vcard adr",
+    "quote": "[\"\", \"\", [\"DATA REDACTED\", \"\", \"\"], \"DATA REDACTED\", \"DATA REDACTED\", \"DATA REDACTED\", \"\"]"
+   }
+  ]
+ },
+ {
+  "id": "dinamo-discotheque",
+  "name": "Dinamo Discotheque",
+  "description": "复古迪斯科",
+  "before": "TR",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "以纽约七十年代舞厅传统为线索的迪斯科"
+   }
+  ]
+ },
+ {
+  "id": "dinamo-fluent",
+  "name": "Dinamo Fluent",
+  "description": "流畅鼓打贝斯",
+  "before": "TR",
+  "after": "GB",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "Liquid Funk 与 Drum & Bass（英国曲种）"
+   }
+  ]
+ },
+ {
+  "id": "ucla-mandarin-1",
+  "name": "身体扫描 · 普通话",
+  "description": "身体扫描短练习",
+  "before": "US",
+  "after": "CN",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "语言/民族乐器：普通话"
+   }
+  ]
+ },
+ {
+  "id": "ucla-mandarin-2",
+  "name": "呼吸、声音与身体 · 普通话",
+  "description": "十二分钟正念引导",
+  "before": "US",
+  "after": "CN",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "语言/民族乐器：普通话"
+   }
+  ]
+ },
+ {
+  "id": "ucla-mandarin-3",
+  "name": "呼吸冥想 · 普通话",
+  "description": "五分钟呼吸冥想",
+  "before": "US",
+  "after": "CN",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "语言/民族乐器：普通话"
+   }
+  ]
+ },
+ {
+  "id": "ucla-mandarin-4",
+  "name": "完整冥想练习 · 普通话",
+  "description": "完整冥想教程音轨",
+  "before": "US",
+  "after": "CN",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "语言/民族乐器：普通话"
+   }
+  ]
+ },
+ {
+  "id": "ucla-mandarin-5",
+  "name": "慈心冥想 · 普通话",
+  "description": "慈心培育冥想",
+  "before": "US",
+  "after": "CN",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "语言/民族乐器：普通话"
+   }
+  ]
+ },
+ {
+  "id": "ucla-mandarin-6",
+  "name": "与困难相处 · 普通话",
+  "description": "困难情绪冥想",
+  "before": "US",
+  "after": "CN",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "语言/民族乐器：普通话"
+   }
+  ]
+ },
+ {
+  "id": "ucla-cantonese",
+  "name": "粤语冥想",
+  "description": "六段粤语正念引导",
+  "before": "US",
+  "after": "HK",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "粤语冥想引导"
+   }
+  ]
+ },
+ {
+  "id": "positivity-uplifting",
+  "name": "Positively Uplifting",
+  "description": "振作电台",
+  "before": "UNKNOWN",
+  "after": "AE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Positivity Radio — Aroha Ltd（阿联酋迪拜；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "musicradio-zen",
+  "name": "Music Radio Zen",
+  "description": "AI 禅意静音景",
+  "before": "UNKNOWN",
+  "after": "FR",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Music Radio — AKINAÏ EURL（法国 Isère；mentions légales）"
+   }
+  ]
+ },
+ {
+  "id": "lautfm-ayurveda-lounge",
+  "name": "Ayurveda Lounge",
+  "description": "阿育吠陀养生乐",
+  "before": "DE",
+  "after": "IN",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "阿育吠陀（印度）主题养生乐"
+   }
+  ]
+ },
+ {
+  "id": "mantraradio-live",
+  "name": "Mantra Radio",
+  "description": "曼特拉电台",
+  "before": "UNKNOWN",
+  "after": "IN",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "印度曲种/主题：Mantra"
+   }
+  ]
+ },
+ {
+  "id": "dir-kalizo-radio-lo-fi-ex-chillofi-radio-8f9e6a5",
+  "name": "Kalizo Radio Lo-fi (ex Chillofi Radio)",
+  "description": "无歌法语区 Lofi",
+  "before": "UNKNOWN",
+  "after": "FR",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://www.kalizoradio.com/mentions-legales/",
+    "quote": "Le site Kalizo Radio est édité par Dezodev , à titre non professionnel. ... Conformément à l'article 6-III de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, l'éditeur étant une personne physique agissant à titre non professionnel, son identité et son adresse ne sont pas rendues publiques."
+   },
+   {
+    "source": "https://www.kalizoradio.com/mentions-legales/ (Droit applicable)",
+    "quote": "Les présentes mentions légales sont soumises au droit français."
+   },
+   {
+    "source": "https://www.kalizoradio.com/radio/lofi/ (chillofi-radio.dez.ovh redirects here)",
+    "quote": "<html lang=\"fr\"> ... Chillofi Radio devient Kalizo Radio Lo-fi : même radio, nouveau nom. ... © 2026 Kalizo Radio - Tous droits réservés. Site et radios par Dezodev ."
+   }
+  ]
+ },
+ {
+  "id": "dir-il-camillofono-celodex-radio-a2c901d",
+  "name": "Il Camillofono (Celodex Radio)",
+  "description": "卡米洛风琴台",
+  "before": "UNKNOWN",
+  "after": "IT",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://radio.celodex.com/ (head + page header, three stacked lines + channel card)",
+    "quote": "<html lang=\"it\"> ... CELODEX RADIO / ITALY / ON AIR 24/7 ... Il Camillofono — Musica soft senza interruzioni — ambient, piano, lofi, jazz"
+   },
+   {
+    "source": "https://radio.celodex.com/ (footer)",
+    "quote": "© 2026 Celodex Radio, managed by Ciccio"
+   },
+   {
+    "source": "https://radio.celodex.com/privacy",
+    "quote": "Celodex Radio (\"l'App\") è un'app di streaming radio sviluppata da Celodex. ... I messaggi vengono inoltrati alla casella della radio tramite il servizio email Aruba;"
+   }
+  ]
+ },
+ {
+  "id": "dir-nolife-radio-debcd9b",
+  "name": "NoLife-Radio",
+  "description": "电玩原声电台",
+  "before": "UNKNOWN",
+  "after": "FR",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "radio-browser: stations/search?name=nolife",
+    "quote": "NoLife-Radio — country: France / FR (votes 66, homepage https://nolife-radio.com/); a second record lists 'The United States Of America' / US (votes 5)"
+   },
+   {
+    "source": "https://nolife-radio.com/ (fetched)",
+    "quote": "What the hell is NoLife-radio? An independent web-radio dedicated to all the lovers of videogames music from the early days till now. The radio playlist is simply shuffled between single tracks selected by DJ Cookie, foukevin, Dowseman, Syl and perin03. Special thanks to serial for code, tools and admin. Website design by perin03 and Syl."
+   },
+   {
+    "source": "https://nolife-radio.com/ (fetched, markup/links)",
+    "quote": "<html xml:lang=\"en\">; links to https://www.google.fr/search?q=, http://etienneperin.com/games/kungfu, http://yullaby.com/?page=magnetis, http://www.otakus-store.com, IRC #noliferadio on irc.rizon.net, https://twitter.com/noliferadio; 'Legal information' paragraph about author's rights — no address, imprint or country anywhere"
+   }
+  ]
+ },
+ {
+  "id": "dir-nightride-fm-chillsynth-3565d63",
+  "name": "Nightride FM - Chillsynth",
+  "description": "舒缓合成器浪潮",
+  "before": "UNKNOWN",
+  "after": "AU",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Nightride FM — 官方 GitHub 组织 nightridefm（澳大利亚；提交时区 +1100）"
+   }
+  ]
+ },
+ {
+  "id": "dir-frekvenci-chill-8462254",
+  "name": "Frekvenci - Chill",
+  "description": "CC 授权慢速合成波",
+  "before": "UNKNOWN",
+  "after": "HU",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "Radio Browser (scope radioBrowserLead)",
+    "quote": "Frekvenci - Chill | Hungary HU | Budapest | votes 0"
+   },
+   {
+    "source": "https://frekvenci.com/radio.html and https://frekvenci.com/contact.html",
+    "quote": "'Tonight's schedule SUN 13 SEP · ALL TIMES CET' ; 'RATHER JUST TALK? Nine to six, Central European Time.'"
+   },
+   {
+    "source": "https://frekvenci.com/ (+ terms.html, privacy.html, for-artists.html, hub.html)",
+    "quote": "<html lang=\"en\">; 'FREKVENCI · A MUSIC SERVICE · EST. 2026 · THANKS FOR STOPPING BY'; 'Frekvenci is free and non-commercial'; no operator name, imprint or controller address anywhere; contact = five @frekvenci.com addresses"
+   }
+  ]
+ },
+ {
+  "id": "dir-palmera-blanca-radio-daystream-ab5bccd",
+  "name": "Palmera Blanca Radio - Daystream",
+  "description": "日间酒廊慢电子",
+  "before": "UNKNOWN",
+  "after": "KZ",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "Radio Browser (scope radioBrowserLead)",
+    "quote": "Palmera Blanca radio - Daystream | Kazakhstan KZ | Almaty | language english,russian | votes 51"
+   },
+   {
+    "source": "https://palmerablanca.com/assets/index-CGK0DfMU.js (SPA bundle)",
+    "quote": "Complete Russian UI ('О Радио', 'Поддержать', 'Контакты', 292 Cyrillic strings) alongside an English UI; links https://goodgame.ru/palmerablanca and https://ru.liberapay.com/palmerablanca/ ; contact info@palmerablanca.com ; 'year = 2024'"
+   },
+   {
+    "source": "https://palmerablanca.com/",
+    "quote": "<html lang=\"en\"> ; meta description 'Non-commercial online electronic music radio. The main genres of the collection are electronic music, chill-out, lounge, lo-fi, synthwave and retrowave.' - no country"
+   }
+  ]
+ },
+ {
+  "id": "dir-radio-clasic-chopin-romania-139581a",
+  "name": "Radio Clasic Chopin (Romania)",
+  "description": "全天肖邦钢琴作品",
+  "before": "RO",
+  "after": "PL",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Chopin → 波兰"
+   }
+  ]
+ },
+ {
+  "id": "dir-ella-radio-cool-jazz-2f9e257",
+  "name": "Ella Radio - Cool Jazz",
+  "description": "冷爵士经典",
+  "before": "DE",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "西海岸冷爵士经典"
+   }
+  ]
+ },
+ {
+  "id": "dir-game-music-adventures-radio-listed-as-retro-lofi-chiptune-radio-f11b697",
+  "name": "Game Music Adventures Radio (listed as Retro Lofi Chiptune Radio)",
+  "description": "幻想游戏芯片乐",
+  "before": "UNKNOWN",
+  "after": "DE",
+  "basis": "运营方所在地 / 目录",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "radio-browser: de1.api.radio-browser.info /json/stations/search?name=Retro Lofi Chiptune Radio (this channel's own record, fetched 2026-12-01; stationuuid bad4945f-cd86-42be-8ef4-72e0db167b45)",
+    "quote": "name: Retro Lofi Chiptune Radio | url: https://a5.asurahosting.com:8150/radio.mp3 | homepage: https://a5.asurahosting.com/public/pixelnaturewave__chiptune_adventures_radio | country: Germany / DE | language: english,german (de,en) | tags: 16-bit,8-bit,background music,chiptune,jrpg,lofi,pixel music,retro game music,video game music | votes 25 | last change 2026-06-30"
+   },
+   {
+    "source": "radio-browser: sibling station of the same operator (stationuuid 9ca5d25c-f979-48e1-a269-8e71bf74479b)",
+    "quote": "Night Drive Radio – Synthwave & Retrowave | url: https://a5.asurahosting.com:7920/radio.mp3 | homepage: …/public/pixelnaturewave | country: Germany / DE | state: Berlin | language: english,german (de,en) | votes 64 | last change 2026-06-30"
+   },
+   {
+    "source": "https://www.youtube.com/@PixelNatureWave-PixelBeats/about (via proxy; also @PixelNatureWave/about, @PixelNatureWaveEnchantedRealms/about)",
+    "quote": "aboutChannelViewModel: description '🎮 Original RPG, chiptune & fantasy game music from imaginary worlds …', subscriberCountText '473 subscribers', joinedDateText 'Joined May 25, 2025', videoCountText '56 videos', channelId UCMYAbdQlLNzzQNC5JMZztnw — NO \"country\" key in any of the three channels (pattern validated on youtube.com/@monstercat/about, which shows \"country\":\"United States\")."
+   }
+  ]
+ },
+ {
+  "id": "dir-hamnava-records-lofi-b18a884",
+  "name": "Hamnava Records - Lofi",
+  "description": "原创 Lofi 厂牌台",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://radio.nimaarki.com/ (now redirects to https://hamnava.stream/; its only outbound link is nimaarki.com)",
+    "quote": "Hamnava Radio — Original music, nonstop. ... nimaarki.com"
+   },
+   {
+    "source": "https://nimaarki.com/ (title + hero)",
+    "quote": "Nima Arki - Startup Solutions Architect, Toronto ... Nima Arki — Startup Solutions Architect, Toronto, Canada"
+   },
+   {
+    "source": "https://nimaarki.com/ (footer)",
+    "quote": "43.6532N / 79.3832W — TORONTO, ON"
+   }
+  ]
+ },
+ {
+  "id": "dir-pueblo-vista-fm-a55e0ad",
+  "name": "Pueblo Vista FM",
+  "description": "昼夜 Chillhop 电台",
+  "before": "UNKNOWN",
+  "after": "GR",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://pueblo-vista.com/radio/ (meta description)",
+    "quote": "A curated selection of music from Pueblo Vista ~ streaming purposeful sounds, 24 hours a day."
+   },
+   {
+    "source": "https://pueblo-vista.com/about/",
+    "quote": "BASED IN Thessaloniki, Greece ... LANGUAGES DE · EN · GR"
+   },
+   {
+    "source": "https://pueblo-vista.com/ (title + LinkedIn link)",
+    "quote": "Pueblo Vista ~ creative journal of Paul Pastourmatzis ... https://gr.linkedin.com/in/paulpastourmatzis"
+   }
+  ]
+ },
+ {
+  "id": "dir-atomicradio-synthwave-0301cd5",
+  "name": "atomicradio Synthwave",
+  "description": "霓虹复古合成器",
+  "before": "UNKNOWN",
+  "after": "DE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "atomicradio — Nabil Joumar（德国 Siegburg；Impressum）"
+   }
+  ]
+ },
+ {
+  "id": "dir-lofi-24-7-f9f8520",
+  "name": "Lofi 24/7",
+  "description": "速食 Lofi 节拍",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地 / 目录",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "https://tunein.com/radio/Lofi-24%2f7-s303481/ (via proxy)",
+    "quote": "\"broadcaster\":\"Lofi 24/7\" … \"location\":{\"displayName\":\"Charlotte, US\",\"countryRegionId\":100436} … \"countryCode\":\"US\" … description 'The new Lofi 24/7 is your station for Lofi Hip Hop radio. Download the FREE Tunein app today, then add us to your list of favorites to hear more of the best in Lofi Hip Hop.'"
+   },
+   {
+    "source": "radio-browser search name=Lofi 24/7 (community-maintained)",
+    "quote": "Lofi 24/7 | The United States Of America US | votes 1357 clicks 100 | url http://usa9.fastcast4u.com/proxy/jamz?mp=/1 | homepage https://lofi247.com/ | tags chillout,lofi"
+   },
+   {
+    "source": "https://lofi247.com/ (via proxy) and https://web.archive.org/web/20250206155314id_/https://lofi247.com/ (Wayback)",
+    "quote": "now: XHTML 1.0 Frameset — <frame src=\"https://tunein.com\" title=\"Lofi 247\" …/> ; Feb-2025 snapshot: 'lofi247.com - This website is for sale! … This domain is expired.' (Sedo parking) — the site carries no operator text"
+   }
+  ]
+ },
+ {
+  "id": "dir-1337-4m813n7-radio-maschinengeist-org-deep-field-transmissions-cbc1ef0",
+  "name": "[1337 4M813N7] RADIO.MASCHINENGEIST.ORG - Deep Field Transmissions",
+  "description": "自动播出的深空音景",
+  "before": "UNKNOWN",
+  "after": "CH",
+  "basis": "运营方所在地 / 目录",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://stream.radio.maschinengeist.org:8000/status-json.xsl (the station's own Icecast status, via proxy)",
+    "quote": "\"admin\":\"admin@maschinengeist.org\",\"host\":\"stream.radio.maschinengeist.org\",…,\"location\":\"${ICECAST_LOCATION:-Switzerland}\",\"server_id\":\"Icecast 2.5.0\" — operator-configured server <location> = Switzerland"
+   },
+   {
+    "source": "https://forum.maschinengeist.org/viewthread.php?tid=810 (thread 'RADIO.MASCHINENGEIST.ORG now on iTunes!', 2010, author hexdump = registered 23-5-2004)",
+    "quote": "I'm happy to announce that my streaming radio station RADIO.MASCHINENGEIST.ORG has finally and officially been added to iTunes!"
+   },
+   {
+    "source": "https://forum.maschinengeist.org/viewthread.php?tid=162 (EVENTS, 12 Feb 2005, author hexdump) and forumdisplay.php?fid=10 (HEXDUMP)",
+    "quote": ":: SCHALTKREIS@BOSCH_v2.0 :: lustspiel der lychgate / audioasyl dj's: transmitter / transponder / hexdump … samstag 12.februar 05 / 23h boschbar / geroldstr. 5c / zh — plus thread titles 'hexdump live @pat.form:THX / zurich on 2005-11-05', 'ELEKTRO ALLIANZ ZURICH / friday-september-24th-2004', 'DJ Hexdump @ Boschbar 17.11.2003'"
+   }
+  ]
+ },
+ {
+  "id": "dir-mdk-space-radio-f5799b7",
+  "name": "MDK Space Radio",
+  "description": "乐队自设实验台",
+  "before": "UNKNOWN",
+  "after": "MX",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "https://mdkband.com/mdk/",
+    "quote": "MDK is an experimental electronic music trio formed by Mik Schuppin (M), Diego Madero (D), and Kai Kraatz (K). Since September 2023, they’ve been on a mission to record, mix, and release a fresh electronic jam every single week—no matter that each member lives in a different part of the world."
+   },
+   {
+    "source": "https://mdkband.com/mdk/",
+    "quote": "Thanks to the magic of the internet and an amazing free tool called Jamulus , they play together in real time across continents."
+   },
+   {
+    "source": "https://mdkband.com/mdk-space-radio-automation/",
+    "quote": "MDK Space Radio Automation is a private software tool developed and operated by MDK to manage live broadcasts on the official MDK YouTube channel. ... It is designed to support the continuous streaming infrastructure of MDK Space Radio, an experimental electronic music station featuring original music and recordings by MDK."
+   }
+  ]
+ },
+ {
+  "id": "dir-ambiland-6f4a746",
+  "name": "Ambiland",
+  "description": "种子生成的太空氛围",
+  "before": "UNKNOWN",
+  "after": "AT",
+  "basis": "运营方所在地 / 目录",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "https://ambiland.space/ (head)",
+    "quote": "<meta name=\"author\" content=\"jdmnk\" />"
+   },
+   {
+    "source": "https://github.com/jdmnk/jdmnk — profile README (api.github.com/repos/jdmnk/jdmnk/readme), via proxy",
+    "quote": "'# Jure Domajnko' … project table row: <td><strong><a href=\"https://ambiland.space\">Ambiland</a></strong></td> <td>Music</td> <td>The app I always dreamed of building. Radio from outer space: endless, live-generated ambient music of countless cosmic flavors.</td> — this confirms that the GitHub user named in the Ambiland author meta owns Ambiland (the first pass lacked this link)"
+   },
+   {
+    "source": "https://api.github.com/users/jdmnk (via proxy)",
+    "quote": "'login': 'jdmnk', 'name': 'Jure', 'location': 'Vienna, Austria', 'blog': 'jdmnk.dev', 'bio': 'Always building', 'public_repos': 15"
+   }
+  ]
+ },
+ {
+  "id": "dir-synthwave-city-fm-693db39",
+  "name": "Synthwave City FM",
+  "description": "合成世代社区台",
+  "before": "UNKNOWN",
+  "after": "NL",
+  "basis": "运营方所在地 / 目录",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://www.synthwavecityfm.com/wp-json/ (WordPress REST index, fetched via proxy 2026-12-01)",
+    "quote": "\"gmt_offset\":1 … \"timezone_string\":\"Europe\\/Amsterdam\" — the site's own WordPress timezone; WordPress ships with UTC+0, so Europe/Amsterdam was chosen deliberately by whoever installed the site"
+   },
+   {
+    "source": "https://www.synthwavecityfm.com/wp-json/wp/v2/pages?per_page=50 (only one page exists)",
+    "quote": "30 contact | Contact / Submit Your Music | 2021-01-24 — 'You can contact us via the form below. Want to submit your synthwave music for airplay or our Spotify playlist?' (no name/address)"
+   },
+   {
+    "source": "https://web.archive.org/web/20210415171156id_/https://www.synthwavecityfm.com/ and …/20210615011548id_/https://www.synthwavecityfm.com/contact/ (Wayback, via proxy)",
+    "quote": "generator 'WordPress 5.6.1'; footer 'synthwavecityfm.com Copyright 2021. Synthwave City FM.'; only outbound links: hubble.shoutca.st tunein files, open.spotify.com/playlist/2sWp4Vctf0t80vLSTnrFsA and dailyplaylists.com — no operator name, e-mail or location in 2021 or 2026"
+   }
+  ]
+ },
+ {
+  "id": "dir-a-m-ambient-a9901f0",
+  "name": "a.m. ambient",
+  "description": "明亮日间氛围",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://ambientsleepingpill.com/ (History section)",
+    "quote": "From 2005 to 2008, I had a radio show in college on Rutgers' radio WRSU. ... It was not until January 2013 that I finally launched Ambient Sleeping Pill. ... - Andrew J Klimek"
+   },
+   {
+    "source": "https://amambient.com/ (<title> and body)",
+    "quote": "a.m. ambient – bright ambient radio—the daytime counterpart to Ambient Sleeping Pill ... the day-time counterpart to our sister station Ambient Sleeping Pill"
+   },
+   {
+    "source": "https://de1.api.radio-browser.info/json/stations/search?name=a.m.%20ambient&limit=10&order=votes&reverse=true  (radio-browser, community-maintained)",
+    "quote": "a.m. ambient | The United States Of America / US | votes 176"
+   }
+  ]
+ },
+ {
+  "id": "dir-ambient-modern-0d36012",
+  "name": "Ambient Modern",
+  "description": "现代有机质感氛围",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://ambientsleepingpill.com/ (History section)",
+    "quote": "From 2005 to 2008, I had a radio show in college on Rutgers' radio WRSU. ... It was not until January 2013 that I finally launched Ambient Sleeping Pill. ... - Andrew J Klimek"
+   },
+   {
+    "source": "https://ambientmodern.com/",
+    "quote": "the expanded version our original station Ambient Sleeping Pill , which has a very narrow aesthetic"
+   },
+   {
+    "source": "https://de1.api.radio-browser.info/json/stations/search?name=Ambient%20Modern&limit=10&order=votes&reverse=true  (radio-browser, community-maintained)",
+    "quote": "Ambient Modern | The United States Of America / US | votes 3773"
+   }
+  ]
+ },
+ {
+  "id": "dir-8-bit-remix-radio-cde6b61",
+  "name": "8-bit Remix Radio",
+  "description": "老游戏曲重制混音",
+  "before": "UNKNOWN",
+  "after": "AU",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://terminal-dystopia.com/ (fetched)",
+    "quote": "<html lang=\"en-AU\"> … 'Copyleft 2026 | Privacy Policy | Contact: admin@terminal-dystopia.com'; privacy policy: 'While using these services, you may be asked to provide certain personally identifiable information…' (one person writes 'my services')"
+   },
+   {
+    "source": "getent hosts terminal-dystopia.com → 144.6.210.158; http://ip-api.com/json/144.6.210.158",
+    "quote": "country: Australia, countryCode: AU, regionName: Victoria, city: Melbourne, isp: Aussie Broadband, as: AS4764 Aussie Fibre Pty Ltd, hosting: false — consumer ISP, i.e. genuinely self-hosted; the stream https://terminal-dystopia.com/radio/stream.mp3 is served from the same host (icy-name: 8-bit Remix Radio)"
+   },
+   {
+    "source": "https://terminal-dystopia.com/ homepage news feed (fetched)",
+    "quote": "Australia-specific items dominate: 'ACCC: Warning about third-party company annual review…', 'Australian Cyber Security Magazine: ACSC warns vulnerabilities…', 'Coles probes cyber security incident as Woolworths customers report digital gift card fraud', 'ACSC warns Qantas supplier incident…'"
+   }
+  ]
+ },
+ {
+  "id": "dir-etx-fm-electronic-listening-music-67398d3",
+  "name": "ETX.FM - Electronic Listening Music",
+  "description": "实验氛围整专辑",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://exposuretx.com/events",
+    "quote": "Brooklyn Live Session Gothenburg ... September 12, 2026 11AM PDT / 2PM EDT / 8PM CEST ; San Francisco Live Session Chicago ... November 14, 2026 11AM PST / 2PM EST / 8PM CET"
+   },
+   {
+    "source": "https://etx.fm/",
+    "quote": "ETX.FM is a 24-hour radio station comprised of works from The Collective within Exposure Therapy ... Exposure Therapy is an artist residency, record label, and artist collective. Our residency brings together musicians across the world to create new works remotely"
+   },
+   {
+    "source": "Radio Browser (scope radioBrowserLead)",
+    "quote": "ETX.FM - Electronic Listening Music by Exposure Therapy | The United States Of America US | California | votes 7"
+   }
+  ]
+ },
+ {
+  "id": "dir-moon-phase-radio-ambient-d7270b9",
+  "name": "Moon Phase Radio: Ambient",
+  "description": "全频段氛围长音",
+  "before": "UNKNOWN",
+  "after": "GB",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "https://moonphaseradio.com/ (footer)",
+    "quote": "© Moon Phase Radio 2010 - 2026 - moonphaseradio.com , moonphaseradio.uk"
+   },
+   {
+    "source": "curl -sIL http://moonphaseradio.uk/ (the .uk alias serves the same home page)",
+    "quote": "HTTP 200 final=https://moonphaseradio.com/ bytes=8659"
+   },
+   {
+    "source": "https://moonphaseradio.com/contact",
+    "quote": "Moon Phase Radio Registered Office 10 Deg N Lat, 14 Deg W Lon Stadius K East of Copernicus Moon"
+   }
+  ]
+ },
+ {
+  "id": "dir-rvgm-7d1d675",
+  "name": "RVGM",
+  "description": "新旧游戏原声混播",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地 / 目录",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://radio.goobuechomp.cyou/api/station/1/schedule (AzuraCast schedule API, fetched via proxy 2026-12-01; station profile sets no timezone of its own)",
+    "quote": "[{\"name\":\"ALL_MUSIC\",\"start\":\"2026-11-30T08:00:00-08:00\",\"end\":\"2026-12-01T06:00:00-08:00\"},{\"name\":\"Relaxing\",\"start\":\"2026-12-01T06:00:00-08:00\",\"end\":\"2026-12-01T08:00:00-08:00\"}] — the operator-authored day part (06:00-08:00 'Relaxing') is expressed in UTC-8, i.e. the instance's default time zone is US Pacific"
+   },
+   {
+    "source": "radio-browser: de1.api.radio-browser.info /json/stations/search?name=RVGM (stationuuid d32ebb78-8562-47b7-b79e-411b3ae6327b)",
+    "quote": "RVGM | url: https://radio.goobuechomp.cyou/radio/8000/radio.mp3 | country: The United States Of America / US | state: Nevada | votes 8 | last change 2026-01-14"
+   },
+   {
+    "source": "getent hosts radio.goobuechomp.cyou → 51.81.210.47; http://ip-api.com/json/51.81.210.47",
+    "quote": "{\"country\":\"United States\",\"countryCode\":\"US\",\"regionName\":\"Oregon\",\"city\":\"Hillsboro\",\"isp\":\"OVH SAS\",\"org\":\"OVH US LLC\",\"hosting\":true} — self-hosted VPS (hosting, weak on its own)"
+   }
+  ]
+ },
+ {
+  "id": "dir-one-long-signal-818dbb4",
+  "name": "One Long Signal",
+  "description": "永不重复生成音乐",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://onelongsignal.com/ + /status.json (via proxy)",
+    "quote": "lang=en; links only /main.mp3, /main.opus, /status.json and https://ko-fi.com/onelongsignal ; status.json '\"checked_utc\": \"2026-12-01T06:48:05Z\"', '\"current_program\": \"main_rotation\", \"now_playing\": \"Open Drift: Longline\"' (UTC timestamps, UTC clock on the page — no local timezone)"
+   },
+   {
+    "source": "https://web.archive.org/cdx/search/cdx?url=onelongsignal.com/* (and ko-fi.com/onelongsignal*) — Wayback CDX via proxy",
+    "quote": "(empty result) — no archived versions of the site or its Ko-fi page"
+   }
+  ]
+ },
+ {
+  "id": "dir-scenesat-7949330",
+  "name": "SceneSat",
+  "description": "演示场景老牌电台",
+  "before": "UNKNOWN",
+  "after": "SE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://scenesat.com/association",
+    "quote": "SceneSat is run by SceneSat ideell förening, a registered non-profit based in Sweden. … Registered details — Organisation number: 802517-7323 — Registered address: c/o Mattias Bergsten, Hästhagsvägen 7, 448 36 Floda, Sweden"
+   },
+   {
+    "source": "https://scenesat.com/privacy",
+    "quote": "SceneSat ideell förening, organisation number 802517-7323, is the data controller … You can complain to the Swedish Authority for Privacy Protection (IMY) or your relevant supervisory authority."
+   },
+   {
+    "source": "https://scenesat.com/ and /about (fetched)",
+    "quote": "site header: 'Times in Europe/Stockholm (GMT+1)'; /about: 'SceneSat was founded in 2008 and is an internet radio station by and for the demoscene'"
+   }
+  ]
+ },
+ {
+  "id": "dir-cliamp-synthwave-nights-14ce59e",
+  "name": "CLIAMP Synthwave Nights",
+  "description": "终端玩家合成波",
+  "before": "UNKNOWN",
+  "after": "NO",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "cliamp — White Rose / Bjarne Øverli（挪威奥斯陆）"
+   }
+  ]
+ },
+ {
+  "id": "dir-gbr-gamebytesradio-1ec81a3",
+  "name": "GBR gamebytesradio",
+  "description": "西语台呼游戏原声",
+  "before": "UNKNOWN",
+  "after": "LATAM",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "https://gamebytesradio.net/ (fetched)",
+    "quote": "UI and posts in Spanish: 'Escucha - GBR gamebytesradio', 'Catálogo', 'Un viaje por el camino de los recuerdos con los íconos más emblemáticos de SEGA, ¡de Shinobi a Vectorman!', 'Copyright 2026 — GBR gamebytesradio . All rights reserved.' (<html lang=\"en-US\"> and og:locale en_US are just theme defaults)"
+   },
+   {
+    "source": "https://gamebytesradio.net/ and /noviembre-2026/ (WordPress stats beacon _stq.push)",
+    "quote": "\"tz\":\"-6\" — the blog's configured timezone offset is UTC-6 (identical on both pages)"
+   },
+   {
+    "source": "radio-browser: stations/byurl https://broadcast.shoutcheap.com/proxy/gbrgameb/stream",
+    "quote": "GBR - Gamebytesradio — country: Spain / ES, language 'english,spanish', votes 4 — conflicts with the UTC-6 site timezone (Spain is UTC+1/+2)"
+   }
+  ]
+ },
+ {
+  "id": "dir-kohina-ab8b1ce",
+  "name": "Kohina",
+  "description": "老派芯片音乐精选",
+  "before": "UNKNOWN",
+  "after": "FI",
+  "basis": "运营方所在地 / 目录",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://web.archive.org/web/20001109092300id_/http://www.kohina.com:80/ (kohina.com news of 1 Nov 2000, signed /stakker)",
+    "quote": "main hi-fi stream (finland) : 56k ISDN+ / titles / main lo-fi stream (finland) : 32k modem / titles / secondary hi-fi stream (usa) … finally a dedicated shoutcast server! located in downtown helsinki at the sumea office (www.sumea.com) … i also shortened the name to kohina. easier for the non-finnish people :-)"
+   },
+   {
+    "source": "https://www.kohina.com/ (current page HTML)",
+    "quote": "<!-- contact stakker@kohina.com --> <meta name=\"author\" content=\"Web site copyright 2001 Harri Granholm / stakker@kohina.com\"> <a rel=\"me\" href=\"https://mastodon.gamedev.place/@harri\">"
+   },
+   {
+    "source": "https://mastodon.gamedev.place/api/v1/accounts/lookup?acct=harri (via proxy; public, no token needed)",
+    "quote": "{\"display_name\":\"Harri Granholm\",\"note\":\"<p>Gamedev, design, gfx, lo-fi gear &amp; synths. Made some mobile games and Amiga pixels. Ran kohina.com. Master of unfinished side projects.</p>\",\"fields\":[{\"name\":\"Website\",\"value\":\"…kohina.com…\",\"verified_at\":\"2022-11-20T18:41:50.866+00:00\"},{\"name\":\"Mobile game portfolio\",\"value\":\"…reaktori.com…\"}],\"last_status_at\":\"2026-11-28\"} — no location field, but identity is two-way verified with kohina.com"
+   }
+  ]
+ },
+ {
+  "id": "dir-meiji-sampler-drums-d6eb00e",
+  "name": "Meiji Sampler - Drums",
+  "description": "鼓点采样循环电台",
+  "before": "UNKNOWN",
+  "after": "CA",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://meiji.industries/ (operator homepage, fetched)",
+    "quote": "MEIJI INDUSTRIES SYSTEM_VER_2.5 LOC: TORONTO [YYZ] UPTIME: 99.999% SYS: ONLINE … © 2017-2026 MEIJI INDUSTRIES"
+   },
+   {
+    "source": "getent hosts radio.meiji.industries → 146.190.253.204; http://ip-api.com/json/146.190.253.204",
+    "quote": "Canada, Ontario, Toronto, isp: DigitalOcean (hosting=true — supporting only: the droplet sits in the Toronto region, consistent with the stated location)"
+   },
+   {
+    "source": "https://sampler.meiji.industries/contact, /privacy, /terms (fetched)",
+    "quote": "contact page is a bare form ('Questions, feedback, or just want to say hi'); footer '(c) meiji industries, 2026'; UI localised in 10 languages, English default ('Back to meiji.industries'); no postal address (RDAP meiji.industries: registrar Cloudflare)"
+   }
+  ]
+ },
+ {
+  "id": "dir-neon-drive-fm-90bd45c",
+  "name": "Neon Drive FM",
+  "description": "八十年代怀旧合成波",
+  "before": "UNKNOWN",
+  "after": "GB",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://sleradio.com/ (page <head>)",
+    "quote": "<meta name=\"geo.placename\" content=\"Newport, Wales\"> <meta name=\"geo.position\" content=\"51.5842;-2.9977\"> <meta name=\"geo.region\" content=\"GB-WLS\">"
+   },
+   {
+    "source": "https://sleradio.com/assets/index-gD_qBzkK.js and JoinPage-Cu-y_REW.js (site bundle)",
+    "quote": "Three ways to be part of the UK's most connected independent radio network ; show labels '... • UK TIME: <time>' ; payout table '~1.5% + 20p (UK cards)' ; plans '£14.99' ; 'Subscriptions start from £1/month'"
+   },
+   {
+    "source": "https://sbbm.co.uk/ (The Soundbridge Group, promoted on sleradio.com as its group)",
+    "quote": "Registered in England & Wales · Company No. 16733563 ; 'JD Muscat founded The Soundbridge Group'"
+   }
+  ]
+ },
+ {
+  "id": "dir-nightgrid-fm-df62fea",
+  "name": "NightGrid FM",
+  "description": "AI 赛博朋克电台",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "getent hosts radio.bitriver.tv bitriver.tv media.bitriver.tv ai.bitriver.tv (all 76.131.81.136) -> http://ip-api.com/json/76.131.81.136",
+    "quote": "{\"country\":\"United States\",\"countryCode\":\"US\",\"regionName\":\"Colorado\",\"city\":\"Denver\",\"isp\":\"Comcast Cable Communications, LLC\",\"org\":\"Comcast Cable Communications, LLC\",\"hosting\":false}  (a Comcast *residential* line = home self-host, not a datacenter)"
+   },
+   {
+    "source": "Radio Browser (scope radioBrowserLead)",
+    "quote": "NightGrid FM | The United States Of America US | Colorado | language english | votes 4"
+   },
+   {
+    "source": "https://radio.bitriver.tv/ and https://radio.bitriver.tv/status.xsl",
+    "quote": "meta description: '24/7 cyberpunk radio with AI-created music from fictional artists' ; first text block '<html lang=\"en\">' ; only contact admin@bitriver.tv ; own Icecast status page: 'Icecast Streaming Media Server Icecast2 Status ... Mount Point /nightgrid ... Stream Name: NightGrid FM Stream Description: 24/7 cyberpunk, dark synthwave, industrial, and dystopian electronic radio from BitRiver.'"
+   }
+  ]
+ },
+ {
+  "id": "dir-nightwave-plaza-9ba3f99",
+  "name": "Nightwave Plaza",
+  "description": "蒸汽波全天候电台",
+  "before": "UNKNOWN",
+  "after": "JP",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "Vaporwave + Future Funk + City Pop"
+   }
+  ]
+ },
+ {
+  "id": "dir-nightride-fm-datawave-4d5e366",
+  "name": "Nightride FM Datawave",
+  "description": "故障感数据电子",
+  "before": "UNKNOWN",
+  "after": "AU",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Nightride FM — 官方 GitHub 组织 nightridefm（澳大利亚；提交时区 +1100）"
+   }
+  ]
+ },
+ {
+  "id": "dir-radiosega-ccf67fa",
+  "name": "RadioSEGA",
+  "description": "世嘉游戏音乐专线",
+  "before": "UNKNOWN",
+  "after": "JP",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "主题地名 / 日系曲种：世嘉"
+   }
+  ]
+ },
+ {
+  "id": "dir-mutable-dreams-fm-abb3b69",
+  "name": "Mutable Dreams FM",
+  "description": "生成式氛围电台",
+  "before": "UNKNOWN",
+  "after": "CH",
+  "basis": "运营方所在地 / 目录",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://www.youtube.com/@kidbunka/about (via proxy) — aboutChannelViewModel",
+    "quote": "\"country\":\"Switzerland\" … description: 'I'm Kid Bunka — beatmaker, producer and creator of Mutable Dreams. Welcome to the Night Garden: evolving soundscapes, generative music and instruments that grow with you. … Explore Mutable Dreams, downloads, guides & radio: https://kidbee85-beep.github.io/mutable-dreams/ Instagram: @mutabledreams · @kid_bunka' — 'Joined Sep 20, 2009', '2.1K subscribers', '151,906 views'"
+   },
+   {
+    "source": "https://tunein.com/radio/Mutable-Dreams-FM-s364904/ (via proxy)",
+    "quote": "\"broadcaster\":\"Mutable Dreams FM\" … \"location\":{\"displayName\":\"Switzerland\",\"countryRegionId\":100422} … \"countryCode\":\"CH\" … description (written by the broadcaster): 'Mutable Dreams FM is an independent ambient station by Kid Bunka, broadcasting from Switzerland. Warm melodies, slow-blooming textures, soft hand percussion and gentle grooves: music for focus, rest and wandering.'"
+   },
+   {
+    "source": "github.com/kidbee85-beep/mutable-dreams-performance-garden README (api.github.com, via proxy) ; repo descriptions",
+    "quote": "'Both videos are scheduled for 18 November 2026, 10:00 CET' ; AMB-1-Evolved description 'Generative Ambient-Firmware für den M-VAVE FM-1: AMB-1-Bedienung, 64 Sounds, 32 Themen und Bunkai-Wo…' — the operator works in CET and writes German-language docs/Manuals (Mutable-Dreams-Handbuch-DE.pdf, /mutable-dreams-handheld/de/)"
+   }
+  ]
+ },
+ {
+  "id": "dir-d-a-r-k-a-m-b-i-e-n-t-radio-m00-e721268",
+  "name": "[D A R K A M B I E N T] - Radio M00",
+  "description": "暗黑氛围长音",
+  "before": "UNKNOWN",
+  "after": "RU",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://radio.m00.su/ (head + Telegram line; site UI is English)",
+    "quote": "<html lang=\"en\"> <title>radio.m00.su</title> ... We have opened group in Telegram where you can discuss about your favorite music. → https://t.me/radio_m00_su"
+   },
+   {
+    "source": "https://radio.m00.su/log.php?genre=darkambient (fetched at `date -u` = 01/Dec/2026:04:34:50)",
+    "quote": "01/Dec/2026:07:28:02 - Staruha Mha - Over Quite Water [Rusali] ... 01/Dec/2026:07:22:44 - Vortex - Awakening II (Apoptose Mix) [As Gods Fall]"
+   },
+   {
+    "source": "getent hosts radio.m00.su → http://ip-api.com/json/178.218.208.6?fields=country,countryCode,city,isp,org,hosting",
+    "quote": "{\"country\":\"Russia\",\"countryCode\":\"RU\",\"city\":\"Moscow\",\"isp\":\"eServer s.r.o.\",\"org\":\"Hosting Operator eServer.ru Ltd\",\"as\":\"AS42244 eServer s.r.o.\",\"hosting\":true}"
+   }
+  ]
+ },
+ {
+  "id": "dir-cpc-scene-radio-639d237",
+  "name": "CPC Scene Radio",
+  "description": "CPC 真机芯片乐",
+  "before": "UNKNOWN",
+  "after": "FR",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "https://radio.cpcscene.net/ (frameset, fetched)",
+    "quote": "<frame name=a src=\"https://www.julien-nevo.com/cpcsceneradio\"> <frame name=b scrolling=no noresize src=\"https://blank.reg.bookmyname.com/\"> — BookMyName is the French registrar where the domain is parked/redirected"
+   },
+   {
+    "source": "https://julien-nevo.com/cpcsceneradio/ (fetched)",
+    "quote": "'CPC Scene Radio is a web-radio dedicated to music from the Amstrad CPC' … 'Most of the music was recorded by Targhan/Arkos. A few dozen were recorded by Grim/Arkos. … Website maintained by Targhan/Arkos.' Links page: 'One email: contact at julien-nevo dot com (Targhan). … Amstrad Eu – french forum and database.'"
+   },
+   {
+    "source": "https://julien-nevo.com/testimonials.html (fetched)",
+    "quote": "'Atari Famous french publisher.' 'Eden Games One of the biggest french studio.' — footer: 'All music (c) Julien Nevo Webdesign by Sylvestre Campin' (mailto: s dot campin at free dot fr on the root page); the operator's site is in English and carries no address"
+   }
+  ]
+ },
+ {
+  "id": "dir-cvgm-net-5cdb473",
+  "name": "CVGM.net",
+  "description": "芯片音乐与场景曲",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://api.github.com/users/FishGuy876",
+    "quote": "login 'FishGuy876', name 'Andy Kellett', location 'Lancaster, PA', bio 'Programmer, Beer Drinker', company 'FishGuyGames', blog 'https://radio.cvgm.net/demovibes'"
+   },
+   {
+    "source": "https://www.cvgm.net/demovibes/ (fetched)",
+    "quote": "'FishGuy876 - Admin, Code, Professional Slacker' … 'FishGuy876 of CVGM will be at this years DemoSplash 2025 party. DemoSplash will be held … at Carnegie Mellon University in Pittsburgh, PA, USA. … I will be there on the Saturday morning' … 'CVGM Will be attending @party this year on June 16th-18th, in Boston Massachusetts'"
+   },
+   {
+    "source": "radio-browser: country/countrycode",
+    "quote": "The United States Of America / US (votes 17)"
+   }
+  ]
+ },
+ {
+  "id": "dir-gamesboro-radio-b0a1067",
+  "name": "Gamesboro Radio",
+  "description": "全天主机游戏原声",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "见 stationsByRegion"
+   }
+  ]
+ },
+ {
+  "id": "dir-save-room-fm-77d9a1f",
+  "name": "Save Room FM",
+  "description": "复古与氛围游戏原声",
+  "before": "UNKNOWN",
+  "after": "CL",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://saveroomfm.duckdns.org/ (fetched)",
+    "quote": "🇨🇱 PROYECTO CHILENO 🇨🇱 — 'PROYECTO SIN FINES DE LUCRO … Este es un rincón sin fines de lucro, mantenido con pura pasión.' Contacto: canelastudios986@gmail.com"
+   },
+   {
+    "source": "https://saveroomfm.duckdns.org/ (markup)",
+    "quote": "<html lang=\"es\"> <meta name=\"author\" content=\"Canela Studios\"> <meta name=\"description\" content=\"Tu punto de guardado y descanso sonoro. Save Room FM es una radio online 24/7 de música retro y ambiental de videojuegos.\">"
+   },
+   {
+    "source": "radio-browser: country/countrycode",
+    "quote": "Chile / CL (votes 0)"
+   }
+  ]
+ },
+ {
+  "id": "dir-sprawl-fm-0861866",
+  "name": "Sprawl FM",
+  "description": "赛博朋克海盗电台",
+  "before": "UNKNOWN",
+  "after": "OTHER",
+  "basis": "无法归类",
+  "confidence": "-",
+  "evidence": [
+   {
+    "source": "https://web.archive.org/cdx/search/cdx?url=sprawlfm.com/*&output=json&limit=40&fl=timestamp,original,statuscode&filter=statuscode:200&collapse=urlkey (Wayback CDX, via proxy)",
+    "quote": "(empty result) — the Wayback Machine holds no snapshot of sprawlfm.com"
+   },
+   {
+    "source": "https://cyberspace-bbs.com/ (via proxy) and https://cyberspace-bbs.com/install (downloaded as text, not executed)",
+    "quote": "CYBERSPACE BBS :: jack in — 'SSH into a BBS, not a website.' … 'HOST · deck.cyberspace-bbs.com :8890' … 'SYSOP · [email protected]' (Cloudflare-obfuscated) … 'RADIO · sprawlfm.com'; installer: HOST=\"${CYBERSPACE_HOST:-deck.cyberspace-bbs.com}\" PORT=\"${CYBERSPACE_PORT:-8890}\" — no name or location"
+   }
+  ]
+ },
+ {
+  "id": "dir-synthwaveradio-eu-6c73abd",
+  "name": "SynthwaveRadio.eu",
+  "description": "社区合成波电台",
+  "before": "UNKNOWN",
+  "after": "DE",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "https://stream.synthwaveradio.eu/api/station/synthwaveradio.eu (AzuraCast public profile)",
+    "quote": "{'name': 'SynthwaveRadio.eu', 'shortcode': 'synthwaveradio.eu', 'url': 'https://www.synthwaveradio.eu', 'timezone': 'Europe/Berlin', 'description': ''}"
+   },
+   {
+    "source": "https://www.synthwaveradio.eu/ and /contact",
+    "quote": "'We also like to code and we wanted to share this amazing music genre called synthwave this way to you.' ; '© 2022 Synthwave Radio' ; contact = info@synthwaveradio.eu only (no name/address); <html lang=\"en\">"
+   },
+   {
+    "source": "DNS: www/stream.synthwaveradio.eu -> Cloudflare IPs; RDAP (EURid / rdap.org) returned no registrant data",
+    "quote": "hosting -> ignored"
+   }
+  ]
+ },
+ {
+  "id": "dir-nfs-onl-radio-489e319",
+  "name": "NFS.onl Radio",
+  "description": "极品飞车原声台",
+  "before": "UNKNOWN",
+  "after": "DE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://nfs.onl/?site=impressum",
+    "quote": "Creator and responsible for the content Carsten Rothhaar Karlstr. 5 66954 Pirmasens Germany Email: info@nfs.onl"
+   },
+   {
+    "source": "https://nfs.onl/ (fetched)",
+    "quote": "<html lang=\"en\"> <meta name=\"author\" content=\"Redhair\"> … 'NFSU Netplay Launcher & Lap Recorder © 2023 NFS.onl by Redhair' … Related Discord: 'NFS Underground DE/AT/CH — Deutschsprachiger NFS Underground (2003) Server'"
+   },
+   {
+    "source": "radio-browser: country/countrycode/state",
+    "quote": "Germany / DE, state Hessen (votes 22)"
+   }
+  ]
+ },
+ {
+  "id": "dir-sonnov-radio-af1b17b",
+  "name": "sonnov radio",
+  "description": "氛围曲库洗牌流",
+  "before": "UNKNOWN",
+  "after": "RU",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道站内曲目单 / 页面",
+    "quote": "单一艺人电台：sonnov（俄罗斯 Nevyansk drone 项目，Discogs/MusicBrainz）"
+   }
+  ]
+ },
+ {
+  "id": "dir-night-drive-radio-50d6528",
+  "name": "Night Drive Radio",
+  "description": "夜驾浪漫合成波",
+  "before": "UNKNOWN",
+  "after": "DE",
+  "basis": "运营方所在地 / 目录",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "https://tunein.com/radio/Night-Drive-Radio--Synthwave--Retrowave-s348119/ (via proxy)",
+    "quote": "\"broadcaster\":\"Synthwave Radio by PixelNatureWave\" … \"location\":{\"displayName\":\"Berlin, Germany\",\"countryRegionId\":100346} … \"countryCode\":\"DE\" … description 'A Radio of synthwave, retrowave, chillwave, dreamwave, and retro-inspired electronic music for studying, relaxing, working, driving, dreaming, or simply drifting through neon-colored thoughts.'"
+   },
+   {
+    "source": "https://tunein.com/radio/Chiptune-Adventures-Radio-by-PixelNatureWave-s348498/ (same broadcaster's other station, via proxy) and https://streamitter.com/station/game-music-adventures-radio",
+    "quote": "TuneIn: \"location\":{\"displayName\":\"Berlin, Germany\",\"countryRegionId\":100346} \"countryCode\":\"DE\" ; streamitter: 'Germany Berlin English … Game Music Adventures Radio … Contact Email pixelnaturewave@gmail.com'"
+   },
+   {
+    "source": "https://www.youtube.com/@PixelNatureWave/about and https://www.youtube.com/@PixelNatureWave-PixelBeats/about (via proxy)",
+    "quote": "aboutChannelViewModel for both channels: description present, links ko-fi.com/pixelnaturewave, open.spotify.com/intl-de/artist/5qm7KLjH0FvH0XCkQiFlYX, music.apple.com/us/artist/pixelnaturewave-pixelbeats/1853750974, a5.asurahosting.com/public/pixelnaturewave__chiptune_adventures_radio, tunein.com/radio/Chiptune-Adventures-Radio-by-PixelNatureWave-s348498 — NO \"country\" key in either channel's about model (grep '\"country\":\"' = 0 hits); @PixelNatureWave 'Joined Apr 14, 2025', 473 subscribers; @PixelNatureWave-PixelBeats 'Joined May 25, 2025', 411 subscribers"
+   }
+  ]
+ },
+ {
+  "id": "dir-the-indie-beat-radio-ambient-fb5cbb0",
+  "name": "The Indie Beat Radio - Ambient",
+  "description": "联邦宇宙独立氛围",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://api.github.com/users/MsPseudolus",
+    "quote": "{'login': 'MsPseudolus', 'name': 'Kirsten Lambertsen', 'location': 'New Jersey', 'company': 'Xapnik', 'blog': 'patronhunt.com', 'bio': 'Formerly Automattic, Codecov, GatsbyJS. Founder TheIndieBeat.fm.', 'created_at': '2013-02-08T21:04:51Z'}"
+   },
+   {
+    "source": "https://theindiebeat.fm/about/ (contact line; same handle as the GitHub identity whose bio claims the founder role; the radio pages also link github.com/users/MsPseudolus/projects/1)",
+    "quote": "Or contact @mizkirsten@mastodon.social on the Fediverse."
+   },
+   {
+    "source": "https://theindiebeat.fm/ambient/",
+    "quote": "The Indie Beat — Discover independent music from artists in the Fediverse. ... ambient — Showcasing Ambient tunes from the Fediverse."
+   }
+  ]
+ },
+ {
+  "id": "dir-rainwave-game-b3ff696",
+  "name": "Rainwave Game",
+  "description": "游戏原声听众投票",
+  "before": "UNKNOWN",
+  "after": "DE",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Rainwave — Rob McAuley（德国柏林；GitHub）"
+   }
+  ]
+ },
+ {
+  "id": "dir-nostalgia-ost-20275de",
+  "name": "Nostalgia OST",
+  "description": "怀旧主机游戏原声",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "见 stationsByRegion"
+   }
+  ]
+ },
+ {
+  "id": "dir-rainwave-chiptunes-fd871e4",
+  "name": "Rainwave Chiptunes",
+  "description": "游戏芯片原声连播",
+  "before": "UNKNOWN",
+  "after": "DE",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Rainwave — Rob McAuley（德国柏林；GitHub）"
+   }
+  ]
+ },
+ {
+  "id": "dir-rainwave-oc-remix-a06acf2",
+  "name": "Rainwave OC Remix",
+  "description": "游戏音乐重混改编",
+  "before": "UNKNOWN",
+  "after": "DE",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Rainwave — Rob McAuley（德国柏林；GitHub）"
+   }
+  ]
+ },
+ {
+  "id": "dir-monkey-radio-archive-b3218f4",
+  "name": "Monkey Radio Archive",
+  "description": "致敬神游老台存档",
+  "before": "UNKNOWN",
+  "after": "GB",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道站内曲目单 / 页面",
+    "quote": "chillout / downtempo / trip-hop 轮播（Live365 类型 Trip Hop）"
+   }
+  ]
+ },
+ {
+  "id": "dir-triphop-beats-downtempo-radio-d4d8033",
+  "name": "TripHop Beats - Downtempo.Radio",
+  "description": "神游电子节拍台",
+  "before": "UNKNOWN",
+  "after": "GB",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "Trip-hop 专项台（布里斯托曲风）"
+   }
+  ]
+ },
+ {
+  "id": "dir-trip-radio-5d4e1c5",
+  "name": "trip radio",
+  "description": "波兰神游电子台",
+  "before": "PL",
+  "after": "GB",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "播 Chemical Brothers、Z-Trip 一路的 trip-hop / big beat"
+   }
+  ]
+ },
+ {
+  "id": "dir-ella-radio-paris-cafe-5f7d439",
+  "name": "Ella Radio - Paris Café",
+  "description": "巴黎咖啡馆爵士",
+  "before": "DE",
+  "after": "FR",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "法语香颂与吉普赛爵士，法语人声过半"
+   }
+  ]
+ },
+ {
+  "id": "dir-nonstop-casiopea-fusion-radio-f7305a4",
+  "name": "Nonstop Casiopea - Fusion Radio",
+  "description": "卡西欧佩亚融合爵士",
+  "before": "UNKNOWN",
+  "after": "JP",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "Casiopea / T-Square 日系融合爵士"
+   }
+  ]
+ },
+ {
+  "id": "dir-chillhouse-live-12bcbea",
+  "name": "Chillhouse Live",
+  "description": "日夜 Chill House",
+  "before": "UNKNOWN",
+  "after": "DE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://chillhouse-live.com/impressum (text lives in https://chillhouse-live.com/assets/index-C7nNk78u.js)",
+    "quote": "Impressum - Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz) - Anbieter: Chillhouse Live ist ein Projekt von: Werbung&Events, Inhaber: Maik Blume (Einzelunternehmen), Mühlberger Straße 37b, 04874 Belgern-Schildau, Deutschland. Kontakt: Telefon: +49 34224 159966, E-Mail: info@chillhouse-live.com. Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE251461882. Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: Maik Blume"
+   },
+   {
+    "source": "Radio Browser (scope radioBrowserLead)",
+    "quote": "Chillhouse Live | Germany DE | Sachsen | votes 109"
+   }
+  ]
+ },
+ {
+  "id": "dir-chilltrax-301f3c5",
+  "name": "Chilltrax",
+  "description": "世界级 Chillout 台",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://www.chilltrax.com/",
+    "quote": "PLEASE DONATE Chilltrax is part of Electronic Music Radio Group (EMRG) , dedicated to supporting and promoting new, emerging electronic music artists. EMRG is a registered 501(c)(3) organization ; fundraising 'Goal for 2026 is USD 25,000' ; link http://www.floridaconsumerhelp.com/"
+   },
+   {
+    "source": "https://www.electronicmusicradiogroup.org/",
+    "quote": "Organization: Florida nonprofit corporation ; 'Electronic Music Radio Group, Inc. was incorporated in Florida in 2016 to operate and support independent internet radio services dedicated to electronic music.' ; 'serves listeners worldwide through Radio Danz and Chilltrax' ; 'recognized by the Internal Revenue Service as a tax-exempt 501(c)(3) public charity'"
+   },
+   {
+    "source": "Radio Browser (scope radioBrowserLead + candidates)",
+    "quote": "Chilltrax | The United States Of America US | Florida | votes 10322 ; 'Chilltrax (USA) 128k AAC+' (813) ; 'Chilltrax (USA) HQ 64k AAC+' (182)"
+   }
+  ]
+ },
+ {
+  "id": "dir-soundtrack-radio-station-f8cfc70",
+  "name": "Soundtrack Radio Station",
+  "description": "全天电影原声配乐",
+  "before": "UNKNOWN",
+  "after": "NL",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://soundtrackradiostation.com/ (About us section)",
+    "quote": "Soundtrack Radio station is a free radio station, based in the Netherlands."
+   },
+   {
+    "source": "https://soundtrackradiostation.com/ (Schedule block)",
+    "quote": "All times are CET (Amsterdam, Rome, Prague, Stockholm) and EST (New York, Philadelphia, Miami)"
+   },
+   {
+    "source": "https://soundtrackradiostation.com/contact.html",
+    "quote": "Contact us at info@soundtrackradiostation.com"
+   }
+  ]
+ },
+ {
+  "id": "dir-classical-king-fm-evergreen-channel-af6a037",
+  "name": "Classical KING FM - Evergreen Channel",
+  "description": "长青古典连播台",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "https://classicalking.org/contact-us (king.org redirects to classicalking.org)",
+    "quote": "Street Address Classical KING 363 Mercer Street, Suite #200 Seattle, WA 98109"
+   },
+   {
+    "source": "https://classicalking.org/about",
+    "quote": "Ranks in the top 5 most popular radio stations in the Seattle/Tacoma market ... Classical KING is co-located with Seattle Opera ... at Seattle Center, the cultural heart of the Pacific Northwest."
+   },
+   {
+    "source": "https://www.king.org/",
+    "quote": "Listener Supported Classical Music from the Pacific Northwest ... © 2026 Classical KING FM 98.1"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-bach-5bd05f8",
+  "name": "Calm Radio - Bach",
+  "description": "巴赫",
+  "before": "CA",
+  "after": "DE",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Bach → 德国"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-mozart-d90b7c0",
+  "name": "Calm Radio - Mozart",
+  "description": "莫扎特",
+  "before": "CA",
+  "after": "AT",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Mozart → 奥地利"
+   }
+  ]
+ },
+ {
+  "id": "dir-psyndora-chillout-f4c4346",
+  "name": "Psyndora Chillout",
+  "description": "迷幻缓拍氛围",
+  "before": "UNKNOWN",
+  "after": "GR",
+  "basis": "运营方所在地",
+  "confidence": "低",
+  "evidence": [
+   {
+    "source": "https://de1.api.radio-browser.info/json/stations/search?name=psyndora&order=votes&reverse=true",
+    "quote": "Psyndora Chillout | Greece GR | Hellas | language english | votes 2576 ; Psyndora Psytrance | Greece GR (561) ; Psyndora Chillout (psychill mount) | Greece GR (335)"
+   },
+   {
+    "source": "https://rdap.org/domain/psyndora.com",
+    "quote": "nameservers NS1.HDWEB.GR / NS2.HDWEB.GR (the station's own domain is delegated to a Greek web host); registration 2014-01-04 (eNom), last changed 2025-12-21"
+   },
+   {
+    "source": "http(s)://www.psyndora.com/ , https://psyndora.com/ , http://psyndora.com/",
+    "quote": "all timed out / HTTP 000 (site down); stream still live on cast.magicstreams.gr:9125/stream"
+   }
+  ]
+ },
+ {
+  "id": "dir-positively-reiki-2013647",
+  "name": "Positively Reiki",
+  "description": "灵气电台",
+  "before": "UNKNOWN",
+  "after": "AE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Positivity Radio — Aroha Ltd（阿联酋迪拜；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "dir-radio-acid-f226464",
+  "name": "Radio ACID",
+  "description": "酸爵士人声频道",
+  "before": "UNKNOWN",
+  "after": "US",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://radioacid.com/privacy.html",
+    "quote": "This Privacy Policy explains how Radio ACID (operated by Michael Garrod, sole proprietor) collects and uses information from listeners who sign up for Radio ACID text messages. Last updated November 13, 2026"
+   },
+   {
+    "source": "https://radioacid.com/",
+    "quote": "Text JOIN to (858) 585-7751 ... Consent is not a condition of any purchase. ... Message and data rates may apply. Reply STOP to unsubscribe at any time. Reply HELP for help. Carriers are not liable for delayed or undelivered messages."
+   },
+   {
+    "source": "radio-browser lead pre-fetched in scope file (community-maintained)",
+    "quote": "Radio ACID - Everything Chill. | The United States Of America / US | California | votes 20"
+   }
+  ]
+ },
+ {
+  "id": "dir-yumi-co-radio-36c9bc9",
+  "name": "Yumi Co. Radio",
+  "description": "Future Funk 与城市流行",
+  "before": "UNKNOWN",
+  "after": "JP",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "主题地名 / 日系曲种：Future Funk"
+   }
+  ]
+ },
+ {
+  "id": "dir-monte-carlo-chill-lounge-74864d9",
+  "name": "Monte Carlo Chill-Lounge",
+  "description": "多语酒廊电子",
+  "before": "RU",
+  "after": "MEDITERRANEAN",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "Ibiza 风格酒廊电子与 balearic"
+   }
+  ]
+ },
+ {
+  "id": "dir-positively-meditation-01f869d",
+  "name": "Positively Meditation",
+  "description": "冥想电台",
+  "before": "UNKNOWN",
+  "after": "AE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Positivity Radio — Aroha Ltd（阿联酋迪拜；隐私政策地址）"
+   }
+  ]
+ },
+ {
+  "id": "dir-music-radio-sleep-ee29909",
+  "name": "Music Radio Sleep",
+  "description": "助眠音乐台",
+  "before": "UNKNOWN",
+  "after": "FR",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Music Radio — AKINAÏ EURL（法国 Isère）"
+   }
+  ]
+ },
+ {
+  "id": "dir-atomic-radio-dopephonk-ac8b728",
+  "name": "Atomic Radio - Dopephonk",
+  "description": "重低音 Drift Phonk",
+  "before": "UNKNOWN",
+  "after": "DE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "atomicradio — Nabil Joumar（德国 Siegburg；Impressum）"
+   }
+  ]
+ },
+ {
+  "id": "dir-nightride-fm-e3925e5",
+  "name": "Nightride FM",
+  "description": "复古合成器主频道",
+  "before": "UNKNOWN",
+  "after": "AU",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Nightride FM — 官方 GitHub 组织 nightridefm（澳大利亚；提交时区 +1100）"
+   }
+  ]
+ },
+ {
+  "id": "dir-nightride-fm-darksynth-4726f56",
+  "name": "Nightride FM Darksynth",
+  "description": "暗色赛博合成器",
+  "before": "UNKNOWN",
+  "after": "AU",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Nightride FM — 官方 GitHub 组织 nightridefm（澳大利亚；提交时区 +1100）"
+   }
+  ]
+ },
+ {
+  "id": "dir-nightride-fm-ebsm-8aad5b7",
+  "name": "Nightride FM EBSM",
+  "description": "工业电子舞曲",
+  "before": "UNKNOWN",
+  "after": "AU",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Nightride FM — 官方 GitHub 组织 nightridefm（澳大利亚；提交时区 +1100）"
+   }
+  ]
+ },
+ {
+  "id": "dir-nightride-fm-horrorsynth-ed9124e",
+  "name": "Nightride FM Horrorsynth",
+  "description": "恐怖氛围合成器",
+  "before": "UNKNOWN",
+  "after": "AU",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Nightride FM — 官方 GitHub 组织 nightridefm（澳大利亚；提交时区 +1100）"
+   }
+  ]
+ },
+ {
+  "id": "dir-nightride-fm-spacesynth-f0ded26",
+  "name": "Nightride FM Spacesynth",
+  "description": "太空迪斯科合成器",
+  "before": "UNKNOWN",
+  "after": "AU",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "Nightride FM — 官方 GitHub 组织 nightridefm（澳大利亚；提交时区 +1100）"
+   }
+  ]
+ },
+ {
+  "id": "dir-rekt-network-7ea02dc",
+  "name": "Rekt Network",
+  "description": "合成器浪潮多频道",
+  "before": "UNKNOWN",
+  "after": "AU",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://rekt.network/",
+    "quote": "HTTP 403 to curl from this machine - the website could not be read; findings rest on the shared stream server and the nightride.fm integration"
+   },
+   {
+    "source": "https://stream.nightride.fm/status-json.xsl (Icecast status JSON)",
+    "quote": "\"admin\":\"admin@lissen.to\",\"host\":\"lissen.to\",\"location\":\"Lissen Radio Relay\"; instance_uuid ad01e1c1-5042-47ae-ace3-bab096056a84 serves the nightride/chillsynth/darksynth/datawave/ebsm/horrorsynth/spacesynth mounts AND rekt/rektify/rektory; identical JSON is served at https://stream.rekt.network/status-json.xsl"
+   },
+   {
+    "source": "https://nightride.fm/static/js/main.js?v=66",
+    "quote": "rektirc = new IRC({ ... feedURL: \"https://nightride.fm/irc\", wsURL: \"wss://irc.rekt.network:7000\" ... }) ; homepage shows a \"!Rekt.Network\" badge"
+   }
+  ]
+ },
+ {
+  "id": "dir-ncs-phonk-ff7f832",
+  "name": "NCS Phonk",
+  "description": "无版权 Phonk 节拍",
+  "before": "UNKNOWN",
+  "after": "NO",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "cliamp — White Rose / Bjarne Øverli（挪威奥斯陆）"
+   }
+  ]
+ },
+ {
+  "id": "dir-atomicradio-gaming-2cc4b99",
+  "name": "atomicradio Gaming",
+  "description": "游戏派对舞曲",
+  "before": "UNKNOWN",
+  "after": "DE",
+  "basis": "运营方所在地",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "来源级运营方映射",
+    "quote": "atomicradio — Nabil Joumar（德国 Siegburg；Impressum）"
+   }
+  ]
+ },
+ {
+  "id": "dir-phonk-nation-radio-b069473",
+  "name": "Phonk Nation Radio",
+  "description": "高人气 Phonk 电台",
+  "before": "UNKNOWN",
+  "after": "CZ",
+  "basis": "运营方所在地",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "https://radio.mxnticek.eu/api/station/phonk (AzuraCast public profile)",
+    "quote": "{\"name\": \"Phonk Nation Radio\", \"shortcode\": \"phonk\", \"url\": \"https://phonk.plainrock127.xyz\", \"timezone\": \"Europe/Prague\", \"description\": \"Giving you the Phonk you \"might\" need :)\"}"
+   },
+   {
+    "source": "https://radio.mxnticek.eu/api/stations (same AzuraCast instance)",
+    "quote": "Sibling stations on the panel: 'Rádio ABC' (description 'Vaše Rádio', timezone Europe/Prague), 'NRT Radio 1', 'Gem FM' (Europe/Vienna)"
+   },
+   {
+    "source": "Radio Browser (scope radioBrowserLead)",
+    "quote": "Phonk Nation Radio | Czechia CZ | Ústecký kraj | language english,slovak | votes 112"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-blues-53d0c0",
+  "name": "Calm Radio - Blues",
+  "description": "布鲁斯选曲",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "美国本土曲种：Blues"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-beethoven-7ce32e",
+  "name": "Calm Radio - Beethoven",
+  "description": "古典大师作品",
+  "before": "CA",
+  "after": "DE",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Beethoven → 德国"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-brahms-ddef73",
+  "name": "Calm Radio - Brahms",
+  "description": "古典大师作品",
+  "before": "CA",
+  "after": "DE",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Brahms → 德国"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-haydn-d7183b",
+  "name": "Calm Radio - Haydn",
+  "description": "古典大师作品",
+  "before": "CA",
+  "after": "AT",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Haydn → 奥地利"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-chopin-6bfbc1",
+  "name": "Calm Radio - Chopin",
+  "description": "古典大师作品",
+  "before": "CA",
+  "after": "PL",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Chopin → 波兰"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-big-band-2a28e8",
+  "name": "Calm Radio - Big Band",
+  "description": "爵士选曲",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "美国本土曲种：Big Band"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-be-bop-8368bd",
+  "name": "Calm Radio - Be Bop",
+  "description": "爵士选曲",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "美国本土曲种：Be Bop"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-strauss-ii-johann-a3d745",
+  "name": "Calm Radio - Strauss Ii, Johann",
+  "description": "古典大师作品",
+  "before": "CA",
+  "after": "AT",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Strauss → 奥地利"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-handel-d52348",
+  "name": "Calm Radio - Handel",
+  "description": "巴洛克作品",
+  "before": "CA",
+  "after": "DE",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Handel → 德国"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-stravinsky-f1671c",
+  "name": "Calm Radio - Stravinsky",
+  "description": "古典大师作品",
+  "before": "CA",
+  "after": "RU",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Stravinsky → 俄罗斯"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-telemann-205efc",
+  "name": "Calm Radio - Telemann",
+  "description": "巴洛克作品",
+  "before": "CA",
+  "after": "DE",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Telemann → 德国"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-vivaldi-512693",
+  "name": "Calm Radio - Vivaldi",
+  "description": "巴洛克作品",
+  "before": "CA",
+  "after": "IT",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Vivaldi → 意大利"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-tango-4b2bf0",
+  "name": "Calm Radio - Tango",
+  "description": "拉丁舞曲",
+  "before": "LATAM",
+  "after": "AR",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "探戈（阿根廷）"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-ravel-3a9d2c",
+  "name": "Calm Radio - Ravel",
+  "description": "古典大师作品",
+  "before": "CA",
+  "after": "FR",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Ravel → 法国"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-poulenc-6a9ef6",
+  "name": "Calm Radio - Poulenc",
+  "description": "古典大师作品",
+  "before": "CA",
+  "after": "FR",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Poulenc → 法国"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-bluegrass-347130",
+  "name": "Calm Radio - Bluegrass",
+  "description": "乡村民谣",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "美国本土曲种：Bluegrass"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-calm-country-54d0bd",
+  "name": "Calm Radio - Calm Country",
+  "description": "乡村民谣",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "乡村音乐（美国）"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-country-classics-372672",
+  "name": "Calm Radio - Country Classics",
+  "description": "乡村民谣",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "乡村音乐（美国）"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-country-rock-042538",
+  "name": "Calm Radio - Country Rock",
+  "description": "乡村民谣",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "乡村音乐（美国）"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-country-now-f812d4",
+  "name": "Calm Radio - Country Now",
+  "description": "乡村民谣",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "乡村音乐（美国）"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-aloha-e75439",
+  "name": "Calm Radio - Aloha",
+  "description": "夏威夷风",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "美国本土曲种：Aloha"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-doo-wop-7c4498",
+  "name": "Calm Radio - Doo-Wop",
+  "description": "灵歌与怀旧金曲",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "美国本土曲种：Doo-Wop"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-bar-italia-521ecf",
+  "name": "Calm Radio - Bar Italia",
+  "description": "轻音乐",
+  "before": "CA",
+  "after": "IT",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "Bar Italia（意大利咖啡馆音乐）"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-motown-3ebf19",
+  "name": "Calm Radio - Motown",
+  "description": "灵歌与怀旧金曲",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "美国本土曲种：Motown"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-gamelan-b39227",
+  "name": "Calm Radio - Gamelan",
+  "description": "轻音乐",
+  "before": "CA",
+  "after": "ID",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "Gamelan（印度尼西亚）"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-peaceful-bach-a708f9",
+  "name": "Calm Radio - Peaceful Bach",
+  "description": "巴洛克作品",
+  "before": "CA",
+  "after": "DE",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Bach → 德国"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-light-mozart-a38748",
+  "name": "Calm Radio - Light Mozart",
+  "description": "古典大师作品",
+  "before": "CA",
+  "after": "AT",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Mozart → 奥地利"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-dixieland-bbccbf",
+  "name": "Calm Radio - Dixieland",
+  "description": "灵歌与怀旧金曲",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "美国本土曲种：Dixieland"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-chinese-guqin-b38200",
+  "name": "Calm Radio - Chinese Guqin",
+  "description": "轻音乐",
+  "before": "CA",
+  "after": "CN",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "Chinese Guqin（中国古琴）"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-american-classical-composers-683f76",
+  "name": "Calm Radio - American Classical Composers",
+  "description": "古典音乐",
+  "before": "CA",
+  "after": "US",
+  "basis": "风格优先",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称 / 描述",
+    "quote": "美国本土曲种：American Classical"
+   }
+  ]
+ },
+ {
+  "id": "dir-mugen-radio-bd05bd1",
+  "name": "MUGEN Radio - 無限",
+  "description": "AI运营的筝韵Lofi台",
+  "before": "UNKNOWN",
+  "after": "JP",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "筝 + 日式\"凌晨三点\"美学"
+   }
+  ]
+ },
+ {
+  "id": "dir-calm-radio-debussy-5f4d4d3",
+  "name": "Calm Radio - Debussy",
+  "description": "德彪西",
+  "before": "CA",
+  "after": "FR",
+  "basis": "风格优先 · 作曲家",
+  "confidence": "高",
+  "evidence": [
+   {
+    "source": "频道名称",
+    "quote": "单一作曲家 Debussy → 法国"
+   }
+  ]
+ },
+ {
+  "id": "dir-somafm-suburbs-of-goa-4d37598",
+  "name": "SomaFM Suburbs of Goa",
+  "description": "南亚世界音乐与电子节拍",
+  "before": "US",
+  "after": "IN",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "南亚世界音乐节拍"
+   }
+  ]
+ },
+ {
+  "id": "dir-somafm-underground-80s-a97a712",
+  "name": "SomaFM Underground 80s",
+  "description": "80 年代合成器流行",
+  "before": "US",
+  "after": "GB",
+  "basis": "风格优先",
+  "confidence": "中",
+  "evidence": [
+   {
+    "source": "频道详情 / 运营方资料",
+    "quote": "1980 年代初英国 Synthpop 与 New Wave"
+   }
+  ]
+ }
+]

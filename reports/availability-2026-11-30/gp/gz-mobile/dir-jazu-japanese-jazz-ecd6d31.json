@@ -1,0 +1,37 @@
+{
+ "station": "dir-jazu-japanese-jazz-ecd6d31",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://tunein-live-b.cdnstream1.com/3885_128.mp3",
+ "measurement_id": "2WNhmBIY44ou0KdTf00021b5d",
+ "tested_at": "2026-11-30T12:57:57+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.24",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "JAZU - JAPANESE JAZZ - TuneIn Sampler",
+ "timings_ms": {
+  "total": 2382,
+  "dns": 87,
+  "tcp": 232,
+  "tls": 637,
+  "first_byte": 388,
+  "download": 1038
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

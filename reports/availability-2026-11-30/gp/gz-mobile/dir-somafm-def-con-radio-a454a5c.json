@@ -1,0 +1,37 @@
+{
+ "station": "dir-somafm-def-con-radio-a454a5c",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ice2.somafm.com/defcon-128-aac",
+ "measurement_id": "2zh8gP37vz6UooNtt00021b7P",
+ "tested_at": "2026-11-30T14:47:13+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "173.239.76.149",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "DEF CON Radio: SomaFM's year-round channel for DEF CON [SomaFM]",
+ "timings_ms": {
+  "total": 2222,
+  "dns": 0,
+  "tcp": 1188,
+  "tls": 556,
+  "first_byte": 297,
+  "download": 181
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

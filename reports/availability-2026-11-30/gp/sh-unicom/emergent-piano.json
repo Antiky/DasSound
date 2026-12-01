@@ -1,0 +1,37 @@
+{
+ "station": "emergent-piano",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://live.emergent.fm/hls/piano/live.m3u8",
+ "measurement_id": "281CxiqFy0aCw4X3500021b5M",
+ "tested_at": "2026-11-30T12:40:19+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "158.69.216.16",
+ "status": 200,
+ "content_type": "application/vnd.apple.mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 880,
+  "dns": 1,
+  "tcp": 323,
+  "tls": 282,
+  "first_byte": 274,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\r\n#EXT-X-TARGETDURATION:4\r\n#EXT-X-VERSION:3\r\n#EXT-X-MEDIA-SEQUENCE:115988\r\n#EXT-X-DISCONTINUITY-SEQUENCE:0\r\n#EXTINF:3.980,\r\nlive_115989.ts\r\n#EXTINF:4.040,\r\nlive_115990.ts\r\n#EXTINF:4.000,\r\nlive_115991.ts\r\n#EXTINF:4.000,\r\nlive_115992.ts\r\n#EXTINF:3.980,\r\nlive_115993.ts\r\n#EXTINF:4.000,\r\nlive_115994.ts\r\n#EXTINF:4.020,\r\nlive_115995.ts\r\n#EXTINF:4.000,\r\nlive_115996.ts\r\n"
+}

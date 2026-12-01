@@ -1,0 +1,41 @@
+{
+ "station": "dir-klassik-radio-piano-new-classics-30158c6",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.klassikradio.de/pianonewclassics/mp3-192/",
+ "measurement_id": "2RyqTI0OnrwEmtkIn00021b7l",
+ "tested_at": "2026-11-30T15:09:51+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": false,
+ "location": "https://klassikr.streamabc.net/klr_e1fchiop6r4_1umk-mp3-192-2741628?sABC=6o0q213r%230%239o26s2osn74736n8oo7382214870p6p7%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1796022590",
+ "resolved": "51.68.175.243",
+ "status": 302,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1496,
+  "dns": 877,
+  "tcp": 202,
+  "tls": 210,
+  "first_byte": 207,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

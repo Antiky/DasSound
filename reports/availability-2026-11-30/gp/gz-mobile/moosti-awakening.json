@@ -1,0 +1,37 @@
+{
+ "station": "moosti-awakening",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://www.moosti.com/sound/meditation/guided/awakening.ogg",
+ "measurement_id": "2t1tR6Ek9JzTJ4Eu300021b6A",
+ "tested_at": "2026-11-30T13:30:43+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.8.190",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 735,
+  "dns": 5,
+  "tcp": 170,
+  "tls": 185,
+  "first_byte": 371,
+  "download": 4
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

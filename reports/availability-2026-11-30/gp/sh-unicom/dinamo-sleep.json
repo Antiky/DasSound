@@ -1,0 +1,41 @@
+{
+ "station": "dinamo-sleep",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://channels.dinamo.fm:443/sleep-mp3",
+ "measurement_id": "291vZaU77GtAzQWkm00021b5a",
+ "tested_at": "2026-11-30T12:54:55+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "88.198.57.205",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "dinamo.fm sleep",
+ "timings_ms": {
+  "total": 751,
+  "dns": 82,
+  "tcp": 167,
+  "tls": 171,
+  "first_byte": 221,
+  "download": 110
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

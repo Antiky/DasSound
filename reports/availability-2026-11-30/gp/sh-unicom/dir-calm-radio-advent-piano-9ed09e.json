@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-advent-piano-9ed09e",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:17373/stream",
+ "measurement_id": "20DaXftpDHEUmn8O200021b7I",
+ "tested_at": "2026-11-30T14:40:55+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.103",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALM RADIO - ADVENT PIANO - Sampler",
+ "timings_ms": {
+  "total": 1283,
+  "dns": 1,
+  "tcp": 266,
+  "tls": 564,
+  "first_byte": 353,
+  "download": 99
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

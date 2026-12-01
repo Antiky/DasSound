@@ -1,0 +1,37 @@
+{
+ "station": "dir-naim-jazz-ed3b809",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://mscp3.live-streams.nl:8342/jazz-flac.flac",
+ "measurement_id": "2bnoAGZVPfaXRLCTb00021b6T",
+ "tested_at": "2026-11-30T13:49:51+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "45.85.191.134",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Naim Jazz",
+ "timings_ms": {
+  "total": 1767,
+  "dns": 360,
+  "tcp": 265,
+  "tls": 273,
+  "first_byte": 620,
+  "download": 249
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

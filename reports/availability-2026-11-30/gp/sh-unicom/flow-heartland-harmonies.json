@@ -1,0 +1,41 @@
+{
+ "station": "flow-heartland-harmonies",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/893260350.m4a",
+ "measurement_id": "2W3CzPukrcXG1HKy000021b6U",
+ "tested_at": "2026-11-30T13:50:58+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.61.133",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 721,
+  "dns": 10,
+  "tcp": 241,
+  "tls": 222,
+  "first_byte": 242,
+  "download": 6
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

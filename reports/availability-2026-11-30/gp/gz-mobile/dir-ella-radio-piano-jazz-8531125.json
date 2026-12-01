@@ -1,0 +1,37 @@
+{
+ "station": "dir-ella-radio-piano-jazz-8531125",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ella.stream44.radiohost.de/ella-piano-jazz_mp3-192",
+ "measurement_id": "2ZnjY8Hox1Q6EDG8u00021b5P",
+ "tested_at": "2026-11-30T12:43:33+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "167.235.179.173",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Piano Jazz",
+ "timings_ms": {
+  "total": 1386,
+  "dns": 0,
+  "tcp": 212,
+  "tls": 222,
+  "first_byte": 553,
+  "download": 399
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "nts-the-tube",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://audio-edge-kkqan.sin.d.radiomast.io/604b77cd-8cd4-4860-9bc8-8a6f45e1d497/hls.m3u8",
+ "measurement_id": "29AxmSXmyL0mb2Aq000021b8I",
+ "tested_at": "2026-11-30T15:42:25+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "206.189.44.80",
+ "status": 200,
+ "content_type": "audio/mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 143,
+  "dns": 5,
+  "tcp": 45,
+  "tls": 49,
+  "first_byte": 44,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=256000,CODECS=\"mp4a.40.2\"\nhttps://audio-edge-kkqan.sin.d.radiomast.io/604b77cd-8cd4-4860-9bc8-8a6f45e1d497/hls.m3u8?lsid=10096925610230151954\n"
+}

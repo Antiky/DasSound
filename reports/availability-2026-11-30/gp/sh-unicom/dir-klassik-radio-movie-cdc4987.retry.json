@@ -1,0 +1,41 @@
+{
+ "station": "dir-klassik-radio-movie-cdc4987",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://klassikr.streamabc.net/klr-movienational-aac-128-2085172?listenerid=f92f9549ff75fc1518e293afbab8daab",
+ "measurement_id": "2kHNJJ3yNZjTGOqR500021b8G",
+ "tested_at": "2026-11-30T15:40:50+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "37.59.30.237",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Klassik Radio Movie national",
+ "timings_ms": {
+  "total": 1893,
+  "dns": 1315,
+  "tcp": 170,
+  "tls": 176,
+  "first_byte": 230,
+  "download": 2
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

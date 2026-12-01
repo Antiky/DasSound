@@ -1,0 +1,37 @@
+{
+ "station": "paradise-global",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://stream.radioparadise.com/global-128",
+ "measurement_id": "2vHTtWqkl7ofzZG5I00021b6J",
+ "tested_at": "2026-11-30T13:39:40+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "107.155.95.114",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Radio Paradise: Global Mix (128k aac)",
+ "timings_ms": {
+  "total": 1455,
+  "dns": 1,
+  "tcp": 366,
+  "tls": 363,
+  "first_byte": 725,
+  "download": 0
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

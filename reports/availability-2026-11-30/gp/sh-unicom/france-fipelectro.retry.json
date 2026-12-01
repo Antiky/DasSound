@@ -1,0 +1,37 @@
+{
+ "station": "france-fipelectro",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://stream.radiofrance.fr/fipelectro/fipelectro.m3u8",
+ "measurement_id": "2Ocn6nVnaatHXWDe800021b89",
+ "tested_at": "2026-11-30T15:34:02+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": null,
+ "resolved": "174.37.54.20",
+ "status": null,
+ "content_type": "",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 15000,
+  "dns": 91,
+  "tcp": null,
+  "tls": 0,
+  "first_byte": null,
+  "download": null
+ },
+ "error": "Request timed out while establishing the TCP connection.",
+ "truncated": false,
+ "body_head": ""
+}

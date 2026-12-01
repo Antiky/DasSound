@@ -1,0 +1,37 @@
+{
+ "station": "dir-instrumental-101-ru-relax-fm-curated-25a4248",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://pub0201.101.ru/stream/pro/aac/64/28?",
+ "measurement_id": "23w1SF6bEudbgy6s700021b7e",
+ "tested_at": "2026-11-30T15:02:37+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "193.232.148.45",
+ "status": 200,
+ "content_type": "audio/aacp",
+ "looks_audio": true,
+ "icy_br": "64",
+ "icy_name": "Radio101",
+ "timings_ms": {
+  "total": 998,
+  "dns": 5,
+  "tcp": 249,
+  "tls": 252,
+  "first_byte": 281,
+  "download": 211
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <script>
+    const read = k => { try { const value = localStorage.getItem(k); if (value !== null) return JSON.parse(value); } catch {} try { const prefix = 'das-' + k + '='; return JSON.parse(decodeURIComponent(document.cookie.split('; ').find(s => s.startsWith(prefix))?.slice(prefix.length) ?? 'null')); } catch { return null; } };
+      document.documentElement.dataset.theme = (read('das.theme') ?? read('sound-box.v1.theme')) === 'light' ? 'light' : 'dark';
+      document.documentElement.dataset.palette = read('das.palette') || 'pine';
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="在线混合雨声、海浪、白噪音等环境音，为专注、放松和睡眠调出喜欢的声音。">
+  <meta name="theme-color" content="#0e1514">
+  <link rel="icon" href="/sound/assets/favicon.png">
+  <link rel="stylesheet" href="/sound/assets/icons.css?v=2">
+  <link rel="stylesheet" href="/sound/assets/style.css?v=11">
+  <script type="module" src="/sound/assets/app.js?v=20"></script>
+  <title>DasSound</title>
+</head>
+<body data-module="sound">
+  <header class="site-header">
+    <div class="page-width header-inner">
+      <nav class="module-nav" aria-label="切换模块">
+        <a href="/sound">DasRadio</a>
+        <a href="/sound/mixer" aria-current="page">DasSound</a>
+      </nav>
+      <button type="button" id="theme" class="icon-button" aria-label="切换至浅色主题" title="切换至浅色主题"><i class="icon icon-sun" aria-hidden="true"></i></button>
+    </div>
+  </header>
+
+  <main class="page-width mixer-page" data-view-page="sound">
+    <h1 class="mixer-title">DasSound</h1>
+    <section class="player" aria-label="DasSound">
+      <div class="visualizer">
+        <canvas id="visualizer" aria-hidden="true"></canvas>
+        <div class="visualizer-top">
+          <span class="playback-status"><span class="status-dot"></span><span id="status" role="status">已暂停</span></span>
+          <div class="view-options" role="group" aria-label="可视化样式">
+            <button type="button" class="icon-button" data-view="wave" aria-label="波形" title="波形" aria-pressed="true"><i class="icon icon-wave-sine" aria-hidden="true"></i></button>
+            <button type="button" class="icon-button" data-view="bars" aria-label="音柱" title="音柱" aria-pressed="false"><i class="icon icon-chart-bar" aria-hidden="true"></i></button>
+            <button type="button" class="icon-button" data-view="spectrum" aria-label="频谱" title="频谱" aria-pressed="false"><i class="icon icon-activity" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <div class="visualizer-bottom"><span id="mix-name"></span><span id="mix-count"></span></div>
+      </div>
+      <div class="transport">
+        <button type="button" id="play" class="play-button" disabled><i class="icon icon-player-play" aria-hidden="true"></i><span>播放</span></button>
+        <div class="master">
+          <button type="button" id="master-mute" class="text-button mute-button" aria-label="静音" aria-pressed="false"><i class="icon icon-volume" aria-hidden="true"></i><span>主音量</span></button>
+          <input type="range" id="master" min="0" max="100" value="100" aria-label="主音量">
+          <output for="master" id="master-value">100%</output>
+        </div>
+        <button type="button" id="timer" class="text-button"><i class="icon icon-clock" aria-hidden="true"></i><span>定时停止</span></button>
+      </div>
+      <p id="player-message" class="player-message" role="status" hidden></p>
+    </section>
+
+    <section class="section" aria-labelledby="preset-heading">
+      <div class="section-heading">
+        <h2 id="preset-heading">场景预设</h2>
+        <button type="button" id="manage" class="text-button"><i class="icon icon-bookmark" aria-hidden="true"></i><span>我的预设</span></button>
+      </div>
+      <div id="presets" class="preset-grid"></div>
+    </section>
+
+    <section class="section mixer" aria-labelledby="mixer-heading">
+      <div class="section-heading">
+        <h2 id="mixer-heading">声音混合</h2>
+        <div class="action-group">
+          <button type="button" id="share" class="text-button">分享混音</button>
+          <button type="button" id="clear" class="text-button"><i class="icon icon-rotate" aria-hidden="true"></i><span>清空混音</span></button>
+        </div>
+      </div>
+      <div id="tracks" class="track-grid"></div>
+    </section>
+    <noscript><p>请启用 JavaScript 以播放和混合声音。</p></noscript>
+  </main>
+
+  <footer class="page-width site-footer">Copyright © 2026 - All rights reserved by Antiky</footer>
+
+  <dialog data-view-extra="sound" id="timer-dialog" aria-labelledby="timer-heading">
+    <form id="timer-form">
+      <div class="dialog-heading">
+        <h2 id="timer-heading">定时停止</h2>
+        <button type="button" class="icon-button" data-close aria-label="关闭"><i class="icon icon-x" aria-hidden="true"></i></button>
+      </div>
+      <p class="dialog-description">到达设定时间后自动暂停播放。</p>
+      <div id="timer-options" class="timer-options">
+        <button type="button" data-minutes="15" aria-pressed="false">15 分钟</button>
+        <button type="button" data-minutes="30" aria-pressed="true">30 分钟</button>
+        <button type="button" data-minutes="60" aria-pressed="false">60 分钟</button>
+      </div>
+      <div class="form-row"><label for="minutes">自定义分钟数</label><input id="minutes" type="number" min="1" max="1440" value="30" required></div>
+      <label class="fade-option"><input id="fade-timer" type="checkbox"> 播放音量逐渐降低</label>
+      <div class="dialog-actions">
+        <button type="button" id="cancel-timer" class="text-button" hidden>取消定时</button>
+        <button type="submit" class="primary-button">开始定时</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog data-view-extra="sound" id="presets-dialog" aria-labelledby="my-presets-heading">
+    <div class="dialog-heading">
+      <h2 id="my-presets-heading">我的预设</h2>
+      <button type="button" class="icon-button" data-close aria-label="关闭"><i class="icon icon-x" aria-hidden="true"></i></button>
+    </div>
+    <form id="preset-form">
+      <label for="preset-name">保存当前混音</label>
+      <div class="save-row">
+        <input id="preset-name" maxlength="40" placeholder="输入预设名称" autocomplete="off" required>
+        <button type="submit" class="primary-button">保存</button>
+      </div>
+      <p id="preset-message" class="form-message" role="status"></p>
+    </form>
+    <div class="action-group preset-file-actions">
+      <button type="button" id="import-preset" class="text-button">导入预设</button>
+      <button type="button" id="export-mix" class="text-button">导出当前混音</button>
+      <input type="file" id="preset-file" accept=".json,application/json" hidden>
+    </div>
+    <div id="saved-presets" class="saved-presets"></div>
+  </dialog>
+
+  <dialog data-view-extra="sound" id="share-dialog" aria-labelledby="share-heading">
+    <div class="dialog-heading">
+      <h2 id="share-heading">分享混音</h2>
+      <button type="button" class="icon-button" data-close aria-label="关闭"><i class="icon icon-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="save-row">
+      <input id="share-url" type="url" aria-label="混音链接" readonly>
+      <button type="button" id="copy-share" class="primary-button">复制链接</button>
+    </div>
+    <p id="share-message" class="form-message" role="status"></p>
+  </dialog>
+</body>
+</html>

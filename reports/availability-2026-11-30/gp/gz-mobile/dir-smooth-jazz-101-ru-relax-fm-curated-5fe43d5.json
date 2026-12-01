@@ -1,0 +1,37 @@
+{
+ "station": "dir-smooth-jazz-101-ru-relax-fm-curated-5fe43d5",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://pub0201.101.ru/stream/trust/mp3/128/31?",
+ "measurement_id": "2l0ifQB7pRVzBcHxq00021b5L",
+ "tested_at": "2026-11-30T12:39:39+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "193.232.148.45",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": "101.ru: Smooth Jazz",
+ "timings_ms": {
+  "total": 1304,
+  "dns": 290,
+  "tcp": 249,
+  "tls": 264,
+  "first_byte": 280,
+  "download": 221
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

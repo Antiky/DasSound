@@ -1,0 +1,41 @@
+{
+ "station": "dir-radio-noordvaarder-reiki-400ba35",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://www1.radionoordvaarder.nl:8050/;",
+ "measurement_id": "2So682clD7cnWkawU00021b61",
+ "tested_at": "2026-11-30T13:21:40+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "81.172.237.183",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Radionoordvaarder Reiki",
+ "timings_ms": {
+  "total": 3355,
+  "dns": 402,
+  "tcp": 1317,
+  "tls": 650,
+  "first_byte": 348,
+  "download": 638
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

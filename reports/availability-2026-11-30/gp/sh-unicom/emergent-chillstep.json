@@ -1,0 +1,37 @@
+{
+ "station": "emergent-chillstep",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://live.emergent.fm/hls/chillstep/live.m3u8",
+ "measurement_id": "2Zz1lFNuzQoHsMrCG00021b5D",
+ "tested_at": "2026-11-30T12:31:39+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "158.69.216.16",
+ "status": 200,
+ "content_type": "application/vnd.apple.mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1394,
+  "dns": 292,
+  "tcp": 317,
+  "tls": 463,
+  "first_byte": 322,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\r\n#EXT-X-TARGETDURATION:4\r\n#EXT-X-VERSION:3\r\n#EXT-X-MEDIA-SEQUENCE:116202\r\n#EXT-X-DISCONTINUITY-SEQUENCE:0\r\n#EXTINF:4.000,\r\nlive_116203.ts\r\n#EXTINF:4.000,\r\nlive_116204.ts\r\n#EXTINF:4.000,\r\nlive_116205.ts\r\n#EXTINF:4.000,\r\nlive_116206.ts\r\n#EXTINF:4.000,\r\nlive_116207.ts\r\n#EXTINF:4.000,\r\nlive_116208.ts\r\n#EXTINF:3.980,\r\nlive_116209.ts\r\n#EXTINF:4.000,\r\nlive_116210.ts\r\n"
+}

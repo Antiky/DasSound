@@ -1,0 +1,41 @@
+{
+ "station": "dir-night-drive-radio-50d6528",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://a5.asurahosting.com:7920/radio.mp3",
+ "measurement_id": "2uc2jxQoXtkKcvqhH00021b84",
+ "tested_at": "2026-11-30T15:28:20+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "65.21.195.49",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": "Night Drive Radio – Synthwave & Retrowave",
+ "timings_ms": {
+  "total": 2751,
+  "dns": 208,
+  "tcp": 1302,
+  "tls": 774,
+  "first_byte": 225,
+  "download": 242
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

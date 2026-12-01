@@ -1,0 +1,37 @@
+{
+ "station": "ucla-mandarin-2",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://d1cy5zxxhbcbkk.cloudfront.net/guided-meditations/Mandarin-breathsoundbody.mp3",
+ "measurement_id": "2b5U8R65FJziBGFO700021b5r",
+ "tested_at": "2026-11-30T13:11:22+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "3.173.209.76",
+ "status": 200,
+ "content_type": "audio/mp3",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1216,
+  "dns": 135,
+  "tcp": 49,
+  "tls": 405,
+  "first_byte": 624,
+  "download": 3
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

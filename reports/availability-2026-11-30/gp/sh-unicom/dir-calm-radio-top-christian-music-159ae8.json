@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-top-christian-music-159ae8",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:26093/stream",
+ "measurement_id": "2AKKGI1VxflEDTpIX00021b79",
+ "tested_at": "2026-11-30T14:31:57+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.102",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALM RADIO - TOP CHRISTIAN MUSIC - Sampler",
+ "timings_ms": {
+  "total": 2371,
+  "dns": 22,
+  "tcp": 378,
+  "tls": 628,
+  "first_byte": 420,
+  "download": 923
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

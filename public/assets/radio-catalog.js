@@ -1,0 +1,49 @@
+import { scenes, sources as baseSources, stations as baseStations } from './radio-data.js?v=6';
+import { flowTracks } from './flow-tracks.js?v=3';
+import { extraSources, extraStations } from './radio-extra.js?v=6';
+import { importedSources, importedStations } from './radio-imported.js?v=2';
+import { stationMetadata } from './radio-metadata.js?v=6';
+import { languageByStation, radioLanguages } from './radio-language.js?v=3';
+import { genreByStation, radioGenres } from './radio-genres.js?v=1';
+import { retestSources, retestStations } from './radio-retest-sources.js?v=2';
+import { coverAdditions } from './radio-cover-additions.js';
+
+const sources = { ...baseSources, ...extraSources, ...importedSources, ...retestSources };
+const sceneLabels = Object.fromEntries(scenes.map(scene => [scene.id, scene.label]));
+const typeByMode = { playlist: 'playlist', live: 'broadcast', hls: 'broadcast', loop: 'single', track: 'single' };
+const stations = [...baseStations, ...extraStations, ...importedStations, ...retestStations].map((station) => {
+  const metadata = stationMetadata[station.id];
+  const coverAddition = !(metadata?.cover ?? station.cover) ? coverAdditions[station.id] : undefined;
+  const recordedLanguage = metadata?.languageCode ?? station.languageCode ?? languageByStation[station.id];
+  const languageCode = Object.hasOwn(radioLanguages, recordedLanguage) ? recordedLanguage : 'und';
+  const recordedGenre = metadata?.genre ?? station.genre ?? genreByStation[station.id];
+  const genre = Object.hasOwn(radioGenres, recordedGenre) ? recordedGenre : 'variety';
+  // Multi-genre tags: primary first, extras limited to the same vocabulary.
+  const genreSet = Array.isArray(station.genres) ? station.genres : metadata?.genres;
+  const genres = Array.isArray(genreSet)
+    ? [...new Set([genre, ...genreSet.filter(g => Object.hasOwn(radioGenres, g))])]
+    : [genre];
+  return {
+    ...station,
+    ...metadata,
+    ...coverAddition,
+    genre,
+    genres,
+    languageCode,
+    language: radioLanguages[languageCode],
+  };
+});
+
+function sourcePage(station) {
+  return station.origin ?? sources[station.source].url;
+}
+
+function trackList(station) {
+  return station.tracks ?? flowTracks[station.url];
+}
+
+function trackTitle(track, index) {
+  return track?.title || '第 ' + (index + 1) + ' 首';
+}
+
+export { scenes, sources, stations, sceneLabels, typeByMode, radioGenres, radioLanguages, sourcePage, trackList, trackTitle };

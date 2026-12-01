@@ -1,0 +1,37 @@
+{
+ "station": "moosti-tokyo-night-walk",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://www.moosti.com/sound/lofi/tokyo-night-walk.ogg",
+ "measurement_id": "2edTcq9Oox0oriu5w00021b68",
+ "tested_at": "2026-11-30T13:28:53+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.130.153",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 3758,
+  "dns": 1258,
+  "tcp": 283,
+  "tls": 739,
+  "first_byte": 1026,
+  "download": 452
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

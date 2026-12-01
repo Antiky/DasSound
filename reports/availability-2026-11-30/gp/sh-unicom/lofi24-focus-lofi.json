@@ -1,0 +1,37 @@
+{
+ "station": "lofi24-focus-lofi",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://lofiradio24.com/static/audio/focus-lofi.mp3",
+ "measurement_id": "2kzENBjdnVus85vUg00021b58",
+ "tested_at": "2026-11-30T12:26:44+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.17.114",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1246,
+  "dns": 325,
+  "tcp": 245,
+  "tls": 266,
+  "first_byte": 406,
+  "download": 4
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

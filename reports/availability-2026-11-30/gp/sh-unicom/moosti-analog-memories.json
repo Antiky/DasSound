@@ -1,0 +1,37 @@
+{
+ "station": "moosti-analog-memories",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://www.moosti.com/sound/lofi/analog-memories.ogg",
+ "measurement_id": "2XhA8EdCFbx0vBwbm00021b7c",
+ "tested_at": "2026-11-30T15:00:11+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.8.190",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 2852,
+  "dns": 194,
+  "tcp": 225,
+  "tls": 326,
+  "first_byte": 482,
+  "download": 1625
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

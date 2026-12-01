@@ -1,0 +1,37 @@
+{
+ "station": "dir-lounge-fm-100-austria-070e965",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://s35.derstream.net/100austria.mp3",
+ "measurement_id": "2XV14bFpNZQbTX2C300021b5Z",
+ "tested_at": "2026-11-30T12:53:18+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "144.76.92.71",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "",
+ "timings_ms": {
+  "total": 2584,
+  "dns": 520,
+  "tcp": 226,
+  "tls": 630,
+  "first_byte": 594,
+  "download": 614
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-listnr-lofi-study-beats-ccc1e3a",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://sa46.scastream.com.au/live/lo-fi.stream/playlist.m3u8",
+ "measurement_id": "2T2JopYVGnDtAE2ZH00021b6l",
+ "tested_at": "2026-11-30T14:07:34+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "66.85.89.171",
+ "status": 200,
+ "content_type": "application/vnd.apple.mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1069,
+  "dns": 62,
+  "tcp": 212,
+  "tls": 419,
+  "first_byte": 376,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\r\n#EXT-X-STREAM-INF:BANDWIDTH=63000,CODECS=\"mp4a.40.5\"\r\nhttps://sa46.scastream.com.au:443/live/lo-fi.stream/playlist.m3u8?listeningSessionID=6ab4da2200697115_5781630_LPZfR4DL_NjYuODUuODkuMTcxOjgw_000000e3wlf&downloadSessionID=0\r\n"
+}

@@ -1,0 +1,41 @@
+{
+ "station": "dir-ella-radio-mellow-jazz-e2892c9",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ella.stream44.radiohost.de/ella-mellow-jazz_mp3-192",
+ "measurement_id": "2rvZtabO7XWNnH2kl00021b7H",
+ "tested_at": "2026-11-30T14:39:14+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "167.235.179.173",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Mellow Jazz",
+ "timings_ms": {
+  "total": 3549,
+  "dns": 2575,
+  "tcp": 153,
+  "tls": 159,
+  "first_byte": 263,
+  "download": 399
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

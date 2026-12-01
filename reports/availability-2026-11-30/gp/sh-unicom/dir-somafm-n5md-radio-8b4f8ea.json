@@ -1,0 +1,37 @@
+{
+ "station": "dir-somafm-n5md-radio-8b4f8ea",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ice2.somafm.com/n5md-128-mp3",
+ "measurement_id": "2ge60yP6x96TBXeqR00021b7J",
+ "tested_at": "2026-11-30T14:41:23+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "173.239.76.149",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "n5md Radio. Emotional Experiments in Music. [SomaFM]",
+ "timings_ms": {
+  "total": 1050,
+  "dns": 78,
+  "tcp": 197,
+  "tls": 249,
+  "first_byte": 306,
+  "download": 220
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

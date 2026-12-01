@@ -1,0 +1,41 @@
+{
+ "station": "nts-the-tube",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.radiomast.io/604b77cd-8cd4-4860-9bc8-8a6f45e1d497/hls.m3u8",
+ "measurement_id": "2hpmOse2l2YP6wNSK00021b75",
+ "tested_at": "2026-11-30T14:27:47+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": false,
+ "location": "https://audio-edge-kkqan.sin.d.radiomast.io/604b77cd-8cd4-4860-9bc8-8a6f45e1d497/hls.m3u8",
+ "resolved": "168.119.68.93",
+ "status": 302,
+ "content_type": "text/html",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1236,
+  "dns": 418,
+  "tcp": 266,
+  "tls": 279,
+  "first_byte": 273,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

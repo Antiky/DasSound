@@ -1,0 +1,41 @@
+{
+ "station": "lautfm-ayurveda-lounge",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://ayurveda-lounge.stream.laut.fm/ayurveda-lounge?uuid=1cc062ab-0a8d-67e5-7a41-65e9798d87ed&t302=2026-11-30_06-56-22",
+ "measurement_id": "2C4m4YawkPxtHNC0i00021b8G",
+ "tested_at": "2026-11-30T15:40:24+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "80.255.8.196",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Ayurveda Lounge",
+ "timings_ms": {
+  "total": 2315,
+  "dns": 1134,
+  "tcp": 216,
+  "tls": 220,
+  "first_byte": 745,
+  "download": 0
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

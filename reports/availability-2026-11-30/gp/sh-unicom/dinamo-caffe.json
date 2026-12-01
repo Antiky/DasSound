@@ -1,0 +1,41 @@
+{
+ "station": "dinamo-caffe",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://channels.dinamo.fm:443/caffe-mp3",
+ "measurement_id": "2c1lob3lydpD3uNAl00021b59",
+ "tested_at": "2026-11-30T12:27:48+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "88.198.57.205",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "dinamo.fm caffe",
+ "timings_ms": {
+  "total": 878,
+  "dns": 244,
+  "tcp": 158,
+  "tls": 163,
+  "first_byte": 179,
+  "download": 134
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-meditate-afa3277",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:29428/stream",
+ "measurement_id": "2GQQ1W9o0un7uKrKt00021b7D",
+ "tested_at": "2026-11-30T14:35:13+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "MEDITATE - ROYALTY FREE - Sampler",
+ "timings_ms": {
+  "total": 4721,
+  "dns": 80,
+  "tcp": 243,
+  "tls": 3313,
+  "first_byte": 336,
+  "download": 749
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

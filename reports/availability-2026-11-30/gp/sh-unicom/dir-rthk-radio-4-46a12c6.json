@@ -1,0 +1,37 @@
+{
+ "station": "dir-rthk-radio-4-46a12c6",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8",
+ "measurement_id": "22msY5Vmkfdiz2AtD00021b6J",
+ "tested_at": "2026-11-30T13:39:33+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "23.208.12.133",
+ "status": 200,
+ "content_type": "application/x-mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1248,
+  "dns": 136,
+  "tcp": 356,
+  "tls": 359,
+  "first_byte": 397,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-VERSION:2\n#EXT-X-STREAM-INF:BANDWIDTH=70400,CODECS=\"mp4a.40.2\"\nindex_64_a.m3u8\n\n"
+}

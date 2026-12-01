@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-the-intrinsic-frequency-8c9959",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:22332/stream",
+ "measurement_id": "2eL8z0smS0JqqeR5600021b5T",
+ "tested_at": "2026-11-30T12:47:50+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1962,
+  "dns": 46,
+  "tcp": 288,
+  "tls": 1025,
+  "first_byte": 309,
+  "download": 294
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

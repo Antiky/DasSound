@@ -1,0 +1,41 @@
+{
+ "station": "dir-fluxfm-chillhop-8aefaf5",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://fluxfm.streamabc.net/flx-chillhop-mp3-320-1595440?sABC=6o0q1r0r%230%232q809s8547or1n54547p78nq465qop30%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1796021774",
+ "measurement_id": "2Gh0cqY5rDvuTJ4Jx00021b8N",
+ "tested_at": "2026-11-30T15:47:11+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "138.201.197.108",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "ChillHop",
+ "timings_ms": {
+  "total": 1809,
+  "dns": 959,
+  "tcp": 262,
+  "tls": 268,
+  "first_byte": 318,
+  "download": 2
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

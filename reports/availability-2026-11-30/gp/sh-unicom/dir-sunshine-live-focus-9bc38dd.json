@@ -1,0 +1,37 @@
+{
+ "station": "dir-sunshine-live-focus-9bc38dd",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.sunshine-live.de/focus/mp3-192/stream.sunshine-live.de/",
+ "measurement_id": "2c0IXrEkzuY0o5YRf00021b6W",
+ "tested_at": "2026-11-30T13:52:27+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://sunsl.streamabc.net/sunsl-sunslxzzupaaj5xv63-mp3-192-2213578?sABC=6o0q0s1n%230%232q809s8547or1n54547p78nq465qop30%23fgernz.fhafuvar-yvir.qr&aw_0_1st.playerid=stream.sunshine-live.de&amsparams=playerid:stream.sunshine-live.de;skey:1796017946",
+ "resolved": "51.68.175.243",
+ "status": 302,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 2617,
+  "dns": 2029,
+  "tcp": 191,
+  "tls": 204,
+  "first_byte": 193,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

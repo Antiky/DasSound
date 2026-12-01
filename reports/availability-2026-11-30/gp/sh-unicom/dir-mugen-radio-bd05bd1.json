@@ -1,0 +1,41 @@
+{
+ "station": "dir-mugen-radio-bd05bd1",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://mugenradio.com/hls/live.m3u8",
+ "measurement_id": "2CVCsC7QseWxzVdZA00021b7q",
+ "tested_at": "2026-11-30T15:14:15+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "163.172.75.204",
+ "status": 200,
+ "content_type": "application/vnd.apple.mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1115,
+  "dns": 478,
+  "tcp": 208,
+  "tls": 218,
+  "first_byte": 211,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:4\n#EXT-X-MEDIA-SEQUENCE:6016\n#EXTINF:4.000000,\nlive6016.m4s\n#EXTINF:4.000000,\nlive6017.m4s\n#EXTINF:4.000000,\nlive6018.m4s\n#EXTINF:4.000000,\nlive6019.m4s\n#EXTINF:4.000000,\nlive6020.m4s\n#EXTINF:4.000000,\nlive6021.m4s\n#EXTINF:4.000000,\nlive6022.m4s\n#EXTINF:4.000000,\nlive6023.m4s\n#EXTINF:4.000000,\nlive6024.m4s\n#EXTINF:4.000000,\nlive6025.m4s\n"
+}

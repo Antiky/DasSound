@@ -1,0 +1,35 @@
+{
+ "station": "emergent-chillstep",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://live.emergent.fm/hls/chillstep/live.m3u8",
+ "measurement_id": "2t2lpY6P8vFYAC0G100021b4z",
+ "tested_at": "2026-11-30T12:17:44+0800",
+ "ok": true,
+ "probe": {
+  "city": null,
+  "asn": null,
+  "network": null,
+  "tags": null
+ },
+ "location": null,
+ "resolved": "158.69.216.16",
+ "status": 200,
+ "content_type": "application/vnd.apple.mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 812,
+  "dns": 5,
+  "tcp": 265,
+  "tls": 275,
+  "first_byte": 267,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\r\n#EXT-X-TARGETDURATION:4\r\n#EXT-X-VERSION:3\r\n#EXT-X-MEDIA-SEQUENCE:115990\r\n#EXT-X-DISCONTINUITY-SEQUENCE:0\r\n#EXTINF:4.000,\r\nlive_115991.ts\r\n#EXTINF:4.000,\r\nlive_115992.ts\r\n#EXTINF:4.000,\r\nlive_115993.ts\r\n#EXTINF:4.000,\r\nlive_115994.ts\r\n#EXTINF:4.000,\r\nlive_115995.ts\r\n#EXTINF:4.000,\r\nlive_115996.ts\r\n#EXTINF:3.980,\r\nlive_115997.ts\r\n#EXTINF:4.000,\r\nlive_115998.ts\r\n"
+}

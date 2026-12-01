@@ -1,0 +1,41 @@
+{
+ "station": "france-fiphiphop",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://stream.radiofrance.fr/fiphiphop/fiphiphop.m3u8",
+ "measurement_id": "20woPntFqm33JT8fr00021b89",
+ "tested_at": "2026-11-30T15:34:10+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": false,
+ "location": null,
+ "resolved": "108.160.169.181",
+ "status": null,
+ "content_type": "",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 15000,
+  "dns": 7,
+  "tcp": null,
+  "tls": 0,
+  "first_byte": null,
+  "download": null
+ },
+ "error": "Request timed out while establishing the TCP connection.",
+ "truncated": false,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "nature247-meditation",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ec6.yesstreaming.net:2985/stream",
+ "measurement_id": "2Z9IrSm1YiZ9Y3P0w00021b6A",
+ "tested_at": "2026-11-30T13:30:56+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "208.115.214.14",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "64",
+ "icy_name": "24/7 Meditation Radio",
+ "timings_ms": {
+  "total": 922,
+  "dns": 106,
+  "tcp": 195,
+  "tls": 213,
+  "first_byte": 208,
+  "download": 200
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

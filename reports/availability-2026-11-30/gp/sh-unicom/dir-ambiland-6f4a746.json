@@ -1,0 +1,41 @@
+{
+ "station": "dir-ambiland-6f4a746",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://radio.ambiland.space/live.mp3",
+ "measurement_id": "2iLXQhOxgJGWIkMiS00021b7G",
+ "tested_at": "2026-11-30T14:38:45+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "89.167.17.234",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Ambiland",
+ "timings_ms": {
+  "total": 1967,
+  "dns": 466,
+  "tcp": 378,
+  "tls": 357,
+  "first_byte": 384,
+  "download": 382
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

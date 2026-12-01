@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-advent-piano-9ed09e",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:17373/stream",
+ "measurement_id": "2rohY8SZEkBKEnMQF00021b75",
+ "tested_at": "2026-11-30T14:27:56+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALM RADIO - ADVENT PIANO - Sampler",
+ "timings_ms": {
+  "total": 2066,
+  "dns": 1,
+  "tcp": 233,
+  "tls": 1414,
+  "first_byte": 333,
+  "download": 85
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

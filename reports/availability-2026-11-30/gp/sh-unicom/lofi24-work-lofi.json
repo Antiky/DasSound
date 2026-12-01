@@ -1,0 +1,37 @@
+{
+ "station": "lofi24-work-lofi",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://lofiradio24.com/static/audio/work-lofi.mp3",
+ "measurement_id": "2PfiCKqHhIFMEGK1C00021b5e",
+ "tested_at": "2026-11-30T12:58:59+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.175.198",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1511,
+  "dns": 183,
+  "tcp": 388,
+  "tls": 335,
+  "first_byte": 524,
+  "download": 81
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

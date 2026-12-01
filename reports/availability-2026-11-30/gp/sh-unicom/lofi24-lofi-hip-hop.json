@@ -1,0 +1,41 @@
+{
+ "station": "lofi24-lofi-hip-hop",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://lofiradio24.com/static/audio/lofi-hip-hop.mp3",
+ "measurement_id": "2Mj0dU51yaQhCFkDO00021b6z",
+ "tested_at": "2026-11-30T14:21:59+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.17.114",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 6079,
+  "dns": 68,
+  "tcp": 225,
+  "tls": 3439,
+  "first_byte": 938,
+  "download": 1409
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

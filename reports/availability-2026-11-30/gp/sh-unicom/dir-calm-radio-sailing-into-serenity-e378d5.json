@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-sailing-into-serenity-e378d5",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:10391/stream",
+ "measurement_id": "2lIt9OYKVJozczQ9l00021b7N",
+ "tested_at": "2026-11-30T14:45:24+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.103",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 3376,
+  "dns": 13,
+  "tcp": 298,
+  "tls": 2461,
+  "first_byte": 308,
+  "download": 296
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

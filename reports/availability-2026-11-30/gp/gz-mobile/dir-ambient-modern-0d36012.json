@@ -1,0 +1,37 @@
+{
+ "station": "dir-ambient-modern-0d36012",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://radio.stereoscenic.com/mod-h",
+ "measurement_id": "2ISRQbjCSwfa7Lry900021b7M",
+ "tested_at": "2026-11-30T14:44:37+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "163.172.169.217",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "256",
+ "icy_name": "Ambient Modern",
+ "timings_ms": {
+  "total": 1879,
+  "dns": 4,
+  "tcp": 244,
+  "tls": 881,
+  "first_byte": 502,
+  "download": 248
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

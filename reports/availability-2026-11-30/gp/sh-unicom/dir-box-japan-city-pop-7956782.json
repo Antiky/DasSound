@@ -1,0 +1,37 @@
+{
+ "station": "dir-box-japan-city-pop-7956782",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://play.streamafrica.net/japancitypop",
+ "measurement_id": "2LsQVUWPclbywKbXZ00021b84",
+ "tested_at": "2026-11-30T15:29:04+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://boxradio-edge-00.streamafrica.net/jpopchill",
+ "resolved": "172.67.191.9",
+ "status": 302,
+ "content_type": "text/plain",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 3007,
+  "dns": 226,
+  "tcp": 298,
+  "tls": 2098,
+  "first_byte": 385,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "Redirecting to https://boxradio-edge-00.streamafrica.net/jpopchill"
+}

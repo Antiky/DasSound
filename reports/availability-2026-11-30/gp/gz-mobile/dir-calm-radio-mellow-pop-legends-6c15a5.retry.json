@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-mellow-pop-legends-6c15a5",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:16228/stream",
+ "measurement_id": "2LmCYUPha9Jkh1mJ700021b88",
+ "tested_at": "2026-11-30T15:32:11+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.101",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Mellow Pop Legends",
+ "timings_ms": {
+  "total": 1129,
+  "dns": 4,
+  "tcp": 226,
+  "tls": 500,
+  "first_byte": 308,
+  "download": 91
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

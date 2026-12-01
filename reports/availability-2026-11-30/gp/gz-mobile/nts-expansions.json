@@ -1,0 +1,37 @@
+{
+ "station": "nts-expansions",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.radiomast.io/69ccea30-e40f-4b77-bcbd-c56ff35cb153/hls.m3u8",
+ "measurement_id": "2NzNlSE8okP7urPAj00021b77",
+ "tested_at": "2026-11-30T14:29:26+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://audio-edge-kkqan.sin.d.radiomast.io/69ccea30-e40f-4b77-bcbd-c56ff35cb153/hls.m3u8",
+ "resolved": "64.62.163.150",
+ "status": 302,
+ "content_type": "text/html",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 764,
+  "dns": 5,
+  "tcp": 246,
+  "tls": 258,
+  "first_byte": 255,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

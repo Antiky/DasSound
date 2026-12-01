@@ -1,0 +1,37 @@
+{
+ "station": "dir-synthwaveradio-eu-6c73abd",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://stream.synthwaveradio.eu/listen/synthwaveradio.eu/radio.mp3",
+ "measurement_id": "2p5qW8rQv9Pc2aJC000021b78",
+ "tested_at": "2026-11-30T14:30:44+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.69.129",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "SynthwaveRadio.eu",
+ "timings_ms": {
+  "total": 1187,
+  "dns": 68,
+  "tcp": 152,
+  "tls": 159,
+  "first_byte": 783,
+  "download": 25
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

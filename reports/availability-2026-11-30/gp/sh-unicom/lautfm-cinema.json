@@ -1,0 +1,41 @@
+{
+ "station": "lautfm-cinema",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.laut.fm/soft-lounge-cinema",
+ "measurement_id": "2msWPTfKGgIJoCK2N00021b7K",
+ "tested_at": "2026-11-30T14:42:29+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": false,
+ "location": "https://soft-lounge-cinema.stream.laut.fm/soft-lounge-cinema?uuid=20376f90-781d-4c3e-2157-f479559cf6e4&t302=2026-11-30_07-42-26",
+ "resolved": "80.255.8.196",
+ "status": 302,
+ "content_type": "text/html",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 549,
+  "dns": 11,
+  "tcp": 176,
+  "tls": 185,
+  "first_byte": 177,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

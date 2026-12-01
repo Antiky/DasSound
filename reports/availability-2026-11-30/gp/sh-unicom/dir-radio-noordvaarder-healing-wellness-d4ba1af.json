@@ -1,0 +1,37 @@
+{
+ "station": "dir-radio-noordvaarder-healing-wellness-d4ba1af",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://www1.radionoordvaarder.nl:8300/;",
+ "measurement_id": "2ISDbQXH9dMDCD1LB00021b6C",
+ "tested_at": "2026-11-30T13:32:05+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "81.172.237.183",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Radio Noordvaarder Healing Wellness",
+ "timings_ms": {
+  "total": 2181,
+  "dns": 635,
+  "tcp": 333,
+  "tls": 584,
+  "first_byte": 347,
+  "download": 282
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

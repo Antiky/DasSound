@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-ethereal-tones-5b8fba",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:25564/stream",
+ "measurement_id": "2PCRPrBg55zRO1l9i00021b76",
+ "tested_at": "2026-11-30T14:28:35+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": null,
+ "content_type": "",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 14998,
+  "dns": 3,
+  "tcp": null,
+  "tls": 0,
+  "first_byte": null,
+  "download": null
+ },
+ "error": "Request timed out while establishing the TCP connection.",
+ "truncated": false,
+ "body_head": ""
+}

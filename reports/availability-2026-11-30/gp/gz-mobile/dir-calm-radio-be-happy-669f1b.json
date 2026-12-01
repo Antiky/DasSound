@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-be-happy-669f1b",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:14032/stream",
+ "measurement_id": "2Ro7BwMwHczhjVcmx00021b7B",
+ "tested_at": "2026-11-30T14:33:26+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.105",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "BE HAPPY - Sampler",
+ "timings_ms": {
+  "total": 1128,
+  "dns": 4,
+  "tcp": 232,
+  "tls": 480,
+  "first_byte": 317,
+  "download": 95
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

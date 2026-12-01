@@ -1,0 +1,37 @@
+{
+ "station": "dir-the-indie-beat-radio-ambient-fb5cbb0",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://azura.theindiebeat.fm/listen/the_indie_beat_radio_-_ambient/radio.mp3",
+ "measurement_id": "2xbMCq0VuYpUmK6zY00021b5A",
+ "tested_at": "2026-11-30T12:28:28+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "178.156.141.235",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "The Indie Beat Radio - Ambient",
+ "timings_ms": {
+  "total": 2163,
+  "dns": 277,
+  "tcp": 457,
+  "tls": 752,
+  "first_byte": 413,
+  "download": 264
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

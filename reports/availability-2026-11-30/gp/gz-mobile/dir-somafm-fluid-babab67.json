@@ -1,0 +1,37 @@
+{
+ "station": "dir-somafm-fluid-babab67",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ice2.somafm.com/fluid-128-mp3",
+ "measurement_id": "28XMQ7eAWaduoZ3pS00021b6R",
+ "tested_at": "2026-11-30T13:47:40+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "173.239.76.149",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Fluid: Drown in the electronic sound of instrumental hiphop, future soul and liquid trap. [SomaFM]",
+ "timings_ms": {
+  "total": 923,
+  "dns": 1,
+  "tcp": 179,
+  "tls": 192,
+  "first_byte": 262,
+  "download": 289
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-somafm-bossa-beyond-4b74b47",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ice5.somafm.com/bossa-256-mp3",
+ "measurement_id": "2Kjy4kGuaV5ucGPyt00021b7g",
+ "tested_at": "2026-11-30T15:05:00+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "198.24.44.211",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "256",
+ "icy_name": "Bossa Beyond (Special): Silky-smooth, laid-back Brazilian-style rhythms of Bossa Nova, Samba and beyond [SomaFM]",
+ "timings_ms": {
+  "total": 1195,
+  "dns": 471,
+  "tcp": 177,
+  "tls": 186,
+  "first_byte": 279,
+  "download": 82
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

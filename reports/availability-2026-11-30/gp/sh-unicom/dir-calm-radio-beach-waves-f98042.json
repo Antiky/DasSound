@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-beach-waves-f98042",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:22426/stream",
+ "measurement_id": "288UN36wVsS4nnteI00021b7M",
+ "tested_at": "2026-11-30T14:44:14+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALM RADIO - BEACH WAVES - Sampler",
+ "timings_ms": {
+  "total": 1562,
+  "dns": 78,
+  "tcp": 313,
+  "tls": 672,
+  "first_byte": 409,
+  "download": 90
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

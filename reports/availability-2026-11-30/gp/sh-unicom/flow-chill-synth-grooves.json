@@ -1,0 +1,41 @@
+{
+ "station": "flow-chill-synth-grooves",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/ijbx1f72.m4a",
+ "measurement_id": "2AGSBtMPC9nLVtn1C00021b6U",
+ "tested_at": "2026-11-30T13:50:45+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.210.162",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 877,
+  "dns": 68,
+  "tcp": 230,
+  "tls": 252,
+  "first_byte": 323,
+  "download": 4
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

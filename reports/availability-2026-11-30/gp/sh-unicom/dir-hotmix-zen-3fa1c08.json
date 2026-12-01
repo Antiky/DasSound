@@ -1,0 +1,41 @@
+{
+ "station": "dir-hotmix-zen-3fa1c08",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streaming.hotmixradio.com/hotmix-zen-en-mp3",
+ "measurement_id": "2kfo7gKB0lkkOTCob00021b7Q",
+ "tested_at": "2026-11-30T14:48:18+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "5.39.50.214",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Hotmix Zen",
+ "timings_ms": {
+  "total": 1095,
+  "dns": 441,
+  "tcp": 162,
+  "tls": 169,
+  "first_byte": 224,
+  "download": 99
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

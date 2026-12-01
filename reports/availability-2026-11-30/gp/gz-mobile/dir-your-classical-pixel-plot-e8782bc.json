@@ -1,0 +1,37 @@
+{
+ "station": "dir-your-classical-pixel-plot-e8782bc",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://pixelplot.stream.publicradio.org/pixelplot.mp3",
+ "measurement_id": "2Lx5xVkbnhXQLMSoa00021b7I",
+ "tested_at": "2026-11-30T14:40:30+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "205.234.213.92",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "/pixelplot.mp3",
+ "timings_ms": {
+  "total": 2667,
+  "dns": 799,
+  "tcp": 212,
+  "tls": 605,
+  "first_byte": 585,
+  "download": 466
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

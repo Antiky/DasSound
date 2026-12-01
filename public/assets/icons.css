@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "Sound Box Icons";
+  src: url("./tabler-subset.woff2?v=1") format("woff2");
+  font-display: block;
+}
+.icon {
+  font-family: "Sound Box Icons", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  display: inline-block;
+  line-height: 1;
+}
+.icon-wave-sine::before { content: "\ecd4"; }
+.icon-sun::before { content: "\eb30"; }
+.icon-moon::before { content: "\eaf8"; }
+.icon-player-play::before { content: "\ed46"; }
+.icon-player-pause::before { content: "\ed45"; }
+.icon-volume::before { content: "\eb51"; }
+.icon-clock::before { content: "\ea70"; }
+.icon-bookmark::before { content: "\ea3a"; }
+.icon-rotate::before { content: "\eb16"; }
+.icon-x::before { content: "\eb55"; }
+.icon-trash::before { content: "\eb41"; }
+.icon-cloud-rain::before { content: "\ea72"; }
+.icon-bolt::before { content: "\ea38"; }
+.icon-ripple::before { content: "\ed82"; }
+.icon-wind::before { content: "\ec34"; }
+.icon-flame::before { content: "\ec2c"; }
+.icon-feather::before { content: "\ee8b"; }
+.icon-leaf::before { content: "\ed4f"; }
+.icon-coffee::before { content: "\ef0e"; }
+.icon-bell::before { content: "\ea35"; }
+.icon-sunrise::before { content: "\ef1c"; }
+.icon-sunset::before { content: "\ec31"; }
+.icon-trees::before { content: "\ec10"; }
+.icon-building::before { content: "\ea4f"; }
+.icon-moon-stars::before { content: "\ece7"; }
+.icon-chart-bar::before { content: "\ea59"; }
+.icon-activity::before { content: "\ed23"; }

@@ -1,0 +1,37 @@
+{
+ "station": "dinamo-fluent",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://channels.dinamo.fm:443/fluent-mp3",
+ "measurement_id": "2yBYMR7oMvE9WpQpl00021b5M",
+ "tested_at": "2026-11-30T12:41:01+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "88.198.57.205",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "dinamo.fm fluent",
+ "timings_ms": {
+  "total": 1650,
+  "dns": 637,
+  "tcp": 244,
+  "tls": 232,
+  "first_byte": 260,
+  "download": 277
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

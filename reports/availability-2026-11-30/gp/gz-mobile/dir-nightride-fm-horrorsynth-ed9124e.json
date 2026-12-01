@@ -1,0 +1,37 @@
+{
+ "station": "dir-nightride-fm-horrorsynth-ed9124e",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://stream.nightride.fm/horrorsynth.mp3",
+ "measurement_id": "21Hb4lNIL0d2TEE3k00021b67",
+ "tested_at": "2026-11-30T13:27:16+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "139.99.239.15",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "Radio 019e214d-ab94-7093-b74a-f623b66174a3",
+ "timings_ms": {
+  "total": 1583,
+  "dns": 3,
+  "tcp": 147,
+  "tls": 147,
+  "first_byte": 1030,
+  "download": 256
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

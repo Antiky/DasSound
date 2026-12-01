@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-piano-in-the-woods-5a74be",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:27008/stream",
+ "measurement_id": "2uqIwhXyr7s93W5Vv00021b6x",
+ "tested_at": "2026-11-30T14:19:39+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "PIANO IN THE WOODS - SOUND THERAPY - Sampler",
+ "timings_ms": {
+  "total": 1495,
+  "dns": 72,
+  "tcp": 296,
+  "tls": 653,
+  "first_byte": 403,
+  "download": 71
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

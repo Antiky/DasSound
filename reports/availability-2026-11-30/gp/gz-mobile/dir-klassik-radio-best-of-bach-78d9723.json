@@ -1,0 +1,37 @@
+{
+ "station": "dir-klassik-radio-best-of-bach-78d9723",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://stream.klassikradio.de/purebach/mp3-192",
+ "measurement_id": "2N9inxD08DDIaPtun00021b7U",
+ "tested_at": "2026-11-30T14:53:04+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://klassikr.streamabc.net/klassikr-purebach-mp3-192-5022412?sABC=6o0q1q4n%230%23p8562r1qr00513o0r0n5r47o6rs894p3%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1796021578",
+ "resolved": "141.95.162.223",
+ "status": 302,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 651,
+  "dns": 0,
+  "tcp": 216,
+  "tls": 224,
+  "first_byte": 211,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

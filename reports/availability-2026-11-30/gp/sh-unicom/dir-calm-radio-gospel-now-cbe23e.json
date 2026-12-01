@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-gospel-now-cbe23e",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:15185/stream",
+ "measurement_id": "2ei9kn2KX6opHWBGd00021b6Y",
+ "tested_at": "2026-11-30T13:54:26+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALM RADIO - GOSPEL NOW - Sampler",
+ "timings_ms": {
+  "total": 1479,
+  "dns": 2,
+  "tcp": 303,
+  "tls": 669,
+  "first_byte": 417,
+  "download": 88
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

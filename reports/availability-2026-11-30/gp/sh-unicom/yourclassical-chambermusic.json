@@ -1,0 +1,41 @@
+{
+ "station": "yourclassical-chambermusic",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://chambermusic.stream.publicradio.org/chambermusic.mp3",
+ "measurement_id": "2xk4afC9BvCivr3nW00021b5k",
+ "tested_at": "2026-11-30T13:04:27+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "205.234.213.94",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "/chambermusic.mp3",
+ "timings_ms": {
+  "total": 3215,
+  "dns": 1180,
+  "tcp": 280,
+  "tls": 716,
+  "first_byte": 578,
+  "download": 461
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

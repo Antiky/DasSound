@@ -1,0 +1,37 @@
+{
+ "station": "dir-lofi-radio-lofiradio-ru-183e461",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://live.lofiradio.ru/lofi_mp3_128",
+ "measurement_id": "2IPih7uHOlV0TgOng00021b8E",
+ "tested_at": "2026-11-30T15:38:39+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "82.114.228.241",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "LoFi Radio",
+ "timings_ms": {
+  "total": 1290,
+  "dns": 5,
+  "tcp": 253,
+  "tls": 266,
+  "first_byte": 258,
+  "download": 508
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

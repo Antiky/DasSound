@@ -1,0 +1,37 @@
+{
+ "station": "dir-0n-smooth-jazz-on-radio-9220155",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://0n-smoothjazz.radionetz.de/0n-smoothjazz.mp3",
+ "measurement_id": "2zjkmXC6agEvhIzWd00021b7Q",
+ "tested_at": "2026-11-30T14:48:10+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "136.243.170.168",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "- 0 N - Smooth Jazz on Radio",
+ "timings_ms": {
+  "total": 1302,
+  "dns": 293,
+  "tcp": 170,
+  "tls": 213,
+  "first_byte": 238,
+  "download": 388
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

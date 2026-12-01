@@ -1,0 +1,41 @@
+{
+ "station": "dir-gameover-music-radio-d09e032",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.gameover-radio.com/",
+ "measurement_id": "2qVh8a8M2iVo0HjqX00021b7Y",
+ "tested_at": "2026-11-30T14:56:41+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "15.235.62.98",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "96",
+ "icy_name": "GameOver - Radio",
+ "timings_ms": {
+  "total": 1688,
+  "dns": 498,
+  "tcp": 276,
+  "tls": 288,
+  "first_byte": 626,
+  "download": 0
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

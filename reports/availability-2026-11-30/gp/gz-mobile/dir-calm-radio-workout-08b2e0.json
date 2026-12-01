@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-workout-08b2e0",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:19428/stream",
+ "measurement_id": "21CAN9KrTansnwQD400021b5x",
+ "tested_at": "2026-11-30T13:17:40+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.105",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Workout",
+ "timings_ms": {
+  "total": 2245,
+  "dns": 5,
+  "tcp": 267,
+  "tls": 1112,
+  "first_byte": 351,
+  "download": 510
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-splash-spa-37a19db",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ais-sa2.cdnstream1.com/2347_128.mp3",
+ "measurement_id": "21LTCTXnKPDnF49ZM00021b6g",
+ "tested_at": "2026-11-30T14:02:20+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.84.17",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Splash Spa",
+ "timings_ms": {
+  "total": 1814,
+  "dns": 476,
+  "tcp": 234,
+  "tls": 259,
+  "first_byte": 603,
+  "download": 242
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

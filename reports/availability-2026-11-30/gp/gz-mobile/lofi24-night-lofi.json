@@ -1,0 +1,37 @@
+{
+ "station": "lofi24-night-lofi",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://lofiradio24.com/static/audio/night-lofi.mp3",
+ "measurement_id": "2m3p24Z5CsmX3hppu00021b7Y",
+ "tested_at": "2026-11-30T14:56:08+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.17.114",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 686,
+  "dns": 3,
+  "tcp": 163,
+  "tls": 179,
+  "first_byte": 331,
+  "download": 10
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

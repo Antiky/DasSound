@@ -1,0 +1,37 @@
+{
+ "station": "dir-whisperings-solo-piano-radio-67b7129",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://pianosolo.streamguys1.com/live",
+ "measurement_id": "2bQPOZprSVOHwsHda00021b6X",
+ "tested_at": "2026-11-30T13:53:45+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.246.60.58",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "96",
+ "icy_name": "Whisperings: Solo Piano Radio",
+ "timings_ms": {
+  "total": 2294,
+  "dns": 875,
+  "tcp": 226,
+  "tls": 334,
+  "first_byte": 397,
+  "download": 462
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

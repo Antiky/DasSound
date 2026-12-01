@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-classical-piano-c11451",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:30928/stream",
+ "measurement_id": "2DK6OqMwuRN5Nq14X00021b7d",
+ "tested_at": "2026-11-30T15:01:57+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.101",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Classical Piano",
+ "timings_ms": {
+  "total": 1626,
+  "dns": 217,
+  "tcp": 285,
+  "tls": 630,
+  "first_byte": 384,
+  "download": 110
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

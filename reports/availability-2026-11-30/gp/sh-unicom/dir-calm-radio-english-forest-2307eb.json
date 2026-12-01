@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-english-forest-2307eb",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:18721/stream",
+ "measurement_id": "2o2io8L4cp7wkDFfg00021b7a",
+ "tested_at": "2026-11-30T14:58:37+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "ENGLISH FOREST - Sampler",
+ "timings_ms": {
+  "total": 1560,
+  "dns": 44,
+  "tcp": 324,
+  "tls": 679,
+  "first_byte": 435,
+  "download": 78
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

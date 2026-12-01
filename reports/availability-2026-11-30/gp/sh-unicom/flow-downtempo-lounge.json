@@ -1,0 +1,37 @@
+{
+ "station": "flow-downtempo-lounge",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/0dd38459-33d1-4821-81c9-4f02eb1ed7c1.m4a",
+ "measurement_id": "2rIPoy0Jex1jqHB8P00021b75",
+ "tested_at": "2026-11-30T14:27:37+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.210.162",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1277,
+  "dns": 160,
+  "tcp": 229,
+  "tls": 578,
+  "first_byte": 291,
+  "download": 19
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

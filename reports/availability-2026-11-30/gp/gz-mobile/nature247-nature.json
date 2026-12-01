@@ -1,0 +1,37 @@
+{
+ "station": "nature247-nature",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ec3.yesstreaming.net:3545/stream",
+ "measurement_id": "2CkACM04rEhaS5O6w00021b7C",
+ "tested_at": "2026-11-30T14:34:31+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "208.115.200.198",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "64",
+ "icy_name": "24/7 Nature Radio",
+ "timings_ms": {
+  "total": 1089,
+  "dns": 4,
+  "tcp": 261,
+  "tls": 277,
+  "first_byte": 300,
+  "download": 247
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

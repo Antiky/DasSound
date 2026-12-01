@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-741-hertz---sixth-sense---solving-proble-41acf4",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:28920/stream",
+ "measurement_id": "2QUzhRPFndD0Bv8Hl00021b6i",
+ "tested_at": "2026-11-30T14:04:59+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.102",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "741 hz - Sixth Sense - Solfeggio scale - Solving Problems - Sampler",
+ "timings_ms": {
+  "total": 1163,
+  "dns": 1,
+  "tcp": 226,
+  "tls": 472,
+  "first_byte": 463,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

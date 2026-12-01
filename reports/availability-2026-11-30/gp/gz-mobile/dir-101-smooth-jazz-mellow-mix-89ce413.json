@@ -1,0 +1,37 @@
+{
+ "station": "dir-101-smooth-jazz-mellow-mix-89ce413",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streaming.live365.com/b48071_128mp3",
+ "measurement_id": "2JELgj4mzXNDGH1Uh00021b5d",
+ "tested_at": "2026-11-30T12:57:44+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": false,
+ "location": "https://ais-edge89-dal02.cdnstream.com/b48071_128mp3",
+ "resolved": "104.26.4.101",
+ "status": 302,
+ "content_type": "",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 589,
+  "dns": 50,
+  "tcp": 161,
+  "tls": 156,
+  "first_byte": 222,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

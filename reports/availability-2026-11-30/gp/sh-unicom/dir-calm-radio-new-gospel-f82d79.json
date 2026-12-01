@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-new-gospel-f82d79",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:29618/stream",
+ "measurement_id": "2H3LN5hEX0lktmvJ800021b6s",
+ "tested_at": "2026-11-30T14:14:45+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.102",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALM RADIO - NEW GOSPEL - Sampler",
+ "timings_ms": {
+  "total": 2133,
+  "dns": 71,
+  "tcp": 251,
+  "tls": 1161,
+  "first_byte": 370,
+  "download": 280
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

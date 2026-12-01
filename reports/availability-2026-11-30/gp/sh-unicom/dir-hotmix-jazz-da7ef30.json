@@ -1,0 +1,37 @@
+{
+ "station": "dir-hotmix-jazz-da7ef30",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streaming.hotmixradio.com/hotmix-jazz-en-mp3",
+ "measurement_id": "2AoM67FdelQnMTbOX00021b6S",
+ "tested_at": "2026-11-30T13:48:08+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "5.39.50.214",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Hotmix Jazz",
+ "timings_ms": {
+  "total": 1144,
+  "dns": 396,
+  "tcp": 181,
+  "tls": 193,
+  "first_byte": 303,
+  "download": 71
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-peace-f1a704",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:13738/stream",
+ "measurement_id": "27abDd5iVSOOj6gVT00021b74",
+ "tested_at": "2026-11-30T14:26:30+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1164,
+  "dns": 1,
+  "tcp": 275,
+  "tls": 600,
+  "first_byte": 285,
+  "download": 3
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

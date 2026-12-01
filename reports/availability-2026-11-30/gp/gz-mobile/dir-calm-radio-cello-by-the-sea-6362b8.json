@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-cello-by-the-sea-6362b8",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:15910/stream",
+ "measurement_id": "2jTDVwgGzOtfxuLqg00021b6e",
+ "tested_at": "2026-11-30T14:00:52+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.105",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CELLO BY THE SEA - SOUND THERAPY - sampler",
+ "timings_ms": {
+  "total": 4408,
+  "dns": 0,
+  "tcp": 254,
+  "tls": 3010,
+  "first_byte": 360,
+  "download": 784
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

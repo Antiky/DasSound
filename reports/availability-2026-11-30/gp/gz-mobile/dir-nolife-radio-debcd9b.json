@@ -1,0 +1,37 @@
+{
+ "station": "dir-nolife-radio-debcd9b",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://listen.nolife-radio.com/",
+ "measurement_id": "2SkpYozzdRcjvJYvo00021b7H",
+ "tested_at": "2026-11-30T14:40:04+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "176.9.35.73",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "96",
+ "icy_name": "NoLife Radio",
+ "timings_ms": {
+  "total": 1982,
+  "dns": 815,
+  "tcp": 192,
+  "tls": 199,
+  "first_byte": 349,
+  "download": 427
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

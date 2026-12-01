@@ -1,0 +1,37 @@
+{
+ "station": "dir-radio-swiss-pop-c5fabb9",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://livestreaming-node-3.srg-ssr.ch/srgssr/rsp/mp3/128",
+ "measurement_id": "2tCgBa2qk5XSY8Xo000021b8E",
+ "tested_at": "2026-11-30T15:38:53+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "146.159.93.231",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Swiss Pop",
+ "timings_ms": {
+  "total": 1712,
+  "dns": 596,
+  "tcp": 277,
+  "tls": 284,
+  "first_byte": 277,
+  "download": 278
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

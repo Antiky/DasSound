@@ -1,0 +1,37 @@
+{
+ "station": "dir-klassik-radio-healing-8107855",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://klassikr.streamabc.net/klr-healing-mp3-128-5794140?sABC=6o0q1s58%230%232q809s8547or1n54547p78nq465qop30%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1796022104",
+ "measurement_id": "23GHP8AWgSaA4cERD00021b8N",
+ "tested_at": "2026-11-30T15:47:37+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "176.9.29.139",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Healing Spirits",
+ "timings_ms": {
+  "total": 1782,
+  "dns": 1146,
+  "tcp": 155,
+  "tls": 209,
+  "first_byte": 270,
+  "download": 2
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-radio-paralax-7ce29c2",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ssl.radio-paralax.de:8443/stream",
+ "measurement_id": "2pRkNeNX3CgTsk8Li00021b7e",
+ "tested_at": "2026-11-30T15:02:11+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "217.154.215.187",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Radio PARALAX - Chiptune- & Videogame Remixes - DSL Stream",
+ "timings_ms": {
+  "total": 1172,
+  "dns": 263,
+  "tcp": 226,
+  "tls": 233,
+  "first_byte": 336,
+  "download": 114
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

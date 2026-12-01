@@ -1,0 +1,41 @@
+{
+ "station": "dir-rpr1-yoga-sounds-abaaf12",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stream.rpr1.de/yogasounds/mp3-128/",
+ "measurement_id": "2D7GQuWRy4vvfM9oy00021b7o",
+ "tested_at": "2026-11-30T15:12:13+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": false,
+ "location": "https://audiotainment-sw.streamabc.net/atsw-yogasounds-mp3-128-4096431?sABC=6o0q21pp%230%239o26s2osn74736n8oo7382214870p6p7%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1796022732",
+ "resolved": "138.201.155.114",
+ "status": 302,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 2062,
+  "dns": 1428,
+  "tcp": 209,
+  "tls": 214,
+  "first_byte": 211,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

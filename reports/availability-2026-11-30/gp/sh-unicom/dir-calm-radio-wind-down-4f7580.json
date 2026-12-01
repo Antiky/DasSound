@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-wind-down-4f7580",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:25208/stream",
+ "measurement_id": "2PP9jr7A4PD83Ch0v00021b66",
+ "tested_at": "2026-11-30T13:26:41+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.102",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "HDR - WIND DOWN - ROYALTY FREE - Sampler",
+ "timings_ms": {
+  "total": 1733,
+  "dns": 24,
+  "tcp": 339,
+  "tls": 692,
+  "first_byte": 589,
+  "download": 89
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

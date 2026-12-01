@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-solo-piano-b2713fc",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:1228/stream",
+ "measurement_id": "28QQKYvq3oCXKhHbD00021b6j",
+ "tested_at": "2026-11-30T14:05:51+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.102",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Solo Piano",
+ "timings_ms": {
+  "total": 1312,
+  "dns": 4,
+  "tcp": 231,
+  "tls": 502,
+  "first_byte": 482,
+  "download": 93
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

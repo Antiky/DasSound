@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-american-classical-composers-683f76",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:24843/stream",
+ "measurement_id": "2n21tg3lmZ8TNku7n00021b7u",
+ "tested_at": "2026-11-30T15:18:54+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "AMERICAN CLASSICAL COMPOSERS - Sampler",
+ "timings_ms": {
+  "total": 1251,
+  "dns": 12,
+  "tcp": 249,
+  "tls": 551,
+  "first_byte": 349,
+  "download": 90
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

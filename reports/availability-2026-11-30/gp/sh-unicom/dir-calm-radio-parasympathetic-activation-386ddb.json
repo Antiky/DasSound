@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-parasympathetic-activation-386ddb",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:13161/stream",
+ "measurement_id": "2ydkq8p4M088me4Ea00021b5P",
+ "tested_at": "2026-11-30T12:43:11+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "BINAURAL MEDITATION - PARASYMPATHETIC ACTIVATION - Sampler",
+ "timings_ms": {
+  "total": 3420,
+  "dns": 278,
+  "tcp": 1263,
+  "tls": 998,
+  "first_byte": 560,
+  "download": 321
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

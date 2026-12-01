@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-doo-wop-7c4498",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:19028/stream",
+ "measurement_id": "29GIEAJgLJlNysXeP00021b64",
+ "tested_at": "2026-11-30T13:24:59+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.105",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Doo Wop",
+ "timings_ms": {
+  "total": 2086,
+  "dns": 47,
+  "tcp": 250,
+  "tls": 846,
+  "first_byte": 343,
+  "download": 600
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

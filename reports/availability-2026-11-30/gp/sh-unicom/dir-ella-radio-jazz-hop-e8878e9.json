@@ -1,0 +1,37 @@
+{
+ "station": "dir-ella-radio-jazz-hop-e8878e9",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ella.stream45.radiohost.de/ella-jazz-hop_mp3-192",
+ "measurement_id": "28WoipcwKd5Jyo7kp00021b5R",
+ "tested_at": "2026-11-30T12:45:54+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "65.21.207.169",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Jazz Hop",
+ "timings_ms": {
+  "total": 4900,
+  "dns": 1066,
+  "tcp": 317,
+  "tls": 2031,
+  "first_byte": 635,
+  "download": 851
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-ella-radio-piano-jazz-8531125",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ella.stream44.radiohost.de/ella-piano-jazz_mp3-192",
+ "measurement_id": "2P25l45U5FLp9qvYC00021b5b",
+ "tested_at": "2026-11-30T12:55:14+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "167.235.179.173",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Piano Jazz",
+ "timings_ms": {
+  "total": 2908,
+  "dns": 1060,
+  "tcp": 254,
+  "tls": 275,
+  "first_byte": 733,
+  "download": 586
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

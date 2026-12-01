@@ -1,0 +1,37 @@
+{
+ "station": "ucla-mandarin-4",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://d1cy5zxxhbcbkk.cloudfront.net/guided-meditations/Mandarin-complete.mp3",
+ "measurement_id": "2WZ1Pv2eG57n7w1sz00021b63",
+ "tested_at": "2026-11-30T13:23:15+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "3.173.209.76",
+ "status": 200,
+ "content_type": "audio/mp3",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 2449,
+  "dns": 1447,
+  "tcp": 405,
+  "tls": 101,
+  "first_byte": 496,
+  "download": 0
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-ambient-waves-765dda",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:14480/stream",
+ "measurement_id": "2sC0ya9jmzbuD3ORt00021b7p",
+ "tested_at": "2026-11-30T15:13:27+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.101",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "AMBIENT WAVES - sampler",
+ "timings_ms": {
+  "total": 1409,
+  "dns": 0,
+  "tcp": 253,
+  "tls": 551,
+  "first_byte": 515,
+  "download": 90
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

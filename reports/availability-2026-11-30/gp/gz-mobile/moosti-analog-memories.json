@@ -1,0 +1,37 @@
+{
+ "station": "moosti-analog-memories",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://www.moosti.com/sound/lofi/analog-memories.ogg",
+ "measurement_id": "2fZOca3V3sL48WBWA00021b7Q",
+ "tested_at": "2026-11-30T14:48:18+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.8.190",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 705,
+  "dns": 4,
+  "tcp": 170,
+  "tls": 181,
+  "first_byte": 345,
+  "download": 5
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

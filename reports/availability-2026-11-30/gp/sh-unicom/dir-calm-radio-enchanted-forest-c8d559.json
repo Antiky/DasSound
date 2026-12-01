@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-enchanted-forest-c8d559",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:27702/stream",
+ "measurement_id": "2SPAowUguup1QWrTp00021b6L",
+ "tested_at": "2026-11-30T13:41:19+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.104",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "ENCHANTED FOREST - SOUND THERAPY - Sampler",
+ "timings_ms": {
+  "total": 1261,
+  "dns": 13,
+  "tcp": 262,
+  "tls": 540,
+  "first_byte": 355,
+  "download": 91
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-somafm-groove-salad-2-e3f6794",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ice2.somafm.com/groovesalad2-128-aac",
+ "measurement_id": "2PYBLvgvWK8K2WZwq00021b6a",
+ "tested_at": "2026-11-30T13:56:45+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "173.239.76.149",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Groove Salad 2: A different mix of  nicely chilled ambient/downtempo beats and grooves. [SomaFM]",
+ "timings_ms": {
+  "total": 2199,
+  "dns": 1,
+  "tcp": 1211,
+  "tls": 552,
+  "first_byte": 256,
+  "download": 179
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

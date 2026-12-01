@@ -1,0 +1,37 @@
+{
+ "station": "dir-i-love-chillhop-i-chillhop-dae6ae6",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ilm.stream18.radiohost.de/ilm_ilovechillhop_mp3-192",
+ "measurement_id": "2Udm77Zp6OcJkBiB100021b6B",
+ "tested_at": "2026-11-30T13:31:09+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "138.201.140.88",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "I♥CHILLHOP",
+ "timings_ms": {
+  "total": 1865,
+  "dns": 343,
+  "tcp": 193,
+  "tls": 201,
+  "first_byte": 537,
+  "download": 591
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,35 @@
+{
+ "station": "dir-calm-radio-concentration-b78197",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:27728/stream",
+ "measurement_id": "2IfmNBw3Ts99JeYwd00021b52",
+ "tested_at": "2026-11-30T12:20:53+0800",
+ "ok": true,
+ "probe": {
+  "city": null,
+  "asn": null,
+  "network": null,
+  "tags": null
+ },
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Concentration",
+ "timings_ms": {
+  "total": 1158,
+  "dns": 1,
+  "tcp": 235,
+  "tls": 504,
+  "first_byte": 334,
+  "download": 84
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

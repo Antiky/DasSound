@@ -1,0 +1,41 @@
+{
+ "station": "dir-thmr-touhou-music-radio-0a4e9e2",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://radio.yunmoan.cn/radio/touhou/320k",
+ "measurement_id": "26hQB1JkSbjIxx2mn00021b72",
+ "tested_at": "2026-11-30T14:24:45+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "112.84.131.71",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "touhou",
+ "timings_ms": {
+  "total": 652,
+  "dns": 50,
+  "tcp": 12,
+  "tls": 24,
+  "first_byte": 565,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

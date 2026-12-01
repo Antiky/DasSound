@@ -1,0 +1,41 @@
+{
+ "station": "dir-radio-swiss-pop-c5fabb9",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://livestreaming-node-3.srg-ssr.ch/srgssr/rsp/mp3/128",
+ "measurement_id": "2BXigERopDUfmLiv200021b8E",
+ "tested_at": "2026-11-30T15:38:22+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "146.159.93.231",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Swiss Pop",
+ "timings_ms": {
+  "total": 2241,
+  "dns": 942,
+  "tcp": 322,
+  "tls": 333,
+  "first_byte": 322,
+  "download": 322
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

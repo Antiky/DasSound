@@ -1,0 +1,37 @@
+{
+ "station": "dir-tokyo-groove-fm-6068c67",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://stm.sistemayuki.com:1155/stream",
+ "measurement_id": "22KTDSmkYW0nSCwSi00021b7t",
+ "tested_at": "2026-11-30T15:17:22+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "51.161.76.226",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Tokyo Groove FM",
+ "timings_ms": {
+  "total": 5538,
+  "dns": 202,
+  "tcp": 3454,
+  "tls": 753,
+  "first_byte": 386,
+  "download": 743
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

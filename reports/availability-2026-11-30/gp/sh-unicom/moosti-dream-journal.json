@@ -1,0 +1,41 @@
+{
+ "station": "moosti-dream-journal",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://www.moosti.com/sound/lofi/dream-journal.ogg",
+ "measurement_id": "2WblaHL2K0HnK6yYi00021b7x",
+ "tested_at": "2026-11-30T15:21:51+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "104.21.8.190",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1247,
+  "dns": 253,
+  "tcp": 221,
+  "tls": 305,
+  "first_byte": 463,
+  "download": 5
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

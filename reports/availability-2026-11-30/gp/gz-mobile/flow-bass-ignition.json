@@ -1,0 +1,37 @@
+{
+ "station": "flow-bass-ignition",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://media.flowtunes.app/track-audio-v3/mds/f2e1c8ea-9ae4-4630-aa7e-a581df51f01f.m4a",
+ "measurement_id": "29Xpe35E5KaeFhMnW00021b7P",
+ "tested_at": "2026-11-30T14:47:39+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.210.162",
+ "status": 200,
+ "content_type": "audio/mp4",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 853,
+  "dns": 3,
+  "tcp": 229,
+  "tls": 238,
+  "first_byte": 375,
+  "download": 8
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

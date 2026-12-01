@@ -1,0 +1,37 @@
+{
+ "station": "lofi24-japanese-lofi",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://lofiradio24.com/static/audio/japanese-lofi.mp3",
+ "measurement_id": "2lqDuzOU3U5BuInyE00021b59",
+ "tested_at": "2026-11-30T12:27:28+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.175.198",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 648,
+  "dns": 4,
+  "tcp": 149,
+  "tls": 159,
+  "first_byte": 327,
+  "download": 9
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "dir-0n-jazz-on-radio-1884329",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://0n-jazz.radionetz.de/0n-jazz.mp3",
+ "measurement_id": "2Fa6xdIaQA01URLy400021b7L",
+ "tested_at": "2026-11-30T14:43:47+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "136.243.170.168",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "- 0 N - Jazz on Radio",
+ "timings_ms": {
+  "total": 2173,
+  "dns": 1244,
+  "tcp": 210,
+  "tls": 221,
+  "first_byte": 242,
+  "download": 256
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

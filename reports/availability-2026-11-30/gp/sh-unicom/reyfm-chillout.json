@@ -1,0 +1,41 @@
+{
+ "station": "reyfm-chillout",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://listen.reyfm.de/chillout_192kbps.mp3",
+ "measurement_id": "2RLnVO0FhIR2tvjji00021b7l",
+ "tested_at": "2026-11-30T15:09:13+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": false,
+ "location": "https://reyfm.stream37.radiohost.de/reyfm-original_mp3-192?upd-meta=1&upd-scheme=https&_art=dD0xNzk2MDIyODUyJmQ9ODdkNGQzNmJkMzM3N2E0NGMxY2E",
+ "resolved": "49.12.11.24",
+ "status": 302,
+ "content_type": "text/html",
+ "looks_audio": false,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 2241,
+  "dns": 1394,
+  "tcp": 166,
+  "tls": 339,
+  "first_byte": 342,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": ""
+}

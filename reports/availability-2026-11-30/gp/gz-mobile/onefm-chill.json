@@ -1,0 +1,35 @@
+{
+ "station": "onefm-chill",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://strmreg.1.fm/chilloutlounge_mobile_mp3",
+ "measurement_id": "2GSV6GWQXqUNKIYAn00021b4z",
+ "tested_at": "2026-11-30T12:17:57+0800",
+ "ok": true,
+ "probe": {
+  "city": null,
+  "asn": null,
+  "network": null,
+  "tags": null
+ },
+ "location": null,
+ "resolved": "216.235.82.22",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "256",
+ "icy_name": "1.FM - Chillout Lounge Radio",
+ "timings_ms": {
+  "total": 1145,
+  "dns": 279,
+  "tcp": 213,
+  "tls": 220,
+  "first_byte": 217,
+  "download": 216
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

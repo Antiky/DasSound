@@ -1,0 +1,37 @@
+{
+ "station": "moosti-stress",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://www.moosti.com/sound/meditation/guided/stress.ogg",
+ "measurement_id": "2b9VQeP8ST1HJNjgl00021b6t",
+ "tested_at": "2026-11-30T14:15:49+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "172.67.130.153",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 830,
+  "dns": 4,
+  "tcp": 201,
+  "tls": 215,
+  "first_byte": 396,
+  "download": 14
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

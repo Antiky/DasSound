@@ -1,0 +1,37 @@
+{
+ "station": "montecarlo-bossa",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://mc-mcbossa.hostingradio.ru/mcbossa96.aacp",
+ "measurement_id": "2SeFSLgBptGvtmTC800021b70",
+ "tested_at": "2026-11-30T14:22:53+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "23.105.238.4",
+ "status": 200,
+ "content_type": "audio/aacp",
+ "looks_audio": true,
+ "icy_br": "96",
+ "icy_name": "BOSSA",
+ "timings_ms": {
+  "total": 3029,
+  "dns": 1392,
+  "tcp": 199,
+  "tls": 1035,
+  "first_byte": 402,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

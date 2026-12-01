@@ -1,0 +1,41 @@
+{
+ "station": "reyfm-lofi",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://reyfm.stream37.radiohost.de/reyfm-lofi_aac-64?upd-meta=1&upd-scheme=https&_art=dD0xNzk2MDE4NDU1JmQ9Y2UyMDNkOGJjYWU4ZWZkYjUyMDQ",
+ "measurement_id": "2oHd0KL93gcdDpBOM00021b8G",
+ "tested_at": "2026-11-30T15:40:11+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "65.108.206.238",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": "64",
+ "icy_name": "#lofi | by reyfm.de",
+ "timings_ms": {
+  "total": 2696,
+  "dns": 791,
+  "tcp": 274,
+  "tls": 286,
+  "first_byte": 427,
+  "download": 918
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

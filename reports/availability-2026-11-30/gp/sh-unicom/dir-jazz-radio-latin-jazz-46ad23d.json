@@ -1,0 +1,41 @@
+{
+ "station": "dir-jazz-radio-latin-jazz-46ad23d",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://jazz-wr09.ice.infomaniak.ch/jazz-wr09-128.mp3",
+ "measurement_id": "2Yjjl1yDN9ZaqEd6300021b5S",
+ "tested_at": "2026-11-30T12:46:31+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "45.157.188.97",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "JZR LATIN JAZZ",
+ "timings_ms": {
+  "total": 2693,
+  "dns": 535,
+  "tcp": 241,
+  "tls": 1261,
+  "first_byte": 642,
+  "download": 14
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

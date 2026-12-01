@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-meditative-flute-0c5726",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:31044/stream",
+ "measurement_id": "2ZlPsNgZ1FT0CezKA00021b6w",
+ "tested_at": "2026-11-30T14:18:51+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.103",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "MEDITATIVE FLUTE - Non Royalty - Sampler",
+ "timings_ms": {
+  "total": 1680,
+  "dns": 0,
+  "tcp": 234,
+  "tls": 521,
+  "first_byte": 517,
+  "download": 408
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

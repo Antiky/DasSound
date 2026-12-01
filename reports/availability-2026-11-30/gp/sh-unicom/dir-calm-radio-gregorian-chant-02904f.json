@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-gregorian-chant-02904f",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:4428/stream",
+ "measurement_id": "2ozGN6MLnxjzg8iUk00021b5T",
+ "tested_at": "2026-11-30T12:47:10+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - Gregorian Chants",
+ "timings_ms": {
+  "total": 1713,
+  "dns": 116,
+  "tcp": 349,
+  "tls": 727,
+  "first_byte": 445,
+  "download": 76
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

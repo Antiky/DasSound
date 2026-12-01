@@ -1,0 +1,37 @@
+{
+ "station": "dir-kohina-ab8b1ce",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "fallback",
+ "via": "direct",
+ "url": "https://player.kohina.com/icecast/stream.aac",
+ "measurement_id": "2e2O3U5Rxyk4pxbja00021b8S",
+ "tested_at": "2026-11-30T15:52:24+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "139.162.182.71",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": "Kohina - Old School Game and Demo Music",
+ "timings_ms": {
+  "total": 1919,
+  "dns": 1131,
+  "tcp": 187,
+  "tls": 191,
+  "first_byte": 225,
+  "download": 185
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

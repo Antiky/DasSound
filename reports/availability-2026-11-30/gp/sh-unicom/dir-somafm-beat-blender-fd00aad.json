@@ -1,0 +1,41 @@
+{
+ "station": "dir-somafm-beat-blender-fd00aad",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ice2.somafm.com/beatblender-128-mp3",
+ "measurement_id": "2RNY8Xgsa6Gcurzq000021b75",
+ "tested_at": "2026-11-30T14:27:08+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "173.239.76.149",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Beat Blender: A late night blend of deep-house & downtempo chill. [SomaFM]",
+ "timings_ms": {
+  "total": 898,
+  "dns": 7,
+  "tcp": 234,
+  "tls": 203,
+  "first_byte": 309,
+  "download": 145
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,37 @@
+{
+ "station": "positivity-maxrichter",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streaming.positivity.radio/pr/maxrichter/icecast.audio",
+ "measurement_id": "28GYJUVJ7GQMdWgFC00021b7F",
+ "tested_at": "2026-11-30T14:37:52+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "148.113.193.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "pr/maxrichter",
+ "timings_ms": {
+  "total": 1438,
+  "dns": 279,
+  "tcp": 279,
+  "tls": 289,
+  "first_byte": 361,
+  "download": 230
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

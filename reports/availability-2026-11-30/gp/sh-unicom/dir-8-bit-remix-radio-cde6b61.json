@@ -1,0 +1,40 @@
+{
+ "station": "dir-8-bit-remix-radio-cde6b61",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://terminal-dystopia.com/radio/stream.mp3",
+ "measurement_id": "22J7eCTUCJwZTpXzm00021b7c",
+ "tested_at": "2026-11-30T15:00:51+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "144.6.210.158",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": [
+  "8-bit Remix Radio",
+  "8-bit Remix Radio"
+ ],
+ "timings_ms": {
+  "total": 3998,
+  "dns": 335,
+  "tcp": 447,
+  "tls": 2211,
+  "first_byte": 474,
+  "download": 531
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

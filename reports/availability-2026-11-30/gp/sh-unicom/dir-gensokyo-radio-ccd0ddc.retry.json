@@ -1,0 +1,41 @@
+{
+ "station": "dir-gensokyo-radio-ccd0ddc",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://stream.gensokyoradio.net/3/",
+ "measurement_id": "2BFc35ZWnFOQMdDVS00021b8J",
+ "tested_at": "2026-11-30T15:43:13+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "15.235.141.54",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "256",
+ "icy_name": "3",
+ "timings_ms": {
+  "total": 2557,
+  "dns": 1123,
+  "tcp": 195,
+  "tls": 202,
+  "first_byte": 1036,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

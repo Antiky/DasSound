@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-sleepy-christmas-lullabies-181f7c",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:10359/stream",
+ "measurement_id": "2dkrQvY4HeIq0z6HH00021b7k",
+ "tested_at": "2026-11-30T15:08:08+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.103",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "SLEEPY CHRISTMAS LULLABIES - Sampler",
+ "timings_ms": {
+  "total": 3213,
+  "dns": 1,
+  "tcp": 276,
+  "tls": 889,
+  "first_byte": 1201,
+  "download": 846
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

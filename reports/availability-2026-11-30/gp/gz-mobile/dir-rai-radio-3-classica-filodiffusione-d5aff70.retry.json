@@ -1,0 +1,37 @@
+{
+ "station": "dir-rai-radio-3-classica-filodiffusione-d5aff70",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S53422322/bTdUFhYMnnra/icecast",
+ "measurement_id": "2MctrK8LffGstGdud00021b8D",
+ "tested_at": "2026-11-30T15:37:25+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "178.248.49.201",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "256",
+ "icy_name": "Radio Classica",
+ "timings_ms": {
+  "total": 1228,
+  "dns": 571,
+  "tcp": 204,
+  "tls": 208,
+  "first_byte": 214,
+  "download": 31
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

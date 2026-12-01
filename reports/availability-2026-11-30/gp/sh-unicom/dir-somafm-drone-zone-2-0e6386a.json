@@ -1,0 +1,41 @@
+{
+ "station": "dir-somafm-drone-zone-2-0e6386a",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ice2.somafm.com/dz2-128-mp3",
+ "measurement_id": "2jc7C3aAS2ju2224l00021b5Z",
+ "tested_at": "2026-11-30T12:53:20+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "173.239.76.149",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Drone Zone 2: A more eclectic alternative mix of atmospheric textures with minimal beats. [SomaFM]",
+ "timings_ms": {
+  "total": 939,
+  "dns": 8,
+  "tcp": 257,
+  "tls": 266,
+  "first_byte": 287,
+  "download": 121
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

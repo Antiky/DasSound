@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-70s-80s-90s-c99325",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:20928/stream",
+ "measurement_id": "2SdrHgrfASCxmf7on00021b6U",
+ "tested_at": "2026-11-30T13:50:56+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALMRADIO.COM - 70s, 80s, 90s Mix",
+ "timings_ms": {
+  "total": 5584,
+  "dns": 4,
+  "tcp": 273,
+  "tls": 4186,
+  "first_byte": 341,
+  "download": 780
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

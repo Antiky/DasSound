@@ -1,0 +1,41 @@
+{
+ "station": "dir-kohina-ab8b1ce",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "direct",
+ "url": "https://kohina.duckdns.org/icecast/stream.ogg",
+ "measurement_id": "2TrI66bkoVH4K0QU800021b8A",
+ "tested_at": "2026-11-30T15:34:14+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "139.162.182.71",
+ "status": 200,
+ "content_type": "audio/ogg",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": "Kohina - Old School Game and Demo Music",
+ "timings_ms": {
+  "total": 1535,
+  "dns": 295,
+  "tcp": 186,
+  "tls": 189,
+  "first_byte": 634,
+  "download": 231
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

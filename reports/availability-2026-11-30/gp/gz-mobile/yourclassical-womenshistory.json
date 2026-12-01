@@ -1,0 +1,37 @@
+{
+ "station": "yourclassical-womenshistory",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://womenshistory.stream.publicradio.org/womenshistory.mp3",
+ "measurement_id": "2TPCJua6ymh62ZHgZ00021b5v",
+ "tested_at": "2026-11-30T13:15:30+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.246.60.87",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "/womenshistory.mp3",
+ "timings_ms": {
+  "total": 3760,
+  "dns": 1579,
+  "tcp": 229,
+  "tls": 1226,
+  "first_byte": 258,
+  "download": 468
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

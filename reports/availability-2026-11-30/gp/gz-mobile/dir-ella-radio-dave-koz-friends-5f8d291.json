@@ -1,0 +1,35 @@
+{
+ "station": "dir-ella-radio-dave-koz-friends-5f8d291",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ella.stream44.radiohost.de/ella-dave-coz-and-friends_mp3-192",
+ "measurement_id": "20gowYW7C7rCjsDQL00021b56",
+ "tested_at": "2026-11-30T12:24:40+0800",
+ "ok": true,
+ "probe": {
+  "city": null,
+  "asn": null,
+  "network": null,
+  "tags": null
+ },
+ "location": null,
+ "resolved": "167.235.179.173",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Dave Koz & Friends",
+ "timings_ms": {
+  "total": 1187,
+  "dns": 1,
+  "tcp": 213,
+  "tls": 224,
+  "first_byte": 347,
+  "download": 402
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

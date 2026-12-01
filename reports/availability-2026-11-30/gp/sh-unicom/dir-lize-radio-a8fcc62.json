@@ -1,0 +1,41 @@
+{
+ "station": "dir-lize-radio-a8fcc62",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://lizeradio.com/radio/stream",
+ "measurement_id": "28QTYuY0FWqF0gcNL00021b7P",
+ "tested_at": "2026-11-30T14:47:17+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "1.34.228.18",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "Lize Radio",
+ "timings_ms": {
+  "total": 1621,
+  "dns": 1173,
+  "tcp": 83,
+  "tls": 90,
+  "first_byte": 236,
+  "download": 39
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

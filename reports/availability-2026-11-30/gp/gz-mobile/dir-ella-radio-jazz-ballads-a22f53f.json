@@ -1,0 +1,37 @@
+{
+ "station": "dir-ella-radio-jazz-ballads-a22f53f",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://ella.stream45.radiohost.de/ella-jazz-ballads_mp3-192",
+ "measurement_id": "2bczyaY7ZZTs3kc9C00021b7j",
+ "tested_at": "2026-11-30T15:07:10+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "65.21.207.169",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Jazz Ballads",
+ "timings_ms": {
+  "total": 1429,
+  "dns": 4,
+  "tcp": 216,
+  "tls": 228,
+  "first_byte": 580,
+  "download": 401
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

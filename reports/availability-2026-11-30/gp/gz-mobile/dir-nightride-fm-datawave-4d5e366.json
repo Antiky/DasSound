@@ -1,0 +1,37 @@
+{
+ "station": "dir-nightride-fm-datawave-4d5e366",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://stream.nightride.fm/datawave.mp3",
+ "measurement_id": "2mSxXTTOlM8vaETDn00021b64",
+ "tested_at": "2026-11-30T13:24:42+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "51.89.22.183",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "320",
+ "icy_name": "Radio 019e214d-aa63-74b1-9f3f-320a05dbb4f8",
+ "timings_ms": {
+  "total": 799,
+  "dns": 4,
+  "tcp": 189,
+  "tls": 198,
+  "first_byte": 368,
+  "download": 40
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

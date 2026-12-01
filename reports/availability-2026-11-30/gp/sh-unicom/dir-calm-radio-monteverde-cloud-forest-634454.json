@@ -1,0 +1,41 @@
+{
+ "station": "dir-calm-radio-monteverde-cloud-forest-634454",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:25930/stream",
+ "measurement_id": "2IaSSYeptREASvVmD00021b5H",
+ "tested_at": "2026-11-30T12:35:12+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.100",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "MONTEVERDE CLOUD FOREST - NATURE SOUND",
+ "timings_ms": {
+  "total": 1668,
+  "dns": 48,
+  "tcp": 252,
+  "tls": 577,
+  "first_byte": 368,
+  "download": 423
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

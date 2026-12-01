@@ -1,0 +1,37 @@
+{
+ "station": "hunter-lofi",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://live.hunter.fm/lofi_normal",
+ "measurement_id": "2uNnFulWbEK0bCi4N00021b7g",
+ "tested_at": "2026-11-30T15:04:21+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "51.79.80.6",
+ "status": 200,
+ "content_type": "audio/aac",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": "Hunter.FM - O Canal Lo-Fi",
+ "timings_ms": {
+  "total": 1715,
+  "dns": 465,
+  "tcp": 275,
+  "tls": 276,
+  "first_byte": 698,
+  "download": 1
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "nts-feelings",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "retry",
+ "via": "proxy",
+ "url": "https://audio-edge-kkqan.sin.d.radiomast.io/27441644-6dc9-4e8d-bbed-c70545b537a0/hls.m3u8",
+ "measurement_id": "2knqscablkJ19EZyC00021b8K",
+ "tested_at": "2026-11-30T15:44:20+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "206.189.44.80",
+ "status": 200,
+ "content_type": "audio/mpegurl",
+ "looks_audio": true,
+ "icy_br": null,
+ "icy_name": null,
+ "timings_ms": {
+  "total": 1001,
+  "dns": 11,
+  "tcp": 357,
+  "tls": 356,
+  "first_byte": 277,
+  "download": 0
+ },
+ "error": null,
+ "truncated": false,
+ "body_head": "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=256000,CODECS=\"mp4a.40.2\"\nhttps://audio-edge-kkqan.sin.d.radiomast.io/27441644-6dc9-4e8d-bbed-c70545b537a0/hls.m3u8?lsid=12036560124050871223\n"
+}

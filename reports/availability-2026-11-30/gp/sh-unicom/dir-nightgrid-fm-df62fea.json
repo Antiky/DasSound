@@ -1,0 +1,37 @@
+{
+ "station": "dir-nightgrid-fm-df62fea",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://radio.bitriver.tv/nightgrid",
+ "measurement_id": "29Uj9APkNldNF19w100021b63",
+ "tested_at": "2026-11-30T13:23:43+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "76.131.81.136",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "NightGrid FM",
+ "timings_ms": {
+  "total": 2017,
+  "dns": 469,
+  "tcp": 363,
+  "tls": 267,
+  "first_byte": 918,
+  "download": 0
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

@@ -1,0 +1,41 @@
+{
+ "station": "dir-ella-radio-dave-koz-friends-5f8d291",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://ella.stream44.radiohost.de/ella-dave-coz-and-friends_mp3-192",
+ "measurement_id": "2j7r1kjOQV0l6aF2900021b5K",
+ "tested_at": "2026-11-30T12:38:22+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network",
+   "u-caoer:cn",
+   "u-caoer:shanghai",
+   "u-caoer:stex",
+   "u-caoer:coscene-stex"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "167.235.179.173",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "192",
+ "icy_name": "Ella Radio - Dave Koz & Friends",
+ "timings_ms": {
+  "total": 1248,
+  "dns": 292,
+  "tcp": 156,
+  "tls": 166,
+  "first_byte": 232,
+  "download": 402
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

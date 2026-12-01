@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-live-in-concert-38e955",
+ "city": "gz-mobile",
+ "city_label": "广州 · 移动",
+ "role": "main",
+ "via": "proxy",
+ "url": "https://streams.calmradio.com:31907/stream",
+ "measurement_id": "2cQRf16Wy8zh4CUWf00021b6D",
+ "tested_at": "2026-11-30T13:33:20+0800",
+ "probe": {
+  "city": "Guangzhou",
+  "asn": 56040,
+  "network": "China Mobile Communications",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.105",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CHRISTIAN LIVE IN CONCERT - Sampler",
+ "timings_ms": {
+  "total": 1793,
+  "dns": 1,
+  "tcp": 231,
+  "tls": 738,
+  "first_byte": 327,
+  "download": 496
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}

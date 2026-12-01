@@ -1,0 +1,37 @@
+{
+ "station": "dir-calm-radio-god-country-271c6d",
+ "city": "sh-unicom",
+ "city_label": "上海 · 联通",
+ "role": "main",
+ "via": "direct",
+ "url": "https://streams.calmradio.com:23712/stream",
+ "measurement_id": "2iW8DQxikQn87uR5M00021b6T",
+ "tested_at": "2026-11-30T13:49:57+0800",
+ "probe": {
+  "city": "Shanghai",
+  "asn": 17621,
+  "network": "China Unicom Shanghai network",
+  "tags": [
+   "eyeball-network"
+  ]
+ },
+ "ok": true,
+ "location": null,
+ "resolved": "216.235.95.106",
+ "status": 200,
+ "content_type": "audio/mpeg",
+ "looks_audio": true,
+ "icy_br": "128",
+ "icy_name": "CALM RADIO - GOD COUNTRY - Sampler",
+ "timings_ms": {
+  "total": 5753,
+  "dns": 3,
+  "tcp": 2344,
+  "tls": 2110,
+  "first_byte": 374,
+  "download": 922
+ },
+ "error": null,
+ "truncated": true,
+ "body_head": ""
+}
