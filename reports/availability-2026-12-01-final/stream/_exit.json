@@ -1,0 +1,30 @@
+{
+ "direct": {
+  "ip": "117.50.146.34",
+  "city": "Shanghai",
+  "country": "CN",
+  "org": "AS23724 IDC, China Telecommunications Corporation",
+  "checked_at": "2026-12-01T21:05:37+0800"
+ },
+ "proxy": {
+  "ip": "143.246.50.20",
+  "city": "Tsuen Wan",
+  "country": "HK",
+  "org": "AS401434 Hytron Network Services (US) LLC",
+  "checked_at": "2026-12-01T21:05:42+0800"
+ },
+ "cn-gz": {
+  "ip": "183.232.141.206",
+  "city": "Guangzhou",
+  "country": "CN",
+  "org": "AS56040 China Mobile communications corporation",
+  "checked_at": "2026-12-01T21:05:53+0800"
+ },
+ "cn-wh": {
+  "ip": "111.47.246.5",
+  "city": "Jinrongjie",
+  "country": "CN",
+  "org": "AS9808 China Mobile Communications Group Co., Ltd.",
+  "checked_at": "2026-12-01T21:08:58+0800"
+ }
+}

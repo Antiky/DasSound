@@ -1,6 +1,6 @@
 import { stations, sources, trackList, loadTracks } from './radio-library.js?v=1';
 import { setupDetails } from './radio-details.js?v=10';
-import { setupDirectory } from './radio-directory.js?v=15';
+import { setupDirectory } from './radio-directory.js?v=16';
 import { PlaybackMetrics, formatElapsed, formatTraffic } from './radio-metrics.js?v=6';
 import { setupPlaybackControls } from './radio-controls.js?v=4';
 import { setupQueue } from './radio-queue.js?v=5';

@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/home/chenxiang_bbf8b5e4/sound/tools/availability/stream_probe.py", line 1537, in <module>
+    main()
+  File "/home/chenxiang_bbf8b5e4/sound/tools/availability/stream_probe.py", line 1388, in main
+    ids = batch["stations"] if isinstance(batch, dict) else batch
+KeyError: 'stations'
+_all: 7502 channels, 7502 tests to run; window 120s, 14 at a time; exits: cn-gz=183.232.141.206 Guangzhou
+_all: 7502 channels, 7488 tests to run; window 120s, 14 at a time; exits: cn-gz=183.232.141.206 Guangzhou
+
+cn-gz(国内入口 · 广州移动): 950/7502 完成, 连通 848, 基本流畅 816, 未完成 6552
+_all: 8747 channels, 7818 tests to run; window 120s, 14 at a time; exits: cn-gz=183.232.141.206 Guangzhou
+
+cn-gz(国内入口 · 广州移动): 1861/8747 完成, 连通 1657, 基本流畅 1605, 未完成 6886
+_all: 8747 channels, 6903 tests to run; window 120s, 14 at a time; exits: cn-gz=183.232.141.206 Guangzhou
+
+cn-gz(国内入口 · 广州移动): 2774/8747 完成, 连通 2478, 基本流畅 2416, 未完成 5972, 待复测 1
+_all: 8747 channels, 5982 tests to run; window 120s, 14 at a time; exits: cn-gz=183.232.141.206 Guangzhou
+
+cn-gz(国内入口 · 广州移动): 3692/8747 完成, 连通 3305, 基本流畅 3240, 未完成 5055
+_all: 8747 channels, 5063 tests to run; window 120s, 14 at a time; exits: cn-gz=183.232.141.206 Guangzhou
+
+cn-gz(国内入口 · 广州移动): 4591/8747 完成, 连通 4105, 基本流畅 4040, 未完成 4156
+_all: 8747 channels, 4162 tests to run; window 120s, 14 at a time; exits: cn-gz=183.232.141.206 Guangzhou
+
+cn-gz(国内入口 · 广州移动): 5487/8747 完成, 连通 4909, 基本流畅 4839, 未完成 3260
+_all: 8747 channels, 3268 tests to run; window 120s, 14 at a time; exits: cn-gz=183.232.141.206 Guangzhou
+
+cn-gz(国内入口 · 广州移动): 6476/8747 完成, 连通 5663, 基本流畅 5589, 未完成 2271
+_all: 8747 channels, 2278 tests to run; window 120s, 14 at a time; exits: cn-gz=183.232.141.206 Guangzhou
+
+cn-gz(国内入口 · 广州移动): 8747/8747 完成, 连通 5656, 基本流畅 5583
+cn-gz complete after 9 rounds

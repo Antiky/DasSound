@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/home/chenxiang_bbf8b5e4/sound/tools/availability/stream_probe.py", line 1537, in <module>
+    main()
+  File "/home/chenxiang_bbf8b5e4/sound/tools/availability/stream_probe.py", line 1388, in main
+    ids = batch["stations"] if isinstance(batch, dict) else batch
+KeyError: 'stations'
+_all: 7502 channels, 7502 tests to run; window 120s, 14 at a time; exits: cn-wh=111.47.246.5 Jinrongjie
+_all: 7502 channels, 7488 tests to run; window 120s, 14 at a time; exits: cn-wh=111.47.246.5 Jinrongjie
+
+cn-wh(国内入口 · 武汉移动): 915/7502 完成, 连通 838, 基本流畅 766, 未完成 6585, 待复测 2
+_all: 8747 channels, 7854 tests to run; window 120s, 14 at a time; exits: cn-wh=111.47.246.5 Jinrongjie
+
+cn-wh(国内入口 · 武汉移动): 1806/8747 完成, 连通 1659, 基本流畅 1567, 未完成 6941
+_all: 8747 channels, 6958 tests to run; window 120s, 14 at a time; exits: cn-wh=111.47.246.5 Jinrongjie
+
+cn-wh(国内入口 · 武汉移动): 2706/8747 完成, 连通 2480, 基本流畅 2364, 未完成 6041
+_all: 8747 channels, 6052 tests to run; window 120s, 14 at a time; exits: cn-wh=111.47.246.5 Jinrongjie
+
+cn-wh(国内入口 · 武汉移动): 3608/8747 完成, 连通 3315, 基本流畅 3191, 未完成 5139
+_all: 8747 channels, 5152 tests to run; window 120s, 14 at a time; exits: cn-wh=111.47.246.5 Jinrongjie
+
+cn-wh(国内入口 · 武汉移动): 4482/8747 完成, 连通 4111, 基本流畅 3985, 未完成 4265
+_all: 8747 channels, 4270 tests to run; window 120s, 14 at a time; exits: cn-wh=111.47.246.5 Jinrongjie
+
+cn-wh(国内入口 · 武汉移动): 5370/8747 完成, 连通 4906, 基本流畅 4774, 未完成 3377
+_all: 8747 channels, 3406 tests to run; window 120s, 14 at a time; exits: cn-wh=111.47.246.5 Jinrongjie
+
+cn-wh(国内入口 · 武汉移动): 6307/8747 完成, 连通 5633, 基本流畅 5472, 未完成 2440
+_all: 8747 channels, 2470 tests to run; window 120s, 14 at a time; exits: cn-wh=111.47.246.5 Jinrongjie
+
+cn-wh(国内入口 · 武汉移动): 8747/8747 完成, 连通 5603, 基本流畅 5448
+cn-wh complete after 9 rounds

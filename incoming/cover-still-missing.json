@@ -1,0 +1,857 @@
+[
+ {
+  "id": "dir-canelaestereo-com-6ffb3b76",
+  "name": "Canela Estereo 99.4 FM",
+  "cover": "https://www.canelaestereo.com/wp-content/uploads/2022/03/canela-660x330-2-110x75.jpg",
+  "origin": "https://www.canelaestereo.com/",
+  "genre": "latin",
+  "genres": [
+   "latin",
+   "folk"
+  ],
+  "country": "哥伦比亚",
+  "scene": "relax",
+  "source": "directory-canelaestereo-com"
+ },
+ {
+  "id": "dir-djjandaman-com-d1c32a42",
+  "name": "70's Hits DJ Jan The Man",
+  "cover": "http://www.djjandaman.com/favicon.ico",
+  "origin": "http://www.djjandaman.com/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "美国",
+  "scene": "relax",
+  "source": "directory-djjandaman-com"
+ },
+ {
+  "id": "dir-epsilon-shoutca-st-82b6efba",
+  "name": "Divyavani",
+  "cover": "https://divyavani.org/favicon.ico",
+  "origin": "https://divyavani.org/",
+  "genre": "meditation",
+  "genres": [
+   "meditation",
+   "ambient"
+  ],
+  "country": "印度",
+  "scene": "meditation",
+  "source": "directory-epsilon-shoutca-st"
+ },
+ {
+  "id": "dir-ertecho-gr-d1eb0203",
+  "name": "ERT Trito Maestro",
+  "cover": "https://www.ertecho.gr/wp-content/uploads/2024/03/ERTecho-gr-logo.svg",
+  "origin": "https://www.ertecho.gr/radio/tritomaestro/",
+  "genre": "classical",
+  "genres": [
+   "classical"
+  ],
+  "country": "希腊",
+  "scene": "reading",
+  "source": "directory-ertecho-gr"
+ },
+ {
+  "id": "dir-femenina-com-sv-cc223f",
+  "name": "Radio Femenina | 102.5 FM",
+  "cover": "https://femenina.com.sv/wp-content/uploads/2020/02/Femenina-logo-1.png",
+  "origin": "https://femenina.com.sv/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "未知",
+  "scene": "work",
+  "source": "directory-femenina-com-sv"
+ },
+ {
+  "id": "dir-fmswingcampana-com-ar-328e5a",
+  "name": "FM Swing 107.3 - Campana",
+  "cover": "https://fmswingcampana.com.ar/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-10-at-14.08.45.jpeg",
+  "origin": "https://fmswingcampana.com.ar/",
+  "genre": "jazz",
+  "genres": [
+   "jazz"
+  ],
+  "country": "阿根廷",
+  "scene": "relax",
+  "source": "directory-fmswingcampana-com-ar"
+ },
+ {
+  "id": "dir-handcraftedradio-org-e6003deb",
+  "name": "Handcrafted Radio HD",
+  "cover": "https://www.handcraftedradio.org/favicon.ico",
+  "origin": "https://www.handcraftedradio.org/",
+  "genre": "rock",
+  "genres": [
+   "rock"
+  ],
+  "country": "美国",
+  "scene": "sport",
+  "source": "directory-handcraftedradio-org"
+ },
+ {
+  "id": "dir-hotshotzradio-com-7774f2",
+  "name": "Hot Shotz Radio - Grenada",
+  "cover": "http://hotshotzradio.com/favicon.ico",
+  "origin": "http://hotshotzradio.com/",
+  "genre": "folk",
+  "genres": [
+   "folk"
+  ],
+  "country": "未知",
+  "scene": "work",
+  "source": "directory-hotshotzradio-com"
+ },
+ {
+  "id": "dir-i2-streams-ovh-47808479",
+  "name": "Best 94.7",
+  "cover": "https://resources.live24.gr/resources/images/stations/bda95ca4-c21c-4752-b8bb-615e6411684f.jpg",
+  "origin": "https://best947.eu/",
+  "genre": "jazz",
+  "genres": [
+   "jazz"
+  ],
+  "country": "希腊",
+  "scene": "relax",
+  "source": "directory-i2-streams-ovh"
+ },
+ {
+  "id": "dir-ice-fabricahost-com-br-bad3fb1a",
+  "name": "Rádio Verde Oliva - Manaus (98.3 FM)",
+  "cover": "https://www.eb.mil.br/documents/20121/36350/favicon_logo/166a47a3-8e7a-869a-2b36-13682380ac8d",
+  "origin": "https://www.eb.mil.br/web/central-de-conteudos/radio-verde-oliva",
+  "genre": "latin",
+  "genres": [
+   "latin",
+   "jazz"
+  ],
+  "country": "巴西",
+  "scene": "relax",
+  "source": "directory-ice-fabricahost-com-br"
+ },
+ {
+  "id": "dir-inselradio-com-f7f06f36",
+  "name": "Das Inselradio",
+  "cover": "https://www.inselradio.com/fileadmin/Inselradio/Logos/logo_INSLFM.svg?ts=1767741337",
+  "origin": "https://www.inselradio.com/player/",
+  "genre": "meditation",
+  "genres": [
+   "meditation"
+  ],
+  "country": "西班牙",
+  "scene": "meditation",
+  "source": "directory-inselradio-com"
+ },
+ {
+  "id": "dir-jazzfm-es-2c9116",
+  "name": "Jazz FM Spain",
+  "cover": "https://jazzfm.es/favicon.ico",
+  "origin": "https://jazzfm.es/",
+  "genre": "jazz",
+  "genres": [
+   "jazz"
+  ],
+  "country": "西班牙",
+  "scene": "relax",
+  "source": "directory-jazzfm-es"
+ },
+ {
+  "id": "dir-jclubbandstand-com-8b4e8a4f",
+  "name": "Jazz Club Bandstand",
+  "cover": "https://jclubbandstand.com/apple-touch-icon.png",
+  "origin": "https://jclubbandstand.com/",
+  "genre": "jazz",
+  "genres": [
+   "jazz"
+  ],
+  "country": "加拿大",
+  "scene": "relax",
+  "source": "directory-jclubbandstand-com"
+ },
+ {
+  "id": "dir-laprimerawpb-com-946155",
+  "name": "La Primera 104.1 fm & 1190 am",
+  "cover": "https://laprimerawpb.com/wp-content/uploads/2021/11/cropped-cropped-02-logo-104.1.png",
+  "origin": "https://laprimerawpb.com/",
+  "genre": "latin",
+  "genres": [
+   "latin"
+  ],
+  "country": "美国",
+  "scene": "work",
+  "source": "directory-laprimerawpb-com"
+ },
+ {
+  "id": "dir-lhttp-qtfm-cn-00fc9e69",
+  "name": "济宁交通文艺广播",
+  "cover": "http://www.jnnews.tv/favicon.ico",
+  "origin": "http://www.jnnews.tv/",
+  "genre": "chill",
+  "genres": [
+   "chill",
+   "ambient"
+  ],
+  "country": "中国",
+  "scene": "relax",
+  "source": "directory-lhttp-qtfm-cn"
+ },
+ {
+  "id": "dir-magiadigital1007-fm-ca02f0",
+  "name": "Magia Digital 100.7 FM Ciudad Juárez",
+  "cover": "https://magiadigital1007.fm/wp-content/uploads/2018/11/Logo-Magia-100.7.png",
+  "origin": "https://magiadigital1007.fm/",
+  "genre": "folk",
+  "genres": [
+   "folk"
+  ],
+  "country": "墨西哥",
+  "scene": "work",
+  "source": "directory-magiadigital1007-fm"
+ },
+ {
+  "id": "dir-masbuenafm-com-fbceb4a3",
+  "name": "+Buena FM",
+  "cover": "https://masbuenafm.com/favicon.ico",
+  "origin": "https://masbuenafm.com/",
+  "genre": "edm",
+  "genres": [
+   "edm",
+   "pop"
+  ],
+  "country": "西班牙",
+  "scene": "sport",
+  "source": "directory-masbuenafm-com"
+ },
+ {
+  "id": "dir-nr11-newradio-it-bb3bbea5",
+  "name": "Media Hotel Radio",
+  "cover": "https://www.mediahotelradio.com/favicon.png",
+  "origin": "http://www.mediahotelradio.com/",
+  "genre": "chill",
+  "genres": [
+   "chill",
+   "ambient"
+  ],
+  "country": "意大利",
+  "scene": "relax",
+  "source": "directory-nr11-newradio-it"
+ },
+ {
+  "id": "dir-opb-org-856c8d48",
+  "name": "KOPB 91.5 Oregon Public Broadcasting - Portland, OR",
+  "cover": "http://www.opb.org/favicon.ico",
+  "origin": "http://www.opb.org/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "美国",
+  "scene": "relax",
+  "source": "directory-opb-org"
+ },
+ {
+  "id": "dir-phoenixradio1208-com-6c02f259",
+  "name": "Phoenix Radio",
+  "cover": "http://www.phoenixradio1208.com/favicon.ico",
+  "origin": "http://www.phoenixradio1208.com/",
+  "genre": "rock",
+  "genres": [
+   "rock"
+  ],
+  "country": "英国",
+  "scene": "relax",
+  "source": "directory-phoenixradio1208-com"
+ },
+ {
+  "id": "dir-radio-arad-ro-2335f4",
+  "name": "Radio Arad",
+  "cover": "https://www.radioarad.ro/public/assets/site/images/logo/logo-radio.png",
+  "origin": "http://radio-arad.ro/",
+  "genre": "classical",
+  "genres": [
+   "classical"
+  ],
+  "country": "罗马尼亚",
+  "scene": "study",
+  "source": "directory-radio-arad-ro"
+ },
+ {
+  "id": "dir-radioclube98-com-7cc1c4",
+  "name": "Clube FM 98,3",
+  "cover": "https://radioclube98.com/images/logo_1146086404.png",
+  "origin": "https://radioclube98.com/",
+  "genre": "edm",
+  "genres": [
+   "edm"
+  ],
+  "country": "巴西",
+  "scene": "sport",
+  "source": "directory-radioclube98-com"
+ },
+ {
+  "id": "dir-radioevolucion-es-5a8387cd",
+  "name": "Radio Evolución Burgos",
+  "cover": "https://radioevolucion.es/wp-content/uploads/2024/05/Logo_Mesa-de-trabajo-1.svg",
+  "origin": "https://radioevolucion.es/directo.html",
+  "genre": "meditation",
+  "genres": [
+   "meditation"
+  ],
+  "country": "西班牙",
+  "scene": "meditation",
+  "source": "directory-radioevolucion-es"
+ },
+ {
+  "id": "dir-radioitay-com-br-e14f63",
+  "name": "Rádio Itay 88.7 FM",
+  "cover": "https://radioitay.com.br/wp-content/uploads/2023/07/image-removebg-preview-14.png",
+  "origin": "https://radioitay.com.br/",
+  "genre": "folk",
+  "genres": [
+   "folk"
+  ],
+  "country": "巴西",
+  "scene": "work",
+  "source": "directory-radioitay-com-br"
+ },
+ {
+  "id": "dir-radioradiosa-it-48919136",
+  "name": "Radio Radiosa",
+  "cover": "http://www.radioradiosa.it/logo.svg",
+  "origin": "http://www.radioradiosa.it/",
+  "genre": "electronic",
+  "genres": [
+   "electronic",
+   "ambient"
+  ],
+  "country": "意大利",
+  "scene": "study",
+  "source": "directory-radioradiosa-it"
+ },
+ {
+  "id": "dir-radiotropikalrancheras-multidato-cl-0c8317",
+  "name": "Radio Tropikal Ranchera",
+  "cover": "https://static.mytuner.mobi/media/tvos_radios/359/radio-tropikal-rancheras2.04a17a3b.png",
+  "origin": "https://radiotropikalrancheras.multidato.cl/",
+  "genre": "latin",
+  "genres": [
+   "latin"
+  ],
+  "country": "智利",
+  "scene": "work",
+  "source": "directory-radiotropikalrancheras-multidato-cl"
+ },
+ {
+  "id": "dir-ranchera-com-sv-1a99f1",
+  "name": "Radio Ranchera",
+  "cover": "https://ranchera.com.sv/wp-content/uploads/2020/07/logo-1.png",
+  "origin": "https://ranchera.com.sv/",
+  "genre": "latin",
+  "genres": [
+   "latin"
+  ],
+  "country": "未知",
+  "scene": "work",
+  "source": "directory-ranchera-com-sv"
+ },
+ {
+  "id": "dir-region15-ru-558f6942",
+  "name": "Road Radio 91.2",
+  "cover": "https://region15.ru/wp-content/themes/region15/svg/logo1.svg",
+  "origin": "https://region15.ru/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "俄罗斯",
+  "scene": "relax",
+  "source": "directory-region15-ru"
+ },
+ {
+  "id": "dir-revivalhits-radiodigitales-com-af5f13",
+  "name": "Radio Revival Hits- Radio de Clàsicos",
+  "cover": "https://revivalhits.radiodigitales.com/favicon.ico",
+  "origin": "https://revivalhits.radiodigitales.com/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "阿根廷",
+  "scene": "work",
+  "source": "directory-revivalhits-radiodigitales-com"
+ },
+ {
+  "id": "dir-rodjabandung-com-d5d663",
+  "name": "Rodja Bandung 104.3 FM",
+  "cover": "https://rodjabandung.com/site/wp-content/uploads/2021/10/favicon.png",
+  "origin": "https://rodjabandung.com/",
+  "genre": "variety",
+  "genres": [
+   "variety"
+  ],
+  "country": "印度尼西亚",
+  "scene": "work",
+  "source": "directory-rodjabandung-com"
+ },
+ {
+  "id": "dir-samomk-mk-32c1b86d",
+  "name": "Samo MK",
+  "cover": "https://samomk.mk/wp-content/uploads/2023/07/Samo-Radio-Mk-41x29-forex-1.svg",
+  "origin": "https://samomk.mk/",
+  "genre": "jazz",
+  "genres": [
+   "jazz",
+   "pop",
+   "rock"
+  ],
+  "country": "北马其顿",
+  "scene": "relax",
+  "source": "directory-samomk-mk"
+ },
+ {
+  "id": "dir-supernowa-pl-b3756e",
+  "name": "VOX FM BEST LISTA",
+  "cover": "http://supernowa.pl/favicon.ico",
+  "origin": "http://supernowa.pl/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "波兰",
+  "scene": "work",
+  "source": "directory-supernowa-pl"
+ },
+ {
+  "id": "dir-supernowa-pl-ee94dc",
+  "name": "VOX FM HIT 22",
+  "cover": "http://supernowa.pl/favicon.ico",
+  "origin": "http://supernowa.pl/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "波兰",
+  "scene": "work",
+  "source": "directory-supernowa-pl"
+ },
+ {
+  "id": "dir-tntmusic-ru-fc3af2",
+  "name": "THT Music Radio",
+  "cover": "https://tntmusic.ru/static/favicon/favicon-32x32.png",
+  "origin": "https://tntmusic.ru/",
+  "genre": "edm",
+  "genres": [
+   "edm"
+  ],
+  "country": "俄罗斯",
+  "scene": "sport",
+  "source": "directory-tntmusic-ru"
+ },
+ {
+  "id": "dir-trace-ci-c2fc3f",
+  "name": "Trace FM Côte d’Ivoire",
+  "cover": "https://trace.ci/wp-content/uploads/2019/11/cropped-cropped-favicon-100x100.png",
+  "origin": "http://trace.ci/",
+  "genre": "hiphop",
+  "genres": [
+   "hiphop"
+  ],
+  "country": "未知",
+  "scene": "sport",
+  "source": "directory-trace-ci"
+ },
+ {
+  "id": "dir-wmjaradio-weebly-com-9051cd",
+  "name": "WMJA \"Magic 104.1\" Loudon, Tennessee",
+  "cover": "https://wmjaradio.weebly.com/uploads/2/5/8/8/25882560/editor/magic-logo.jpg",
+  "origin": "https://wmjaradio.weebly.com/",
+  "genre": "classical",
+  "genres": [
+   "classical"
+  ],
+  "country": "美国",
+  "scene": "sport",
+  "source": "directory-wmjaradio-weebly-com"
+ },
+ {
+  "id": "dir-wttf-com-4fa03994",
+  "name": "Oldies WTTF",
+  "cover": "https://www.wttf.com/favicon.ico",
+  "origin": "https://www.wttf.com/",
+  "genre": "edm",
+  "genres": [
+   "edm"
+  ],
+  "country": "美国",
+  "scene": "sport",
+  "source": "directory-wttf-com"
+ },
+ {
+  "id": "dir-wvcr-com-f7d981",
+  "name": "WVCR 88.3 FM Siena University",
+  "cover": "https://wvcr.com/wp-content/uploads/2024/09/WVCR-300x300.png",
+  "origin": "https://wvcr.com/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "美国",
+  "scene": "work",
+  "source": "directory-wvcr-com"
+ },
+ {
+  "id": "dir-www-antenne1-de-7ff759",
+  "name": "antenne 1",
+  "cover": "https://www.antenne1.de/assets/favicons/apple-icon-120x120.png",
+  "origin": "https://www.antenne1.de/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "德国",
+  "scene": "work",
+  "source": "directory-www-antenne1-de"
+ },
+ {
+  "id": "dir-www-bbradio-de-c21564",
+  "name": "BB Radio 2000er",
+  "cover": "https://www.bbradio.de/assets/favicons/apple-icon-120x120.png",
+  "origin": "https://www.bbradio.de/",
+  "genre": "variety",
+  "genres": [
+   "variety"
+  ],
+  "country": "未知",
+  "scene": "work",
+  "source": "directory-www-bbradio-de"
+ },
+ {
+  "id": "dir-www-difusorabatatais-com-br-2b5ce7",
+  "name": "Rádio Difusora Batatais",
+  "cover": "http://www.batatais.sp.gov.br",
+  "origin": "https://www.difusorabatatais.com.br/",
+  "genre": "variety",
+  "genres": [
+   "variety"
+  ],
+  "country": "巴西",
+  "scene": "sport",
+  "source": "directory-www-difusorabatatais-com-br"
+ },
+ {
+  "id": "dir-www-digitaljazz-com-br-5dab98",
+  "name": "Digital Jazz",
+  "cover": "http://www.digitaljazz.com.br/favicon.ico",
+  "origin": "http://www.digitaljazz.com.br/",
+  "genre": "jazz",
+  "genres": [
+   "jazz"
+  ],
+  "country": "巴西",
+  "scene": "relax",
+  "source": "directory-www-digitaljazz-com-br"
+ },
+ {
+  "id": "dir-www-fm107radio-com-bd7ac9",
+  "name": "Pop Life 107.7",
+  "cover": "https://ss-static-01.esmsv.com/id/95379/galeriaimagenes/obtenerimagen/?id=73&tipoEscala=stretch&width=438&height=312",
+  "origin": "http://www.fm107radio.com/#!/-inicio/",
+  "genre": "folk",
+  "genres": [
+   "folk"
+  ],
+  "country": "阿根廷",
+  "scene": "work",
+  "source": "directory-www-fm107radio-com"
+ },
+ {
+  "id": "dir-www-grooveradio-rf-gd-ee62de",
+  "name": "Groove Radio",
+  "cover": "https://www.grooveradio.rf.gd/wp-content/uploads/2024/02/groove-radio-Photoroom.png-Photoroom.png",
+  "origin": "https://www.grooveradio.rf.gd/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "希腊",
+  "scene": "work",
+  "source": "directory-www-grooveradio-rf-gd"
+ },
+ {
+  "id": "dir-www-jcradio-com-ec-68a267",
+  "name": "JC La Bruja",
+  "cover": "http://www.jcradio.com.ec/favicon.ico",
+  "origin": "http://www.jcradio.com.ec/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "厄瓜多尔",
+  "scene": "work",
+  "source": "directory-www-jcradio-com-ec"
+ },
+ {
+  "id": "dir-www-kscu-org-e7acaf",
+  "name": "KSCU 103.3 FM",
+  "cover": "https://www.kscu.org/wp-content/uploads/2023/01/KSCU-Logo-Square.png",
+  "origin": "https://www.kscu.org/",
+  "genre": "rock",
+  "genres": [
+   "rock"
+  ],
+  "country": "美国",
+  "scene": "work",
+  "source": "directory-www-kscu-org"
+ },
+ {
+  "id": "dir-www-latina-fr-aef5c6",
+  "name": "Latina fiesta",
+  "cover": "https://ecouter.lesindesradios.net/logos/orange329.png",
+  "origin": "https://www.latina.fr/",
+  "genre": "latin",
+  "genres": [
+   "latin"
+  ],
+  "country": "法国",
+  "scene": "work",
+  "source": "directory-www-latina-fr"
+ },
+ {
+  "id": "dir-www-lien-tv-f5ec21",
+  "name": "Rosate con bachata",
+  "cover": "https://radio.lien.tv/favicon.ico",
+  "origin": "https://www.lien.tv/",
+  "genre": "latin",
+  "genres": [
+   "latin"
+  ],
+  "country": "厄瓜多尔",
+  "scene": "work",
+  "source": "directory-www-lien-tv"
+ },
+ {
+  "id": "dir-www-litefm-se-8cd0cb",
+  "name": "Lite FM 101.1",
+  "cover": "http://www.litefm.se/apple-touch-icon.png",
+  "origin": "http://www.litefm.se/",
+  "genre": "variety",
+  "genres": [
+   "variety"
+  ],
+  "country": "瑞典",
+  "scene": "work",
+  "source": "directory-www-litefm-se"
+ },
+ {
+  "id": "dir-www-luxfunkradio-com-0dbdbc",
+  "name": "Luxfunk Radio",
+  "cover": "https://www.luxfunkradio.com/logos/luxfunk_radio_logo_black_r_400x400.png",
+  "origin": "https://www.luxfunkradio.com/",
+  "genre": "soul",
+  "genres": [
+   "soul"
+  ],
+  "country": "匈牙利",
+  "scene": "relax",
+  "source": "directory-www-luxfunkradio-com"
+ },
+ {
+  "id": "dir-www-mrg-fm-34554d",
+  "name": "RockRadio (MRG.fm)",
+  "cover": "https://mrg.fm/img/rockradio125.jpg",
+  "origin": "https://www.mrg.fm/",
+  "genre": "classical",
+  "genres": [
+   "classical"
+  ],
+  "country": "美国",
+  "scene": "study",
+  "source": "directory-www-mrg-fm"
+ },
+ {
+  "id": "dir-www-only80sradio-nl-016bd7",
+  "name": "Only 80s radio",
+  "cover": "https://www.only80sradio.nl/favicon.ico",
+  "origin": "https://www.only80sradio.nl/",
+  "genre": "pop",
+  "genres": [
+   "pop"
+  ],
+  "country": "荷兰",
+  "scene": "work",
+  "source": "directory-www-only80sradio-nl"
+ },
+ {
+  "id": "dir-www-radiobolivarianavirtual-com-ea80a6",
+  "name": "Radio Bolivariana AM 1110 kHz",
+  "cover": "https://www.radiobolivarianavirtual.com/medellin-colombia/favicon.ico",
+  "origin": "https://www.radiobolivarianavirtual.com/medellin-colombia/",
+  "genre": "classical",
+  "genres": [
+   "classical"
+  ],
+  "country": "哥伦比亚",
+  "scene": "study",
+  "source": "directory-www-radiobolivarianavirtual-com"
+ },
+ {
+  "id": "dir-www-radios-com-br-30ba9d",
+  "name": "Rádio Rural de Natal 91.9 FM",
+  "cover": "https://www.radios.com.br/aovivo/radio-rural-de-natal-919-fm/78700",
+  "origin": "https://www.radios.com.br/aovivo/radio-rural-de-natal-919-fm/78700",
+  "genre": "latin",
+  "genres": [
+   "latin"
+  ],
+  "country": "巴西",
+  "scene": "work",
+  "source": "directory-www-radios-com-br"
+ },
+ {
+  "id": "dir-www-radiosonora-com-sv-1c7374",
+  "name": "Radio Sonora 104.5 FM",
+  "cover": "https://www.radiosonora.com.sv/img/logo.png",
+  "origin": "https://www.radiosonora.com.sv/",
+  "genre": "latin",
+  "genres": [
+   "latin"
+  ],
+  "country": "未知",
+  "scene": "work",
+  "source": "directory-www-radiosonora-com-sv"
+ },
+ {
+  "id": "dir-www-radioteddy-de-9c5fea",
+  "name": "Radio Teddy - Kinder Disco",
+  "cover": "http://www.radioteddy.de/assets/icons/apple-touch-icon.png",
+  "origin": "http://www.radioteddy.de/",
+  "genre": "soul",
+  "genres": [
+   "soul"
+  ],
+  "country": "德国",
+  "scene": "work",
+  "source": "directory-www-radioteddy-de"
+ },
+ {
+  "id": "dir-www-thegospelstation-com-bb4a87",
+  "name": "The Gospel Station Network",
+  "cover": "https://www.thegospelstation.com/uploads/1/2/6/0/126078000/google-tv-1024x500_orig.png",
+  "origin": "https://www.thegospelstation.com/",
+  "genre": "soul",
+  "genres": [
+   "soul"
+  ],
+  "country": "美国",
+  "scene": "work",
+  "source": "directory-www-thegospelstation-com"
+ },
+ {
+  "id": "dir-www-topfm-rs-f91b5c",
+  "name": "TOP FM Belgrade - 106,8 MHz",
+  "cover": "https://topfm.rs/wp-content/uploads/2017/08/topfmlogoweb.png",
+  "origin": "https://www.topfm.rs/",
+  "genre": "variety",
+  "genres": [
+   "variety"
+  ],
+  "country": "塞尔维亚",
+  "scene": "work",
+  "source": "directory-www-topfm-rs"
+ },
+ {
+  "id": "dir-www-tropicalia-com-py-79d5ac",
+  "name": "Tropicalia 93.9FM",
+  "cover": "https://www.tropicalia.com.py/dist/images/apple-touch-icon.png",
+  "origin": "https://www.tropicalia.com.py/",
+  "genre": "hiphop",
+  "genres": [
+   "hiphop"
+  ],
+  "country": "巴拉圭",
+  "scene": "sport",
+  "source": "directory-www-tropicalia-com-py"
+ },
+ {
+  "id": "dir-www-uadec-mx-c1d523",
+  "name": "Radio Universidad (UAdeC) - 89.5 FM [Torreón, Coahuila]",
+  "cover": "https://www.uadec.mx/wp-content/uploads/2018/11/UAdeC-Sistema-Universitario-de-Radio_logo-azul.png",
+  "origin": "https://www.uadec.mx/radio-ut/",
+  "genre": "variety",
+  "genres": [
+   "variety"
+  ],
+  "country": "墨西哥",
+  "scene": "work",
+  "source": "directory-www-uadec-mx"
+ },
+ {
+  "id": "dir-www-uadec-mx-ee70a1",
+  "name": "Radio Universidad (UAdeC) - 104.1 FM [Saltillo, Coahuila]",
+  "cover": "https://www.uadec.mx/wp-content/uploads/2018/11/UAdeC-Radio-104.1-Universidad_logo-azul.png",
+  "origin": "https://www.uadec.mx/radio/",
+  "genre": "variety",
+  "genres": [
+   "variety"
+  ],
+  "country": "墨西哥",
+  "scene": "work",
+  "source": "directory-www-uadec-mx"
+ },
+ {
+  "id": "dir-www-wayneholdenmusic-co-uk-be8b91",
+  "name": "Wayne Holden Music Radio",
+  "cover": "https://icons.duckduckgo.com/ip3/www.wayneholdenmusic.co.uk.ico",
+  "origin": "http://www.wayneholdenmusic.co.uk/radio",
+  "genre": "soul",
+  "genres": [
+   "soul"
+  ],
+  "country": "英国",
+  "scene": "relax",
+  "source": "directory-www-wayneholdenmusic-co-uk"
+ },
+ {
+  "id": "dir-www-wort-fm-org-8d0530",
+  "name": "WORT 89.9 Madison, WI",
+  "cover": "https://www.wortfm.org/wp-content/themes/wort/images/apple-touch-icon-120x120.png",
+  "origin": "http://www.wort-fm.org/",
+  "genre": "folk",
+  "genres": [
+   "folk"
+  ],
+  "country": "美国",
+  "scene": "work",
+  "source": "directory-www-wort-fm-org"
+ },
+ {
+  "id": "dir-www-wqxr-org-717011",
+  "name": "WQXR 105.9 古典",
+  "cover": "https://www.wqxr.org/assets/img/logo_600.png",
+  "origin": "https://www.wqxr.org/",
+  "genre": "classical",
+  "genres": [
+   "classical"
+  ],
+  "country": "美国",
+  "scene": "study",
+  "source": "directory-www-wqxr-org"
+ },
+ {
+  "id": "dir-yellowtealpurple-net-835dac6b",
+  "name": "YellowTealPurple",
+  "cover": "https://yellowtealpurple.net/forums/data/assets/logo/android-chrome-192x192.png",
+  "origin": "https://yellowtealpurple.net/",
+  "genre": "edm",
+  "genres": [
+   "edm",
+   "electronic"
+  ],
+  "country": "英国",
+  "scene": "sport",
+  "source": "directory-yellowtealpurple-net"
+ }
+]

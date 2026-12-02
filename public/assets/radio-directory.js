@@ -297,20 +297,23 @@ export function setupDirectory(onStationSelect) {
     const inFavorites = selectedScenes.has(favoritesId);
     const matched = new Set();
     const sceneCounts = new Map();
+    let sceneTotal = 0;
     const facetCounts = Object.fromEntries(facetIds.map(id => [id, { total: 0, values: new Map() }]));
     for (const { id, scene, facets, searchText } of filterRecords) {
-      const favorite = favorites.has(id);
-      if (!showAll && !(inFavorites ? favorite : selectedScenes.has(scene))) continue;
       if (!searchText.includes(query)) continue;
 
       // A channel rejected by one filter still counts as an option in that filter's menu.
       const missedFacets = activeFacets.filter(key => !facets[key].some(value => selections[key].has(value)));
       if (missedFacets.length > 1) continue;
-      if (!missedFacets.length) {
-        matched.add(id);
+      const matchesFacets = missedFacets.length === 0;
+      const favorite = favorites.has(id);
+      if (matchesFacets) {
+        sceneTotal += 1;
         sceneCounts.set(scene, (sceneCounts.get(scene) ?? 0) + 1);
         if (favorite) sceneCounts.set(favoritesId, (sceneCounts.get(favoritesId) ?? 0) + 1);
       }
+      if (!showAll && !(inFavorites ? favorite : selectedScenes.has(scene))) continue;
+      if (matchesFacets) matched.add(id);
       for (const key of missedFacets.length ? missedFacets : facetIds) {
         const counts = facetCounts[key];
         counts.total += 1;
@@ -318,7 +321,7 @@ export function setupDirectory(onStationSelect) {
       }
     }
     const total = matched.size;
-    renderSceneButtons(sceneCounts, total);
+    renderSceneButtons(sceneCounts, sceneTotal);
     renderCounts(facetCounts, total);
     for (const [id, section] of sections) {
       const show = showAll || (inFavorites ? id === favoritesId : selectedScenes.has(id));

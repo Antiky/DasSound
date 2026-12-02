@@ -1,0 +1,386 @@
+batch-04: 501 channels, 1002 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 10/501 完成, 连通 9, 基本流畅 8, 未完成 491 | proxy(国外代理（香港）): 0/501 完成, 连通 0, 基本流畅 0, 未完成 501
+batch-04: 501 channels, 994 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 10/501 完成, 连通 8, 基本流畅 7, 未完成 489, 待复测 2 | proxy(国外代理（香港）): 3/501 完成, 连通 3, 基本流畅 3, 未完成 494, 待复测 4
+batch-04: 501 channels, 990 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 13/501 完成, 连通 11, 基本流畅 10, 未完成 488 | proxy(国外代理（香港）): 8/501 完成, 连通 8, 基本流畅 8, 未完成 493
+batch-04: 501 channels, 982 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 22/501 完成, 连通 20, 基本流畅 17, 未完成 479 | proxy(国外代理（香港）): 12/501 完成, 连通 12, 基本流畅 12, 未完成 489
+batch-04: 501 channels, 970 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 22/501 完成, 连通 19, 基本流畅 17, 未完成 479 | proxy(国外代理（香港）): 20/501 完成, 连通 20, 基本流畅 20, 未完成 481
+batch-04: 501 channels, 961 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 28/501 完成, 连通 24, 基本流畅 20, 未完成 473 | proxy(国外代理（香港）): 21/501 完成, 连通 21, 基本流畅 21, 未完成 480
+batch-04: 501 channels, 955 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 29/501 完成, 连通 24, 基本流畅 22, 未完成 472 | proxy(国外代理（香港）): 26/501 完成, 连通 25, 基本流畅 25, 未完成 475
+batch-04: 584 channels, 1114 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 38/584 完成, 连通 29, 基本流畅 23, 未完成 546 | proxy(国外代理（香港）): 28/584 完成, 连通 27, 基本流畅 27, 未完成 556
+batch-04: 584 channels, 1103 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 38/584 完成, 连通 29, 基本流畅 24, 未完成 546 | proxy(国外代理（香港）): 35/584 完成, 连通 34, 基本流畅 34, 未完成 549
+batch-04: 584 channels, 1095 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 43/584 完成, 连通 34, 基本流畅 25, 未完成 541 | proxy(国外代理（香港）): 38/584 完成, 连通 37, 基本流畅 37, 未完成 546
+batch-04: 584 channels, 1087 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 46/584 完成, 连通 37, 基本流畅 26, 未完成 538 | proxy(国外代理（香港）): 43/584 完成, 连通 42, 基本流畅 42, 未完成 541
+batch-04: 584 channels, 1080 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 51/584 完成, 连通 42, 基本流畅 31, 未完成 533 | proxy(国外代理（香港）): 45/584 完成, 连通 44, 基本流畅 44, 未完成 539
+batch-04: 584 channels, 1073 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 54/584 完成, 连通 42, 基本流畅 31, 未完成 530 | proxy(国外代理（香港）): 50/584 完成, 连通 49, 基本流畅 49, 未完成 534
+batch-04: 584 channels, 1064 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 59/584 完成, 连通 46, 基本流畅 32, 未完成 525 | proxy(国外代理（香港）): 54/584 完成, 连通 52, 基本流畅 52, 未完成 530
+batch-04: 584 channels, 1056 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 63/584 完成, 连通 48, 基本流畅 34, 未完成 521 | proxy(国外代理（香港）): 58/584 完成, 连通 56, 基本流畅 56, 未完成 526
+batch-04: 584 channels, 1048 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 66/584 完成, 连通 50, 基本流畅 34, 未完成 518 | proxy(国外代理（香港）): 62/584 完成, 连通 60, 基本流畅 60, 未完成 522
+batch-04: 584 channels, 1040 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 69/584 完成, 连通 53, 基本流畅 35, 未完成 515 | proxy(国外代理（香港）): 66/584 完成, 连通 64, 基本流畅 64, 未完成 518
+batch-04: 584 channels, 1034 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 74/584 完成, 连通 58, 基本流畅 37, 未完成 510 | proxy(国外代理（香港）): 68/584 完成, 连通 66, 基本流畅 66, 未完成 516
+batch-04: 584 channels, 1027 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 75/584 完成, 连通 58, 基本流畅 38, 未完成 509 | proxy(国外代理（香港）): 73/584 完成, 连通 71, 基本流畅 71, 未完成 511
+batch-04: 584 channels, 1022 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 79/584 完成, 连通 61, 基本流畅 40, 未完成 505 | proxy(国外代理（香港）): 75/584 完成, 连通 73, 基本流畅 73, 未完成 509
+batch-04: 584 channels, 1014 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 83/584 完成, 连通 64, 基本流畅 42, 未完成 501 | proxy(国外代理（香港）): 79/584 完成, 连通 77, 基本流畅 77, 未完成 505
+batch-04: 584 channels, 1007 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 87/584 完成, 连通 67, 基本流畅 45, 未完成 497 | proxy(国外代理（香港）): 82/584 完成, 连通 80, 基本流畅 80, 未完成 502
+batch-04: 584 channels, 1000 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 90/584 完成, 连通 68, 基本流畅 45, 未完成 494 | proxy(国外代理（香港）): 86/584 完成, 连通 84, 基本流畅 84, 未完成 498
+batch-04: 584 channels, 992 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 95/584 完成, 连通 72, 基本流畅 49, 未完成 489 | proxy(国外代理（香港）): 90/584 完成, 连通 87, 基本流畅 87, 未完成 494
+batch-04: 584 channels, 983 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 100/584 完成, 连通 77, 基本流畅 53, 未完成 484 | proxy(国外代理（香港）): 92/584 完成, 连通 89, 基本流畅 89, 未完成 489, 待复测 3
+batch-04: 584 channels, 977 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 100/584 完成, 连通 77, 基本流畅 53, 未完成 484 | proxy(国外代理（香港）): 99/584 完成, 连通 96, 基本流畅 96, 未完成 485
+batch-04: 584 channels, 969 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 108/584 完成, 连通 83, 基本流畅 57, 未完成 476 | proxy(国外代理（香港）): 99/584 完成, 连通 96, 基本流畅 96, 未完成 484, 待复测 1
+batch-04: 584 channels, 962 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 108/584 完成, 连通 83, 基本流畅 57, 未完成 476 | proxy(国外代理（香港）): 107/584 完成, 连通 103, 基本流畅 103, 未完成 477
+batch-04: 584 channels, 954 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 114/584 完成, 连通 89, 基本流畅 63, 未完成 470 | proxy(国外代理（香港）): 107/584 完成, 连通 103, 基本流畅 103, 未完成 477
+batch-04: 584 channels, 948 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 115/584 完成, 连通 90, 基本流畅 63, 未完成 469 | proxy(国外代理（香港）): 113/584 完成, 连通 109, 基本流畅 109, 未完成 471
+batch-04: 584 channels, 940 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 122/584 完成, 连通 96, 基本流畅 67, 未完成 462 | proxy(国外代理（香港）): 115/584 完成, 连通 111, 基本流畅 111, 未完成 469
+batch-04: 584 channels, 933 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 123/584 完成, 连通 97, 基本流畅 68, 未完成 461 | proxy(国外代理（香港）): 120/584 完成, 连通 116, 基本流畅 116, 未完成 464
+batch-04: 584 channels, 925 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 129/584 完成, 连通 102, 基本流畅 70, 未完成 455 | proxy(国外代理（香港）): 123/584 完成, 连通 119, 基本流畅 119, 未完成 461
+batch-04: 584 channels, 916 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 131/584 完成, 连通 104, 基本流畅 72, 未完成 453 | proxy(国外代理（香港）): 129/584 完成, 连通 125, 基本流畅 125, 未完成 455
+batch-04: 584 channels, 910 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 135/584 完成, 连通 107, 基本流畅 74, 未完成 449 | proxy(国外代理（香港）): 131/584 完成, 连通 127, 基本流畅 126, 未完成 453
+batch-04: 584 channels, 903 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 139/584 完成, 连通 111, 基本流畅 77, 未完成 445 | proxy(国外代理（香港）): 134/584 完成, 连通 130, 基本流畅 129, 未完成 450
+batch-04: 584 channels, 895 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 142/584 完成, 连通 114, 基本流畅 79, 未完成 442 | proxy(国外代理（香港）): 139/584 完成, 连通 135, 基本流畅 134, 未完成 445
+batch-04: 584 channels, 887 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 147/584 完成, 连通 119, 基本流畅 84, 未完成 437 | proxy(国外代理（香港）): 142/584 完成, 连通 138, 基本流畅 137, 未完成 442
+batch-04: 584 channels, 879 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 150/584 完成, 连通 122, 基本流畅 87, 未完成 434 | proxy(国外代理（香港）): 147/584 完成, 连通 143, 基本流畅 142, 未完成 437
+batch-04: 584 channels, 872 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 155/584 完成, 连通 127, 基本流畅 92, 未完成 429 | proxy(国外代理（香港）): 149/584 完成, 连通 145, 基本流畅 144, 未完成 435
+batch-04: 584 channels, 864 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 157/584 完成, 连通 129, 基本流畅 94, 未完成 427 | proxy(国外代理（香港）): 155/584 完成, 连通 151, 基本流畅 150, 未完成 429
+batch-04: 584 channels, 856 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 163/584 完成, 连通 135, 基本流畅 100, 未完成 421 | proxy(国外代理（香港）): 157/584 完成, 连通 153, 基本流畅 152, 未完成 427
+batch-04: 584 channels, 849 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 164/584 完成, 连通 136, 基本流畅 101, 未完成 420 | proxy(国外代理（香港）): 163/584 完成, 连通 159, 基本流畅 158, 未完成 421
+batch-04: 584 channels, 841 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 171/584 完成, 连通 143, 基本流畅 108, 未完成 413 | proxy(国外代理（香港）): 164/584 完成, 连通 160, 基本流畅 159, 未完成 420
+batch-04: 584 channels, 833 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 172/584 完成, 连通 144, 基本流畅 109, 未完成 412 | proxy(国外代理（香港）): 171/584 完成, 连通 167, 基本流畅 166, 未完成 413
+batch-04: 584 channels, 825 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 178/584 完成, 连通 150, 基本流畅 115, 未完成 406 | proxy(国外代理（香港）): 172/584 完成, 连通 168, 基本流畅 167, 未完成 412
+batch-04: 584 channels, 819 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 180/584 完成, 连通 152, 基本流畅 117, 未完成 404 | proxy(国外代理（香港）): 176/584 完成, 连通 172, 基本流畅 171, 未完成 407, 待复测 1
+batch-04: 584 channels, 813 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 183/584 完成, 连通 155, 基本流畅 120, 未完成 401 | proxy(国外代理（香港）): 180/584 完成, 连通 176, 基本流畅 175, 未完成 404
+batch-04: 584 channels, 805 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 188/584 完成, 连通 160, 基本流畅 125, 未完成 396 | proxy(国外代理（香港）): 183/584 完成, 连通 179, 基本流畅 178, 未完成 401
+batch-04: 584 channels, 797 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 191/584 完成, 连通 163, 基本流畅 128, 未完成 393 | proxy(国外代理（香港）): 188/584 完成, 连通 184, 基本流畅 183, 未完成 396
+batch-04: 584 channels, 789 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 196/584 完成, 连通 167, 基本流畅 132, 未完成 388 | proxy(国外代理（香港）): 191/584 完成, 连通 187, 基本流畅 186, 未完成 393
+batch-04: 584 channels, 781 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 199/584 完成, 连通 170, 基本流畅 135, 未完成 385 | proxy(国外代理（香港）): 196/584 完成, 连通 192, 基本流畅 191, 未完成 388
+batch-04: 584 channels, 775 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 202/584 完成, 连通 173, 基本流畅 138, 未完成 382 | proxy(国外代理（香港）): 199/584 完成, 连通 195, 基本流畅 194, 未完成 385
+batch-04: 584 channels, 767 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 207/584 完成, 连通 178, 基本流畅 143, 未完成 377 | proxy(国外代理（香港）): 202/584 完成, 连通 197, 基本流畅 196, 未完成 382
+batch-04: 584 channels, 759 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 210/584 完成, 连通 181, 基本流畅 146, 未完成 374 | proxy(国外代理（香港）): 207/584 完成, 连通 202, 基本流畅 201, 未完成 377
+batch-04: 584 channels, 751 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 216/584 完成, 连通 187, 基本流畅 152, 未完成 368 | proxy(国外代理（香港）): 210/584 完成, 连通 204, 基本流畅 203, 未完成 374
+batch-04: 584 channels, 742 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 218/584 完成, 连通 189, 基本流畅 154, 未完成 366 | proxy(国外代理（香港）): 216/584 完成, 连通 210, 基本流畅 209, 未完成 368
+batch-04: 584 channels, 736 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 222/584 完成, 连通 192, 基本流畅 157, 未完成 362 | proxy(国外代理（香港）): 218/584 完成, 连通 212, 基本流畅 211, 未完成 366
+batch-04: 584 channels, 728 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 226/584 完成, 连通 196, 基本流畅 161, 未完成 358 | proxy(国外代理（香港）): 222/584 完成, 连通 216, 基本流畅 215, 未完成 362
+batch-04: 584 channels, 720 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 230/584 完成, 连通 200, 基本流畅 165, 未完成 354 | proxy(国外代理（香港）): 226/584 完成, 连通 220, 基本流畅 219, 未完成 358
+batch-04: 584 channels, 712 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 234/584 完成, 连通 204, 基本流畅 169, 未完成 350 | proxy(国外代理（香港）): 230/584 完成, 连通 224, 基本流畅 223, 未完成 354
+batch-04: 584 channels, 704 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 239/584 完成, 连通 207, 基本流畅 172, 未完成 345 | proxy(国外代理（香港）): 234/584 完成, 连通 228, 基本流畅 227, 未完成 350
+batch-04: 584 channels, 695 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 242/584 完成, 连通 210, 基本流畅 175, 未完成 342 | proxy(国外代理（香港）): 239/584 完成, 连通 232, 基本流畅 231, 未完成 345
+batch-04: 584 channels, 687 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 247/584 完成, 连通 215, 基本流畅 180, 未完成 337 | proxy(国外代理（香港）): 242/584 完成, 连通 235, 基本流畅 234, 未完成 342
+batch-04: 584 channels, 679 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 251/584 完成, 连通 219, 基本流畅 184, 未完成 333 | proxy(国外代理（香港）): 247/584 完成, 连通 239, 基本流畅 238, 未完成 337
+batch-04: 584 channels, 670 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 258/584 完成, 连通 223, 基本流畅 188, 未完成 326 | proxy(国外代理（香港）): 251/584 完成, 连通 243, 基本流畅 242, 未完成 333
+batch-04: 584 channels, 659 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 262/584 完成, 连通 227, 基本流畅 192, 未完成 322 | proxy(国外代理（香港）): 258/584 完成, 连通 247, 基本流畅 246, 未完成 326
+batch-04: 584 channels, 649 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 265/584 完成, 连通 230, 基本流畅 195, 未完成 319 | proxy(国外代理（香港）): 262/584 完成, 连通 251, 基本流畅 250, 未完成 322
+batch-04: 584 channels, 641 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 270/584 完成, 连通 235, 基本流畅 200, 未完成 314 | proxy(国外代理（香港）): 265/584 完成, 连通 254, 基本流畅 253, 未完成 319
+batch-04: 584 channels, 633 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 274/584 完成, 连通 239, 基本流畅 204, 未完成 310 | proxy(国外代理（香港）): 269/584 完成, 连通 258, 基本流畅 257, 未完成 314, 待复测 1
+batch-04: 584 channels, 627 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 276/584 完成, 连通 241, 基本流畅 206, 未完成 308 | proxy(国外代理（香港）): 273/584 完成, 连通 262, 基本流畅 261, 未完成 311
+batch-04: 584 channels, 621 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 279/584 完成, 连通 244, 基本流畅 209, 未完成 305 | proxy(国外代理（香港）): 275/584 完成, 连通 264, 基本流畅 263, 未完成 309
+batch-04: 584 channels, 615 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 283/584 完成, 连通 247, 基本流畅 212, 未完成 301 | proxy(国外代理（香港）): 278/584 完成, 连通 267, 基本流畅 266, 未完成 306
+batch-04: 584 channels, 607 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 286/584 完成, 连通 250, 基本流畅 215, 未完成 298 | proxy(国外代理（香港）): 283/584 完成, 连通 271, 基本流畅 270, 未完成 301
+batch-04: 584 channels, 599 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 292/584 完成, 连通 255, 基本流畅 220, 未完成 292 | proxy(国外代理（香港）): 286/584 完成, 连通 274, 基本流畅 273, 未完成 298
+batch-04: 584 channels, 590 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 294/584 完成, 连通 257, 基本流畅 222, 未完成 290 | proxy(国外代理（香港）): 292/584 完成, 连通 280, 基本流畅 279, 未完成 292
+batch-04: 584 channels, 582 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 300/584 完成, 连通 263, 基本流畅 228, 未完成 284 | proxy(国外代理（香港）): 294/584 完成, 连通 282, 基本流畅 281, 未完成 290
+batch-04: 584 channels, 574 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 302/584 完成, 连通 264, 基本流畅 229, 未完成 282 | proxy(国外代理（香港）): 300/584 完成, 连通 288, 基本流畅 287, 未完成 284
+batch-04: 584 channels, 566 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 307/584 完成, 连通 269, 基本流畅 234, 未完成 277 | proxy(国外代理（香港）): 302/584 完成, 连通 290, 基本流畅 289, 未完成 282
+batch-04: 584 channels, 560 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 309/584 完成, 连通 271, 基本流畅 236, 未完成 275 | proxy(国外代理（香港）): 307/584 完成, 连通 295, 基本流畅 294, 未完成 277
+batch-04: 584 channels, 552 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 315/584 完成, 连通 276, 基本流畅 241, 未完成 269 | proxy(国外代理（香港）): 309/584 完成, 连通 297, 基本流畅 296, 未完成 275
+batch-04: 584 channels, 544 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 317/584 完成, 连通 278, 基本流畅 243, 未完成 267 | proxy(国外代理（香港）): 315/584 完成, 连通 303, 基本流畅 302, 未完成 269
+batch-04: 584 channels, 537 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 323/584 完成, 连通 284, 基本流畅 249, 未完成 261 | proxy(国外代理（香港）): 316/584 完成, 连通 304, 基本流畅 303, 未完成 268
+batch-04: 584 channels, 529 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 325/584 完成, 连通 284, 基本流畅 249, 未完成 259 | proxy(国外代理（香港）): 323/584 完成, 连通 311, 基本流畅 310, 未完成 261
+batch-04: 584 channels, 520 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 331/584 完成, 连通 290, 基本流畅 255, 未完成 253 | proxy(国外代理（香港）): 325/584 完成, 连通 312, 基本流畅 311, 未完成 259
+batch-04: 584 channels, 512 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 331/584 完成, 连通 290, 基本流畅 255, 未完成 253 | proxy(国外代理（香港）): 331/584 完成, 连通 318, 基本流畅 317, 未完成 253
+batch-04: 584 channels, 508 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 337/584 完成, 连通 296, 基本流畅 260, 未完成 247 | proxy(国外代理（香港）): 331/584 完成, 连通 318, 基本流畅 317, 未完成 253
+batch-04: 584 channels, 500 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 339/584 完成, 连通 298, 基本流畅 262, 未完成 245 | proxy(国外代理（香港）): 337/584 完成, 连通 324, 基本流畅 323, 未完成 247
+batch-04: 584 channels, 492 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 345/584 完成, 连通 304, 基本流畅 268, 未完成 239 | proxy(国外代理（香港）): 339/584 完成, 连通 326, 基本流畅 325, 未完成 245
+batch-04: 584 channels, 484 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 347/584 完成, 连通 306, 基本流畅 270, 未完成 237 | proxy(国外代理（香港）): 345/584 完成, 连通 332, 基本流畅 331, 未完成 239
+batch-04: 584 channels, 476 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 354/584 完成, 连通 312, 基本流畅 276, 未完成 230 | proxy(国外代理（香港）): 347/584 完成, 连通 334, 基本流畅 333, 未完成 237
+batch-04: 584 channels, 467 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 355/584 完成, 连通 313, 基本流畅 277, 未完成 229 | proxy(国外代理（香港）): 352/584 完成, 连通 339, 基本流畅 338, 未完成 230, 待复测 2
+batch-04: 584 channels, 463 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 358/584 完成, 连通 316, 基本流畅 280, 未完成 226 | proxy(国外代理（香港）): 355/584 完成, 连通 342, 基本流畅 341, 未完成 229
+batch-04: 584 channels, 456 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 362/584 完成, 连通 320, 基本流畅 283, 未完成 222 | proxy(国外代理（香港）): 357/584 完成, 连通 344, 基本流畅 343, 未完成 227
+batch-04: 584 channels, 450 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 364/584 完成, 连通 322, 基本流畅 285, 未完成 220 | proxy(国外代理（香港）): 362/584 完成, 连通 349, 基本流畅 348, 未完成 222
+batch-04: 584 channels, 442 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 370/584 完成, 连通 328, 基本流畅 291, 未完成 214 | proxy(国外代理（香港）): 364/584 完成, 连通 351, 基本流畅 350, 未完成 220
+batch-04: 584 channels, 434 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 372/584 完成, 连通 330, 基本流畅 293, 未完成 212 | proxy(国外代理（香港）): 370/584 完成, 连通 357, 基本流畅 356, 未完成 214
+batch-04: 584 channels, 426 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 378/584 完成, 连通 335, 基本流畅 298, 未完成 206 | proxy(国外代理（香港）): 372/584 完成, 连通 359, 基本流畅 358, 未完成 212
+batch-04: 584 channels, 418 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 380/584 完成, 连通 337, 基本流畅 300, 未完成 204 | proxy(国外代理（香港）): 378/584 完成, 连通 365, 基本流畅 364, 未完成 206
+batch-04: 584 channels, 410 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 386/584 完成, 连通 343, 基本流畅 306, 未完成 198 | proxy(国外代理（香港）): 380/584 完成, 连通 367, 基本流畅 366, 未完成 204
+batch-04: 584 channels, 402 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 388/584 完成, 连通 345, 基本流畅 308, 未完成 196 | proxy(国外代理（香港）): 386/584 完成, 连通 373, 基本流畅 372, 未完成 198
+batch-04: 584 channels, 394 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 394/584 完成, 连通 351, 基本流畅 314, 未完成 190 | proxy(国外代理（香港）): 388/584 完成, 连通 375, 基本流畅 374, 未完成 196
+batch-04: 584 channels, 386 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 396/584 完成, 连通 353, 基本流畅 316, 未完成 188 | proxy(国外代理（香港）): 394/584 完成, 连通 380, 基本流畅 379, 未完成 190
+batch-04: 584 channels, 378 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 402/584 完成, 连通 359, 基本流畅 322, 未完成 182 | proxy(国外代理（香港）): 396/584 完成, 连通 382, 基本流畅 381, 未完成 188
+batch-04: 584 channels, 370 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 408/584 完成, 连通 365, 基本流畅 328, 未完成 176 | proxy(国外代理（香港）): 402/584 完成, 连通 382, 基本流畅 381, 未完成 182
+batch-04: 584 channels, 358 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 414/584 完成, 连通 371, 基本流畅 334, 未完成 170 | proxy(国外代理（香港）): 408/584 完成, 连通 382, 基本流畅 381, 未完成 176
+batch-04: 584 channels, 346 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 419/584 完成, 连通 376, 基本流畅 339, 未完成 165 | proxy(国外代理（香港）): 414/584 完成, 连通 382, 基本流畅 381, 未完成 170
+batch-04: 584 channels, 335 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 426/584 完成, 连通 381, 基本流畅 344, 未完成 158 | proxy(国外代理（香港）): 419/584 完成, 连通 382, 基本流畅 381, 未完成 165
+batch-04: 584 channels, 323 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 433/584 完成, 连通 386, 基本流畅 349, 未完成 151 | proxy(国外代理（香港）): 426/584 完成, 连通 382, 基本流畅 381, 未完成 158
+batch-04: 584 channels, 310 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 439/584 完成, 连通 391, 基本流畅 354, 未完成 145 | proxy(国外代理（香港）): 432/584 完成, 连通 382, 基本流畅 381, 未完成 152
+batch-04: 584 channels, 297 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 446/584 完成, 连通 396, 基本流畅 359, 未完成 138 | proxy(国外代理（香港）): 439/584 完成, 连通 382, 基本流畅 381, 未完成 145
+batch-04: 584 channels, 283 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 452/584 完成, 连通 401, 基本流畅 364, 未完成 132 | proxy(国外代理（香港）): 446/584 完成, 连通 382, 基本流畅 381, 未完成 138
+batch-04: 584 channels, 270 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 458/584 完成, 连通 407, 基本流畅 370, 未完成 126 | proxy(国外代理（香港）): 448/584 完成, 连通 382, 基本流畅 381, 未完成 132, 待复测 4
+batch-04: 584 channels, 262 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 462/584 完成, 连通 411, 基本流畅 373, 未完成 122 | proxy(国外代理（香港）): 458/584 完成, 连通 382, 基本流畅 381, 未完成 126
+batch-04: 584 channels, 248 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 470/584 完成, 连通 417, 基本流畅 379, 未完成 114 | proxy(国外代理（香港）): 462/584 完成, 连通 382, 基本流畅 381, 未完成 122
+batch-04: 584 channels, 236 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 477/584 完成, 连通 422, 基本流畅 384, 未完成 107 | proxy(国外代理（香港）): 470/584 完成, 连通 382, 基本流畅 381, 未完成 114
+batch-04: 584 channels, 221 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 485/584 完成, 连通 428, 基本流畅 388, 未完成 99 | proxy(国外代理（香港）): 477/584 完成, 连通 382, 基本流畅 381, 未完成 107
+batch-04: 584 channels, 206 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 491/584 完成, 连通 434, 基本流畅 394, 未完成 93 | proxy(国外代理（香港）): 485/584 完成, 连通 382, 基本流畅 381, 未完成 99
+batch-04: 584 channels, 192 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 499/584 完成, 连通 439, 基本流畅 399, 未完成 85 | proxy(国外代理（香港）): 491/584 完成, 连通 382, 基本流畅 381, 未完成 93
+batch-04: 584 channels, 178 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 505/584 完成, 连通 444, 基本流畅 404, 未完成 79 | proxy(国外代理（香港）): 499/584 完成, 连通 382, 基本流畅 381, 未完成 85
+batch-04: 584 channels, 164 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 514/584 完成, 连通 449, 基本流畅 409, 未完成 70 | proxy(国外代理（香港）): 505/584 完成, 连通 382, 基本流畅 381, 未完成 79
+batch-04: 584 channels, 149 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 519/584 完成, 连通 454, 基本流畅 414, 未完成 65 | proxy(国外代理（香港）): 514/584 完成, 连通 382, 基本流畅 381, 未完成 70
+batch-04: 584 channels, 135 tests to run; window 120s, 2 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+batch-04: 584 channels, 129 tests to run; window 120s, 6 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 536/584 完成, 连通 465, 基本流畅 424, 未完成 48 | proxy(国外代理（香港）): 521/584 完成, 连通 382, 基本流畅 381, 未完成 63
+
+direct(服务器本机直连): 545/584 完成, 连通 473, 基本流畅 432, 未完成 39 | proxy(国外代理（香港）): 521/584 完成, 连通 382, 基本流畅 381, 未完成 63
+batch-04: 584 channels, 106 tests to run; window 120s, 6 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 561/584 完成, 连通 486, 基本流畅 445, 未完成 23 | proxy(国外代理（香港）): 541/584 完成, 连通 382, 基本流畅 381, 未完成 43
+batch-04: 584 channels, 68 tests to run; window 120s, 6 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 575/584 完成, 连通 499, 基本流畅 457, 未完成 9 | proxy(国外代理（香港）): 559/584 完成, 连通 382, 基本流畅 381, 未完成 25
+batch-04: 584 channels, 34 tests to run; window 120s, 6 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 584/584 完成, 连通 503, 基本流畅 461 | proxy(国外代理（香港）): 584/584 完成, 连通 382, 基本流畅 381
+batch-4 complete after 5 rounds
+batch-04: 584 channels, 41 tests to run; window 120s, 6 at a time; exits: direct=117.50.146.34 Shanghai; proxy=143.246.50.20 Tsuen Wan
+
+direct(服务器本机直连): 584/584 完成, 连通 503, 基本流畅 461 | proxy(国外代理（香港）): 584/584 完成, 连通 382, 基本流畅 381
+batch-4 complete after 2 rounds

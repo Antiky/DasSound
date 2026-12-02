@@ -7,11 +7,12 @@ import { languageByStation, radioLanguages } from './radio-language.js?v=3';
 import { genreByStation, radioGenres } from './radio-genres.js?v=1';
 import { retestSources, retestStations } from './radio-retest-sources.js?v=2';
 import { coverAdditions } from './radio-cover-additions.js';
+import { incomingSources, incomingStations } from './radio-imported-incoming.js';
 
-const sources = { ...baseSources, ...extraSources, ...importedSources, ...retestSources };
+const sources = { ...baseSources, ...extraSources, ...importedSources, ...retestSources, ...incomingSources };
 const sceneLabels = Object.fromEntries(scenes.map(scene => [scene.id, scene.label]));
 const typeByMode = { playlist: 'playlist', live: 'broadcast', hls: 'broadcast', loop: 'single', track: 'single' };
-const stations = [...baseStations, ...extraStations, ...importedStations, ...retestStations].map((station) => {
+const stations = [...baseStations, ...extraStations, ...importedStations, ...retestStations, ...incomingStations].map((station) => {
   const metadata = stationMetadata[station.id];
   const coverAddition = !(metadata?.cover ?? station.cover) ? coverAdditions[station.id] : undefined;
   const recordedLanguage = metadata?.languageCode ?? station.languageCode ?? languageByStation[station.id];
