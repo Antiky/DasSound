@@ -24,7 +24,28 @@ DasSound 是一个面向专注、放松和助眠的浏览器音频项目，包�
 - 修改电台数据后，从仓库根目录使用 Node.js 24 运行 `node tools/build-radio.mjs`。
 - 新增或更换封面后，先执行 `python3 tools/cache-radio-covers.py`，再重建目录。封面脚本需要 Requests 和支持 WebP 的 Pillow。
 - 生产环境将 `public/` 的内容部署到 `/sound`，路由、缓存和曲目信息代理配置见[部署说明](deploy/README.md)。
+- 也可以不改前端直接部署到 Cloudflare Workers，见下文[部署到 Cloudflare Workers](#部署到-cloudflare-workers)。
 - 源码和第三方依赖的授权信息见下方[版权与许可](#credits-and-licenses)。
+
+### 部署到 Cloudflare Workers
+
+不改前端也能整套跑在 Cloudflare Workers 上：Static Assets 直接托管 `public/`（由 `cloudflare/build.sh` 打包到 `/sound/` 路径，这些请求免费、不限量），`cloudflare/worker.js` 复刻了 Nginx 的路由、缓存头和 `/sound/np/` 曲目代理。它与线上 Nginx 互不影响，可以并行运行。首次接入一次即可：
+
+1. **创建 Worker**：Cloudflare Dashboard → **Workers & Pages** → **Create** → **Workers** → **Create Worker**，名称填 `dassound`（必须与 `wrangler.toml` 的 `name` 一致），点 **Deploy**，再点 **Edit code** 结束向导。首次创建时会让你选择账号级子域 `<子域>.workers.dev`，之后 Worker 的默认地址是 `https://dassound.<子域>.workers.dev`。
+2. **创建 API Token**：右上角头像 → **My Profile** → **API Tokens** → **Create Token** → 使用模板 **Edit Cloudflare Workers**。如需绑定自定义域名，在权限页再添加 **Zone → DNS → Edit** 和 **Zone → Zone → Read**；Account Resources 和 Zone Resources 都选 **Include** 并指定自己的账号/域名。Continue to summary → Create Token，复制 Token（只显示一次）。
+3. **复制 Account ID**：Dashboard 右侧栏的 **Account ID**（或 Workers & Pages 概览页右侧）。
+4. **添加仓库 Secrets**：本仓库 → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**，添加 `CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID` 两条。
+5. **触发部署**：**Actions** → **Deploy to Cloudflare Workers** → **Run workflow**。Secret 未配置时工作流会跳过部署并给出提示；配置好后每次推送到 `main`（改动了 `public/`、`cloudflare/`、`wrangler.toml` 或工作流文件）都会自动部署。
+6. **验收**：打开 `https://dassound.<子域>.workers.dev/sound`，确认能切换到 `/sound/mixer`，并播放一个会显示"当前曲目"的台（例如 Calm Radio 的频道）确认代理正常。
+
+绑定自定义域名：把 `wrangler.toml` 里 `routes` 一行的注释去掉，换成自己的域名；域名需托管在同一个 Cloudflare 账号，DNS 记录自动创建。回滚：**Workers & Pages** → `dassound` → **Deployments**，在旧版本上点 **Rollback**。
+
+本地调试（需要 Node.js，无需登录 Cloudflare）：
+
+```sh
+sh cloudflare/build.sh
+npx wrangler dev      # http://localhost:8787/sound
+```
 
 ## English
 
@@ -71,6 +92,27 @@ Open the [radio](http://127.0.0.1:8080/sound) or [mixer](http://127.0.0.1:8080/s
 - After editing station records, run `node tools/build-radio.mjs` from the repository root with Node.js 24.
 - After adding or changing cover URLs, run `python3 tools/cache-radio-covers.py` before rebuilding the catalog. The script requires Requests and Pillow with WebP support.
 - Serve the contents of `public/` under `/sound` in production. The [deployment notes](deploy/README.md) cover routing, caching, and the now-playing proxy.
+- The site also deploys to Cloudflare Workers without frontend changes; see [Deploy to Cloudflare Workers](#deploy-to-cloudflare-workers).
+
+### Deploy to Cloudflare Workers
+
+The site also runs on Cloudflare Workers as is: Static Assets serves `public/` from the `/sound/` path that `cloudflare/build.sh` bundles it into (these requests are free and unlimited), and `cloudflare/worker.js` reproduces the Nginx routes, cache headers, and `/sound/np/` proxy. It can run alongside the Nginx deployment. One-time setup:
+
+1. **Create the Worker**: Cloudflare dashboard → **Workers & Pages** → **Create** → **Workers** → **Create Worker**. Name it `dassound` (it must match `name` in `wrangler.toml`), click **Deploy**, then **Edit code** to finish. The first Worker asks for an account subdomain `<subdomain>.workers.dev`; the Worker is then at `https://dassound.<subdomain>.workers.dev`.
+2. **Create an API token**: avatar → **My Profile** → **API Tokens** → **Create Token** → **Edit Cloudflare Workers** template. For a custom domain, add **Zone → DNS → Edit** and **Zone → Zone → Read**, and include your own account and zone under Account Resources and Zone Resources. Continue to summary → Create Token, then copy it; it is shown once.
+3. **Copy the Account ID** from the right sidebar of the dashboard, or the Workers & Pages overview.
+4. **Add repository secrets**: **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, for both `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+5. **Deploy**: **Actions** → **Deploy to Cloudflare Workers** → **Run workflow**. Without the secrets the workflow skips the deploy and says so; afterwards every push to `main` that changes `public/`, `cloudflare/`, `wrangler.toml`, or the workflow deploys automatically.
+6. **Verify**: open `https://dassound.<subdomain>.workers.dev/sound`, switch to `/sound/mixer`, and play a station that shows now-playing metadata (for example a Calm Radio channel).
+
+Custom domain: uncomment `routes` in `wrangler.toml` and use your hostname. It must be hosted on the same Cloudflare account; the DNS record is created for you. Roll back under **Workers & Pages** → `dassound` → **Deployments**.
+
+To try it locally (requires Node.js, no Cloudflare login):
+
+```sh
+sh cloudflare/build.sh
+npx wrangler dev      # http://localhost:8787/sound
+```
 
 ## 目录结构 / Repository layout
 
@@ -81,6 +123,9 @@ Open the [radio](http://127.0.0.1:8080/sound) or [mixer](http://127.0.0.1:8080/s
 | `public/assets/` | 前端代码、电台数据、目录与封面 / Frontend code, station data, catalog, and covers |
 | `public/audio/` | 混音器音频文件 / Mixer audio files |
 | `deploy/` | Nginx 配置及部署说明 / Nginx configuration and deployment notes |
+| `cloudflare/` | Workers 入口、静态资源缓存头与打包脚本 / Worker entry, asset cache headers, and bundle script |
+| `wrangler.toml` | Cloudflare Workers 配置 / Cloudflare Workers configuration |
+| `.github/workflows/` | 推送到 `main` 时自动部署到 Workers / Workflow that deploys to Workers on pushes to `main` |
 | `tools/` | 目录构建、封面缓存与电台可用性测试工具 / Catalog build, cover cache, and stream availability tools |
 | `reports/` | 电台可用性测量与地区标注审计 / Stream availability measurements and region metadata audits |
 

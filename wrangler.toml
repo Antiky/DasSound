@@ -1,0 +1,25 @@
+# DasSound on Cloudflare Workers. Static files come from public/, bundled as
+# dist/sound/ by cloudflare/build.sh so they are served at /sound/ without
+# invoking the Worker. cloudflare/worker.js handles the routes, cache headers,
+# and /sound/np/ proxy that Nginx serves for das.qd.je.
+# Setup steps, including the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID
+# repository secrets, are in README.md.
+name = "dassound"
+main = "cloudflare/worker.js"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+# Only exact file paths resolve to assets. /sound, /sound/mixer and the
+# /sound/sounds/<slug>/ share links are routed by worker.js, like Nginx.
+html_handling = "none"
+not_found_handling = "none"
+
+# To serve from your own domain, uncomment and replace the hostname. It must be
+# hosted on the same Cloudflare account; the API token then also needs
+# Zone - DNS - Edit and Zone - Zone - Read.
+# routes = [{ pattern = "sound.example.com", custom_domain = true }]
+
+[observability]
+enabled = true

@@ -1,0 +1,28 @@
+# Cache policy for DasSound on Workers Static Assets, translated from
+# deploy/nginx-sound-cache.conf. Rules that match the same request all apply and
+# repeat headers with a comma, so a narrower rule detaches ("!") the wider
+# rule's Cache-Control before setting its own. _headers cannot match query
+# strings, so ?v= URLs take the default here instead of Nginx's one year.
+/sound/assets/*
+  Cache-Control: public, max-age=3600
+
+/sound/assets/catalog/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/sound/assets/hls-light-*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/sound/assets/radio-data-manifest.js
+  ! Cache-Control
+  Cache-Control: no-cache
+
+/sound/index.html
+  Cache-Control: no-cache
+
+/sound/mixer.html
+  Cache-Control: no-cache
+
+/sound/audio/*
+  Cache-Control: public, max-age=86400
