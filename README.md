@@ -46,9 +46,9 @@ DasSound 是一个面向专注、放松和助眠的浏览器音频项目，包�
 3. **添加仓库 Secrets**：本仓库 → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**，添加 `CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID` 两条。
 4. **触发部署**：**Actions** → **Deploy to Cloudflare Workers** → **Run workflow**。Secret 未配置时这个工作流只会跳过部署并给出提示，所以只用方式一时放着不管即可；配置好后每次推送到 `main`（改动了 `public/`、`cloudflare/`、`wrangler.toml` 或工作流文件）都会自动部署。
 
-**验收**：打开 `https://dassound.<子域>.workers.dev/sound`，确认能切换到 `/sound/mixer`，并播放一个会显示"当前曲目"的台（例如 Calm Radio 的频道）确认代理正常。
+**验收**：打开 `https://dassound.<子域>.workers.dev/sound`，确认能切换到 `/sound/mixer`，并播放一个会显示"当前曲目"的台（例如 Calm Radio 的频道）确认代理正常。注意 `workers.dev` 在部分网络环境（如中国大陆的常见网络）下无法访问，打不开不等于部署失败：构建是否成功以 Worker 页面里的构建记录为准。
 
-**自定义域名（可选）**：默认不绑定。要用自己的域名，在 `wrangler.toml` 里加一行 `routes = [{ pattern = "你的域名", custom_domain = true }]`。前提是：域名必须是同一 Cloudflare 账号下的 zone，并且这个主机名上不能已有普通 DNS 记录（A、CNAME 等）——Cloudflare 不会替部署覆盖它们，会报 `code: 100117`，所以要先在 DNS 里删掉旧记录；也可以改为在 Workers & Pages → `dassound` → **Settings → Domains & Routes** 里手动添加。配置了 `routes` 之后，`workers.dev` 地址默认关闭，想保留就加 `workers_dev = true`。如果用了这个 Token 但没有 DNS 编辑权限，同样需要先手动添加。域名或 Worker 的根路径会跳转到 `/sound`。回滚：**Workers & Pages** → `dassound` → **Deployments**，在旧版本上点 **Rollback**。
+**自定义域名（可选）**：默认不绑定，面向无法访问 `workers.dev` 的访客时才需要。最简单的做法是在 Workers & Pages → `dassound` → **Settings → Domains & Routes** → **Add → Custom domain** 里添加，证书签发后即可访问，而且不影响之后的构建；域名必须是同一 Cloudflare 账号下的 zone。也可以写进 `wrangler.toml`（`routes = [{ pattern = "你的域名", custom_domain = true }]`），但它会成为每次部署的一部分：主机名上不能已有普通 DNS 记录（A、CNAME 等），否则 Cloudflare 报 `code: 100117` 并让整个构建失败，需要先在 DNS 里删掉旧记录；`workers.dev` 地址也会默认关闭，想保留要加 `workers_dev = true`。根路径会跳转到 `/sound`。回滚：**Workers & Pages** → `dassound` → **Deployments**，在旧版本上点 **Rollback**。
 
 本地调试（需要 Node.js，无需登录 Cloudflare）：
 
@@ -122,9 +122,9 @@ Every later push to `main` builds and deploys automatically; the build log is un
 3. **Add repository secrets**: **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, for both `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
 4. **Deploy**: **Actions** → **Deploy to Cloudflare Workers** → **Run workflow**. Until the secrets exist the workflow only skips the deploy and says so, so it can stay untouched if you use option 1; afterwards every push to `main` that changes `public/`, `cloudflare/`, `wrangler.toml`, or the workflow deploys automatically.
 
-**Verify** by opening `https://dassound.<subdomain>.workers.dev/sound`, switching to `/sound/mixer`, and playing a station that shows now-playing metadata (for example a Calm Radio channel).
+**Verify** by opening `https://dassound.<subdomain>.workers.dev/sound`, switching to `/sound/mixer`, and playing a station that shows now-playing metadata (for example a Calm Radio channel). Note that `workers.dev` is unreachable from some networks (commonly in mainland China); failing to open it does not mean the deploy failed. Rely on the build records on the Worker's page for that.
 
-**Custom domain (optional)**: none is bound by default. To use your own hostname, add `routes = [{ pattern = "your.hostname", custom_domain = true }]` to `wrangler.toml`. The hostname must be a zone on the same Cloudflare account and must not have plain DNS records (A, CNAME, and so on): Cloudflare does not override them for a deploy and fails with `code: 100117`, so remove those records first, or add the domain by hand under Workers & Pages → `dassound` → **Settings → Domains & Routes**. Once `routes` is set the `workers.dev` address is off unless `workers_dev = true` is added. When the token lacks DNS edit permission, add the domain by hand first as well. The root of the domain or Worker redirects to `/sound`. Roll back under **Workers & Pages** → `dassound` → **Deployments**.
+**Custom domain (optional)**: none is bound by default; it only matters for visitors who cannot reach `workers.dev`. The simplest way is Workers & Pages → `dassound` → **Settings → Domains & Routes** → **Add → Custom domain**, which works once the certificate is issued and leaves later builds untouched; the hostname must be a zone on the same Cloudflare account. Writing it into `wrangler.toml` (`routes = [{ pattern = "your.hostname", custom_domain = true }]`) also works, but it then becomes part of every deploy: the hostname must not have plain DNS records (A, CNAME, and so on), or Cloudflare fails the whole build with `code: 100117` until they are removed, and the `workers.dev` address is turned off unless `workers_dev = true` is added. The root redirects to `/sound`. Roll back under **Workers & Pages** → `dassound` → **Deployments**.
 
 To try it locally (requires Node.js, no Cloudflare login):
 
