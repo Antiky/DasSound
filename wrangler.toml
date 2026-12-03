@@ -8,6 +8,14 @@ name = "dassound"
 main = "cloudflare/worker.js"
 compatibility_date = "2026-11-01"
 
+# Served on its own domain. The hostname must be a zone on the same Cloudflare
+# account (here a subdomain zone delegated to Cloudflare); a deploy from CI
+# replaces any DNS record already on it. The API token needs Zone - DNS - Edit
+# and Zone - Zone - Read on that zone. Setting routes turns the workers.dev
+# address off unless workers_dev is true.
+routes = [{ pattern = "zawa.ccwu.cc", custom_domain = true }]
+workers_dev = false
+
 [assets]
 directory = "./dist"
 binding = "ASSETS"
@@ -15,11 +23,6 @@ binding = "ASSETS"
 # /sound/sounds/<slug>/ share links are routed by worker.js, like Nginx.
 html_handling = "none"
 not_found_handling = "none"
-
-# To serve from your own domain, uncomment and replace the hostname. It must be
-# hosted on the same Cloudflare account; the API token then also needs
-# Zone - DNS - Edit and Zone - Zone - Read.
-# routes = [{ pattern = "sound.example.com", custom_domain = true }]
 
 [observability]
 enabled = true
