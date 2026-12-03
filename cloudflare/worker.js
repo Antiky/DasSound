@@ -42,7 +42,7 @@ export default {
     const url = new URL(request.url);
     const { pathname } = url;
     if (request.method !== 'GET' && request.method !== 'HEAD') return text(405, 'Method Not Allowed', { Allow: 'GET, HEAD' });
-    // The domain is dedicated to this app, so its root leads to the radio page.
+    // The root leads straight to the radio page.
     if (pathname === '/') return new Response(null, { status: 302, headers: { Location: '/sound' + url.search } });
     // Trailing-slash variants redirect like Nginx; the query string is kept.
     if (pathname === '/sound/' || pathname === '/sound/mixer/') {

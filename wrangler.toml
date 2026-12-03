@@ -2,21 +2,18 @@
 # dist/sound/ by cloudflare/build.sh so they are served at /sound/ without
 # invoking the Worker. cloudflare/worker.js handles the routes, cache headers,
 # and /sound/np/ proxy that Nginx serves for das.qd.je.
-# Setup steps, including the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID
-# repository secrets, are in README.md.
+# Setup for Workers Builds and GitHub Actions is in README.md.
 name = "dassound"
 main = "cloudflare/worker.js"
 compatibility_date = "2026-11-01"
 
-# Served on its own domain. The hostname must be a zone on the same Cloudflare
-# account (here a subdomain zone delegated to Cloudflare). If it already has
-# plain DNS records (A, CNAME, ...), remove them in DNS first or bind the
-# domain once from the dashboard (Settings > Domains & Routes): the API
-# refuses to override externally managed records and the deploy fails with
-# code 100117, as seen from Workers Builds. Setting routes turns the
-# workers.dev address off unless workers_dev is true.
-routes = [{ pattern = "zawa.ccwu.cc", custom_domain = true }]
-workers_dev = false
+# The default deploy only publishes to the account's workers.dev subdomain, so
+# a fresh build needs no domain or DNS setup. To use your own hostname, add
+#   routes = [{ pattern = "sound.example.com", custom_domain = true }]
+# The hostname must be a zone on the same Cloudflare account without existing
+# DNS records, which the API refuses to override (code 100117), and setting
+# routes turns this workers.dev address off unless workers_dev stays true.
+workers_dev = true
 
 [assets]
 directory = "./dist"
