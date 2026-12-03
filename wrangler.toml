@@ -9,10 +9,12 @@ main = "cloudflare/worker.js"
 compatibility_date = "2026-11-01"
 
 # Served on its own domain. The hostname must be a zone on the same Cloudflare
-# account (here a subdomain zone delegated to Cloudflare); a deploy from CI
-# replaces any DNS record already on it. The API token needs Zone - DNS - Edit
-# and Zone - Zone - Read on that zone. Setting routes turns the workers.dev
-# address off unless workers_dev is true.
+# account (here a subdomain zone delegated to Cloudflare). If it already has
+# plain DNS records (A, CNAME, ...), remove them in DNS first or bind the
+# domain once from the dashboard (Settings > Domains & Routes): the API
+# refuses to override externally managed records and the deploy fails with
+# code 100117, as seen from Workers Builds. Setting routes turns the
+# workers.dev address off unless workers_dev is true.
 routes = [{ pattern = "zawa.ccwu.cc", custom_domain = true }]
 workers_dev = false
 
