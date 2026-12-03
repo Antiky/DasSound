@@ -25,8 +25,6 @@ jobs:
       WRANGLER_SEND_METRICS: "false"
     steps:
       - uses: actions/checkout@v4
-      - name: Bundle public/ under /sound
-        run: sh cloudflare/build.sh
       - name: Deploy
         if: env.CLOUDFLARE_CONFIGURED == 'true'
         uses: cloudflare/wrangler-action@v3

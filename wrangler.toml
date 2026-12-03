@@ -24,5 +24,11 @@ binding = "ASSETS"
 html_handling = "none"
 not_found_handling = "none"
 
+[build]
+# Wrangler runs this before reading assets, so `npx wrangler deploy` works on a
+# fresh clone in Workers Builds or CI without a separate build step.
+command = "sh cloudflare/build.sh"
+watch_dir = "public"
+
 [observability]
 enabled = true

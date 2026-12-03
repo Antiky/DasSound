@@ -29,21 +29,31 @@ DasSound 是一个面向专注、放松和助眠的浏览器音频项目，包�
 
 ### 部署到 Cloudflare Workers
 
-不改前端也能整套跑在 Cloudflare Workers 上：Static Assets 直接托管 `public/`（由 `cloudflare/build.sh` 打包到 `/sound/` 路径，这些请求免费、不限量），`cloudflare/worker.js` 复刻了 Nginx 的路由、缓存头和 `/sound/np/` 曲目代理。它与线上 Nginx 互不影响，可以并行运行。首次接入一次即可：
+不改前端也能整套跑在 Cloudflare Workers 上：Static Assets 直接托管 `public/`（由 `cloudflare/build.sh` 打包到 `/sound/` 路径，这些请求免费、不限量），`cloudflare/worker.js` 复刻了 Nginx 的路由、缓存头和 `/sound/np/` 曲目代理。它与线上 Nginx 互不影响，可以并行运行。两种部署方式二选一，读取的是同一份 `wrangler.toml`：
+
+**方式一：Workers Builds（推荐，不需要 Token 和 Secret）**
+
+1. Cloudflare Dashboard → **Workers & Pages** → **Create** → **Import a repository**，授权 GitHub 并选择本仓库。
+2. 构建配置保持默认：Build command 留空，Deploy command 为 `npx wrangler deploy`。打包由 `wrangler.toml` 的 `[build] command` 在部署时自动执行。
+3. 完成创建。首次部署会创建 `wrangler.toml` 里 `name` 对应的 Worker（`dassound`）并绑定域名，不需要先在 Dashboard 里建 Worker。
+
+之后每次推送到 `main` 都会自动构建部署，构建日志在 Worker 概览页最新一次部署的 **View details** 里。
+
+**方式二：GitHub Actions**
 
 1. **创建 API Token**：右上角头像 → **My Profile** → **API Tokens** → **Create Token** → 使用模板 **Edit Cloudflare Workers**。`wrangler.toml` 的 `routes` 绑定了自定义域名，所以要在权限页再添加 **Zone → DNS → Edit** 和 **Zone → Zone → Read**；Account Resources 选 **Include** 并指定自己的账号，Zone Resources 选 **Include** 并指定域名所在的 zone（当前是 `zawa.ccwu.cc`）。Continue to summary → Create Token，复制 Token（只显示一次）。
 2. **复制 Account ID**：Dashboard 右侧栏的 **Account ID**（或 Workers & Pages 概览页右侧）。
 3. **添加仓库 Secrets**：本仓库 → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**，添加 `CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID` 两条。
-4. **触发部署**：**Actions** → **Deploy to Cloudflare Workers** → **Run workflow**。首次部署会自动创建 `wrangler.toml` 里 `name` 对应的 Worker（`dassound`）并绑定域名，不需要先在 Dashboard 建站；Secret 未配置时工作流会跳过部署并给出提示。之后每次推送到 `main`（改动了 `public/`、`cloudflare/`、`wrangler.toml` 或工作流文件）都会自动部署。
-5. **验收**：打开 `https://zawa.ccwu.cc/sound`，确认能切换到 `/sound/mixer`，并播放一个会显示"当前曲目"的台（例如 Calm Radio 的频道）确认代理正常。
+4. **触发部署**：**Actions** → **Deploy to Cloudflare Workers** → **Run workflow**。Secret 未配置时这个工作流只会跳过部署并给出提示，所以只用方式一时放着不管即可；配置好后每次推送到 `main`（改动了 `public/`、`cloudflare/`、`wrangler.toml` 或工作流文件）都会自动部署。
 
-自定义域名由 `wrangler.toml` 的 `routes` 配置，当前是 `zawa.ccwu.cc`：域名本身必须是同一 Cloudflare 账号下的 zone，首次部署会自动替换该主机名上已有的 DNS 记录并申请证书（在 Dashboard 的 Workers & Pages → `dassound` → **Settings → Domains & Routes** 里能看到状态）。访问域名根路径会跳转到 `/sound`。配置了 `routes` 之后，`dassound.<子域>.workers.dev` 地址默认关闭，想保留就加 `workers_dev = true`。回滚：**Workers & Pages** → `dassound` → **Deployments**，在旧版本上点 **Rollback**。
+**自定义域名**由 `wrangler.toml` 的 `routes` 配置，当前是 `zawa.ccwu.cc`：域名本身必须是同一 Cloudflare 账号下的 zone，首次部署会自动替换该主机名上已有的 DNS 记录并申请证书（在 Dashboard 的 Workers & Pages → `dassound` → **Settings → Domains & Routes** 里能看到状态）。访问域名根路径会跳转到 `/sound`。配置了 `routes` 之后，`dassound.<子域>.workers.dev` 地址默认关闭，想保留就加 `workers_dev = true`。回滚：**Workers & Pages** → `dassound` → **Deployments**，在旧版本上点 **Rollback**。
+
+**验收**：打开 `https://zawa.ccwu.cc/sound`，确认能切换到 `/sound/mixer`，并播放一个会显示"当前曲目"的台（例如 Calm Radio 的频道）确认代理正常。域名首次绑定后证书签发需要一两分钟。
 
 本地调试（需要 Node.js，无需登录 Cloudflare）：
 
 ```sh
-sh cloudflare/build.sh
-npx wrangler dev      # http://localhost:8787/sound
+npx wrangler dev      # 先自动打包，再启动 http://localhost:8787/sound
 ```
 
 ## English
@@ -95,21 +105,31 @@ Open the [radio](http://127.0.0.1:8080/sound) or [mixer](http://127.0.0.1:8080/s
 
 ### Deploy to Cloudflare Workers
 
-The site also runs on Cloudflare Workers as is: Static Assets serves `public/` from the `/sound/` path that `cloudflare/build.sh` bundles it into (these requests are free and unlimited), and `cloudflare/worker.js` reproduces the Nginx routes, cache headers, and `/sound/np/` proxy. It can run alongside the Nginx deployment. One-time setup:
+The site also runs on Cloudflare Workers as is: Static Assets serves `public/` from the `/sound/` path that `cloudflare/build.sh` bundles it into (these requests are free and unlimited), and `cloudflare/worker.js` reproduces the Nginx routes, cache headers, and `/sound/np/` proxy. It can run alongside the Nginx deployment. Pick one of two ways to deploy; both read the same `wrangler.toml`:
+
+**Option 1: Workers Builds (recommended, no token or secrets)**
+
+1. Cloudflare dashboard → **Workers & Pages** → **Create** → **Import a repository**, authorize GitHub, and pick this repository.
+2. Keep the default build configuration: Build command empty, Deploy command `npx wrangler deploy`. The `[build] command` in `wrangler.toml` runs the bundling during the deploy.
+3. Finish creating it. The first deploy creates the Worker named by `name` in `wrangler.toml` (`dassound`) and binds the domain, so nothing has to be created in the dashboard first.
+
+Every later push to `main` builds and deploys automatically; the build log is under **View details** of the latest deployment on the Worker's overview page.
+
+**Option 2: GitHub Actions**
 
 1. **Create an API token**: avatar → **My Profile** → **API Tokens** → **Create Token** → **Edit Cloudflare Workers** template. The `routes` in `wrangler.toml` bind a custom domain, so add **Zone → DNS → Edit** and **Zone → Zone → Read** as well. Under Account Resources, **Include** your own account; under Zone Resources, **Include** the zone the hostname belongs to (`zawa.ccwu.cc` at present). Continue to summary → Create Token, then copy it; it is shown once.
 2. **Copy the Account ID** from the right sidebar of the dashboard, or the Workers & Pages overview.
 3. **Add repository secrets**: **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, for both `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
-4. **Deploy**: **Actions** → **Deploy to Cloudflare Workers** → **Run workflow**. The first deploy creates the Worker named by `name` in `wrangler.toml` (`dassound`) and binds the domain, so nothing has to be created in the dashboard first. Without the secrets the workflow skips the deploy and says so; afterwards every push to `main` that changes `public/`, `cloudflare/`, `wrangler.toml`, or the workflow deploys automatically.
-5. **Verify**: open `https://zawa.ccwu.cc/sound`, switch to `/sound/mixer`, and play a station that shows now-playing metadata (for example a Calm Radio channel).
+4. **Deploy**: **Actions** → **Deploy to Cloudflare Workers** → **Run workflow**. Until the secrets exist the workflow only skips the deploy and says so, so it can stay untouched if you use option 1; afterwards every push to `main` that changes `public/`, `cloudflare/`, `wrangler.toml`, or the workflow deploys automatically.
 
-The custom domain comes from `routes` in `wrangler.toml`, currently `zawa.ccwu.cc`. The hostname must belong to a zone on the same Cloudflare account; the first deploy replaces any existing DNS record on it and requests a certificate (status is under Workers & Pages → `dassound` → **Settings → Domains & Routes**). The domain root redirects to `/sound`. Once `routes` is set, the `dassound.<subdomain>.workers.dev` address is off unless `workers_dev = true` is added. Roll back under **Workers & Pages** → `dassound` → **Deployments**.
+The **custom domain** comes from `routes` in `wrangler.toml`, currently `zawa.ccwu.cc`. The hostname must belong to a zone on the same Cloudflare account; the first deploy replaces any existing DNS record on it and requests a certificate (status is under Workers & Pages → `dassound` → **Settings → Domains & Routes**). The domain root redirects to `/sound`. Once `routes` is set, the `dassound.<subdomain>.workers.dev` address is off unless `workers_dev = true` is added. Roll back under **Workers & Pages** → `dassound` → **Deployments**.
+
+**Verify** by opening `https://zawa.ccwu.cc/sound`, switching to `/sound/mixer`, and playing a station that shows now-playing metadata (for example a Calm Radio channel). The certificate for a newly bound domain takes a minute or two to be issued.
 
 To try it locally (requires Node.js, no Cloudflare login):
 
 ```sh
-sh cloudflare/build.sh
-npx wrangler dev      # http://localhost:8787/sound
+npx wrangler dev      # bundles first, then serves http://localhost:8787/sound
 ```
 
 ## 目录结构 / Repository layout
