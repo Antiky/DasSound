@@ -197321,7 +197321,7 @@ export const incomingStations = [
   "languageCode": "und",
   "source": "directory-www-reyfm-de",
   "mode": "live",
-  "url": "https://listen.reyfm.de/gaming_192kbps.mp3",
+  "url": "https://listen.reyfm.de/reyfm-gaming/mp3-320/",
   "origin": "https://www.reyfm.de/",
   "country": "未知",
   "prescreen": {

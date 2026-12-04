@@ -18,6 +18,11 @@ export const radioGenres = {
   soul: 'Soul / Funk',
   rock: '摇滚 / 金属',
   variety: '综合曲风',
+  reggae: 'Reggae 雷鬼',
+  country: 'Country 乡村',
+  blues: 'Blues 布鲁斯',
+  gospel: 'Gospel 福音',
+  spoken: '新闻 / 谈话 / 讲读',
 };
 
 // The primary genre follows the station or curated library’s programming.
