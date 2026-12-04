@@ -1,5 +1,5 @@
 import { sources, sceneLabels, radioGenres, loadProfile, trackList } from './radio-library.js?v=1';
-import { stationRegion } from './radio-regions.js?v=2';
+import { stationRegion } from './radio-regions.js?v=3';
 import { formatElapsed } from './radio-metrics.js?v=6';
 import { get, textElement } from './radio-view.js?v=5';
 

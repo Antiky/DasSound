@@ -1,5 +1,5 @@
 import { scenes, sources, stations, sceneLabels, typeByMode, radioGenres } from './radio-library.js?v=1';
-import { radioRegions, stationRegion } from './radio-regions.js?v=2';
+import { radioRegions, stationRegion } from './radio-regions.js?v=3';
 import { setupFacets } from './radio-filters.js?v=7';
 import { setupReorder } from './radio-reorder.js?v=1';
 import { get, icon, makeTags, textElement } from './radio-view.js?v=5';
