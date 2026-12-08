@@ -114,7 +114,8 @@
  },
  "dir-rnz-co-nz-45b26a18": {
   "regionCode": "NZ",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://stream-ice.radionz.co.nz:80/Concert_aac128"
  },
  "dir-allzicradio-com-8bd671b0": {
   "regionCode": "OTHER",
@@ -459,7 +460,8 @@
    "classical"
   ],
   "regionCode": "UY",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://streamusa.netgate.com.uy:8000/alfafm"
  },
  "dir-smg-cn-ec3cb898": {
   "regionCode": "CN"
@@ -507,7 +509,8 @@
   "regionCode": "US"
  },
  "dir-rnz-co-nz-ce99ffa6": {
-  "regionCode": "NZ"
+  "regionCode": "NZ",
+  "url": "https://stream-ice.radionz.co.nz:80/concert.mp3"
  },
  "dir-www-ideastream-org-4b3c4a": {
   "genre": "classical",
@@ -642,7 +645,8 @@
   "url": "https://icecast.omroep.nl/radio4-sb-aac"
  },
  "dir-italyclassicalradio-it-f1a78eae": {
-  "regionCode": "IT"
+  "regionCode": "IT",
+  "url": "https://giosa.radioca.st/stream"
  },
  "dir-hearme-fm-7cc6dd": {
   "regionCode": "DE",
@@ -699,7 +703,8 @@
  },
  "dir-veniceclassicradio-eu-f61525": {
   "regionCode": "IT",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://de2.streamingpulse.com/stream/vcr2"
  },
  "dir-laut-fm-307d0b": {
   "scene": "focus",
@@ -1090,7 +1095,8 @@
   "regionCode": "OTHER"
  },
  "dir-theclassicalstation-org-7567c5c5": {
-  "regionCode": "US"
+  "regionCode": "US",
+  "url": "https://audio-mp3.ibiblio.org/wcpe.ogg"
  },
  "dir-www-europe1-fr-c9fb91": {
   "regionCode": "FR"
@@ -1109,7 +1115,8 @@
   "url": "https://streams.greenhost.nl:8006/amateurmuziek"
  },
  "dir-veniceclassicradio-eu-fe8aa0c3": {
-  "regionCode": "IT"
+  "regionCode": "IT",
+  "url": "https://de2.streamingpulse.com/ssl/vcr2"
  },
  "dir-anothermusicproject-com-462f72": {
   "scene": "focus",
@@ -1288,7 +1295,8 @@
  },
  "dir-organlive-com-796b8aaa": {
   "regionCode": "US",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://play.organlive.com:7010/320"
  },
  "yourclassical-womenshistory": {
   "regionCode": "US"
@@ -1541,7 +1549,8 @@
  },
  "dir-digital-vpr-net-8c06e2": {
   "regionCode": "US",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://vprclassical.streamguys1.com/vprclassical64.mp3"
  },
  "dir-1-splash-jazz-33c2245": {
   "regionCode": "ES"
@@ -1741,7 +1750,7 @@
  "dir-veniceclassicradio-eu-d7b22b": {
   "regionCode": "IT",
   "languageCode": "zxx",
-  "url": "https://vcr1gra.ondastreaming.eu/stream2"
+  "url": "https://de2.streamingpulse.com/stream/vcr"
  },
  "dir-eternic-com-0e3c44ca": {
   "regionCode": "OTHER",
@@ -3115,11 +3124,13 @@
    "spoken"
   ],
   "regionCode": "US",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://nepr.streamguys1.com/WFCR.mp3"
  },
  "dir-rockmaribor-si-3b856452": {
   "regionCode": "SI",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://live.radio.si/RockMB?t=1732114443550"
  },
  "dir-wfmu-org-afbdd4": {
   "genre": "variety",
@@ -3563,7 +3574,8 @@
  },
  "dir-feelgoodradio-nl-27d6f6": {
   "regionCode": "NL",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://ssl.feelgoodradio.eu/proxy/feelgoodradio/stream"
  },
  "dir-fmokey-cl-27597e5d": {
   "scene": "work",
@@ -3592,7 +3604,8 @@
   "genres": [
    "pop"
   ],
-  "regionCode": "SI"
+  "regionCode": "SI",
+  "url": "https://stream1.radiocity.si/CityMp364mono.mp3"
  },
  "dir-kxlu-com-07a742": {
   "regionCode": "US"
@@ -4176,7 +4189,8 @@
   "languageCode": "de"
  },
  "dir-gtfm-co-uk-dab4d7": {
-  "regionCode": "GB"
+  "regionCode": "GB",
+  "url": "https://s4.myradiostream.com:4029/stream"
  },
  "dir-laut-fm-ddb386d8": {
   "genre": "electronic",
@@ -4604,7 +4618,8 @@
    "variety"
   ],
   "regionCode": "IT",
-  "languageCode": "it"
+  "languageCode": "it",
+  "url": "https://s6.mediastreaming.it:9058/;stream.mp3"
  },
  "dir-lineadirectaportal-com-ad1a15": {
   "genre": "latin",
@@ -4717,7 +4732,8 @@
   "genres": [
    "pop"
   ],
-  "regionCode": "GB"
+  "regionCode": "GB",
+  "url": "https://strw3.openstream.co/981"
  },
  "dir-www-lionheartradio-com-6a0153": {
   "genre": "variety",
@@ -4803,7 +4819,8 @@
  "dir-ladyradio-it-fffec1fa": {
   "scene": "work",
   "regionCode": "IT",
-  "languageCode": "it"
+  "languageCode": "it",
+  "url": "https://stream4.xdevel.com/audio0s978435-2634/stream/icecast.audio"
  },
  "dir-radiocartaya-es-0165b706": {
   "regionCode": "ES"
@@ -5053,7 +5070,8 @@
    "variety"
   ],
   "regionCode": "ES",
-  "languageCode": "es"
+  "languageCode": "es",
+  "url": "https://streaming.enacast.com/radioaspe128.mp3"
  },
  "dir-www-rhonefm-ch-4517ab": {
   "genre": "pop",
@@ -5404,7 +5422,8 @@
   "languageCode": "es"
  },
  "dir-raidiofailte-com-58dac2": {
-  "regionCode": "GB"
+  "regionCode": "GB",
+  "url": "https://live.canstream.hippynet.co.uk/raidiofailte.mp3?_=1"
  },
  "dir-stream-nextmedia-si-91b40b": {
   "scene": "work",
@@ -6606,7 +6625,8 @@
  },
  "dir-web-bvu-edu-31ddabbb": {
   "scene": "work",
-  "regionCode": "US"
+  "regionCode": "US",
+  "url": "https://kbvu.streamon.fm/KBVU-48k.aac"
  },
  "dir-radiomanresa-cat-58b62b7d": {
   "genre": "spoken",
@@ -6660,7 +6680,8 @@
   "genres": [
    "variety"
   ],
-  "regionCode": "CA"
+  "regionCode": "CA",
+  "url": "https://cjsr.streamon.fm/CJSR-24k.aac"
  },
  "dir-regionalradio-it-4938e4b8": {
   "scene": "work",
@@ -6703,7 +6724,8 @@
   "languageCode": "es"
  },
  "dir-radiomusical-net-3711f8": {
-  "regionCode": "BR"
+  "regionCode": "BR",
+  "url": "https://stm21.srvstm.com:6892/stream"
  },
  "dir-tabassum-uz-24abff02": {
   "scene": "work",
@@ -6799,7 +6821,8 @@
   "genres": [
    "variety"
   ],
-  "regionCode": "US"
+  "regionCode": "US",
+  "url": "https://wyms.streamguys1.com/live?platform=NPR"
  },
  "dir-wmscradio-com-d89ff6": {
   "regionCode": "US"
@@ -7113,7 +7136,8 @@
    "spoken"
   ],
   "regionCode": "IR",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://parsa.awsvps.com/stream"
  },
  "dir-musicfm-com-br-76028f": {
   "genre": "pop",
@@ -7282,7 +7306,8 @@
   "regionCode": "MX"
  },
  "dir-vibefm-ro-89a798": {
-  "regionCode": "RO"
+  "regionCode": "RO",
+  "url": "https://astreaming.virginradio.ro:8443/vibe_ro64"
  },
  "dir-adoraialtovale-com-89761308": {
   "scene": "work",
@@ -7302,7 +7327,8 @@
    "variety"
   ],
   "regionCode": "BR",
-  "languageCode": "pt"
+  "languageCode": "pt",
+  "url": "https://casthttps.suaradionanet.net/13633/stream"
  },
  "dir-rstradiorock-com-br-cc48e2": {
   "regionCode": "BR",
@@ -7340,7 +7366,8 @@
   "genres": [
    "pop"
   ],
-  "regionCode": "BG"
+  "regionCode": "BG",
+  "url": "https://play.global.audio:80/radio164"
  },
  "dir-www-rri-co-id-46c36e": {
   "regionCode": "ID",
@@ -7541,7 +7568,8 @@
   "languageCode": "pt"
  },
  "dir-www-arnicityfm-com-13678c": {
-  "regionCode": "IN"
+  "regionCode": "IN",
+  "url": "https://usa9.fastcast4u.com/proxy/arnifm?mp=/1"
  },
  "dir-www-wefunkradio-com-129de6": {
   "scene": "work",
@@ -7639,7 +7667,9 @@
  },
  "dir-www-radio24-ilsole24ore-com-eadad1": {
   "regionCode": "IT",
-  "languageCode": "it"
+  "languageCode": "it",
+  "url": "https://ilsole24ore-radio.akamaized.net/hls/live/2035301/radio24/playlist.m3u8",
+  "mode": "hls"
  },
  "dir-radiomejor-com-ed91b5dd": {
   "genres": [
@@ -7671,7 +7701,8 @@
  },
  "dir-www-miradio-com-sv-ab082e": {
   "regionCode": "LATAM",
-  "languageCode": "es"
+  "languageCode": "es",
+  "url": "https://mejor.watahosting.com/radio/8024/radio.mp3"
  },
  "dir-grupozer-mx-6cf11592": {
   "genre": "pop",
@@ -7706,7 +7737,8 @@
    "spoken"
   ],
   "regionCode": "ZA",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://stream.krypton.co.za/proxy/radio786?mp=/stream"
  },
  "dir-77-73-69-238-fd226446": {
   "genre": "latin",
@@ -7832,7 +7864,8 @@
    "pop"
   ],
   "regionCode": "PY",
-  "languageCode": "es"
+  "languageCode": "es",
+  "url": "https://cast1.asurahosting.com/proxy/popularnew/stream"
  },
  "dir-radcap-ru-69c48e": {
   "regionCode": "US"
@@ -7890,14 +7923,16 @@
   "languageCode": "es"
  },
  "dir-www-heartfm-ca-e24a48": {
-  "regionCode": "CA"
+  "regionCode": "CA",
+  "url": "https://cihrfm.streamon.fm/CIHRFM-48k.aac"
  },
  "dir-whur-com-8a9592": {
   "genre": "soul",
   "genres": [
    "soul"
   ],
-  "regionCode": "US"
+  "regionCode": "US",
+  "url": "https://whur.streamon.fm/WHUR-48k.aac"
  },
  "dir-magic-classical-c63bc09": {
   "scene": "work",
@@ -8159,7 +8194,8 @@
   "languageCode": "es"
  },
  "dir-worldfm-co-nz-8e903b": {
-  "regionCode": "NZ"
+  "regionCode": "NZ",
+  "url": "https://worldfm.nz:8884/worldfm.ogg"
  },
  "dir-worldradiomap-com-a0c4d166": {
   "genre": "pop",
@@ -8222,7 +8258,8 @@
   "regionCode": "US"
  },
  "dir-www-creeradio-com-af3741": {
-  "regionCode": "CA"
+  "regionCode": "CA",
+  "url": "https://jbccs.streamon.fm/JBCCS-24k.aac"
  },
  "dir-iranradio-ir-216e4e": {
   "genre": "spoken",
@@ -8299,7 +8336,8 @@
    "pop"
   ],
   "regionCode": "IT",
-  "languageCode": "it"
+  "languageCode": "it",
+  "url": "https://my.streamingmedia.it:7239/stream"
  },
  "dir-wmbr-org-68796d": {
   "regionCode": "US"
@@ -8693,7 +8731,8 @@
   "genres": [
    "variety"
   ],
-  "regionCode": "DE"
+  "regionCode": "DE",
+  "url": "https://stream.stadtradio-goettingen.de:8443/stadtradio.mp3"
  },
  "dir-acustik-mx-e0fe6f71": {
   "genre": "variety",
@@ -8738,7 +8777,8 @@
   "genres": [
    "latin"
   ],
-  "regionCode": "MX"
+  "regionCode": "MX",
+  "url": "https://streamingcwsradio30.com:7103/stream?type=http"
  },
  "dir-21radio-cat-396a1a36": {
   "genre": "pop",
@@ -8867,7 +8907,8 @@
    "pop"
   ],
   "regionCode": "BR",
-  "languageCode": "pt"
+  "languageCode": "pt",
+  "url": "https://stm1.matutos.com.br:8008/;stream.mp3"
  },
  "dir-rayo-sk-3ec43d": {
   "regionCode": "SK"
@@ -8912,7 +8953,8 @@
  },
  "dir-www-radiocitytrieste-it-b0252b": {
   "regionCode": "IT",
-  "languageCode": "it"
+  "languageCode": "it",
+  "url": "https://ssl3.azotosolutions.com:1084/;"
  },
  "dir-rcgmedia-mx-d7a9f997": {
   "genres": [
@@ -9206,7 +9248,8 @@
  "dir-stream-diazol-hu-5f21a036": {
   "scene": "work",
   "regionCode": "HU",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://s03.diazol.hu:35150/stream"
  },
  "dir-grupomradio-mx-b243f601": {
   "genre": "spoken",
@@ -9497,7 +9540,8 @@
   "languageCode": "fr"
  },
  "dir-www-uni-weimar-de-e680ed": {
-  "regionCode": "DE"
+  "regionCode": "DE",
+  "url": "https://libretime.bauhaus.fm/_a"
  },
  "dir-ranchera-com-sv-1a99f1": {
   "regionCode": "MX",
@@ -9663,11 +9707,13 @@
   "genres": [
    "variety"
   ],
-  "regionCode": "US"
+  "regionCode": "US",
+  "url": "https://stream.wusb.stonybrook.edu:8092/listen.pl"
  },
  "dir-www-litefm-se-8cd0cb": {
   "regionCode": "SE",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://streaming.943.se/lite.mp3"
  },
  "dir-hothitzradio-com-c42072a6": {
   "scene": "work",
@@ -9817,7 +9863,8 @@
  "dir-www-radiohot-ro-9b0f21": {
   "scene": "work",
   "regionCode": "RO",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://live.radiohot.ro/8000/stream"
  },
  "dir-www-radioeins-com-dc910d": {
   "regionCode": "DE",
@@ -10099,7 +10146,8 @@
    "rock"
   ],
   "regionCode": "RO",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://astreaming.virginradio.ro:8443/virgin_aacp_64k"
  },
  "dir-1000discohits-de-e8318e": {
   "scene": "work",
@@ -10493,7 +10541,8 @@
    "latin"
   ],
   "regionCode": "MX",
-  "languageCode": "es"
+  "languageCode": "es",
+  "url": "https://tv.radiohosting.online:8574/stream"
  },
  "dir-facebook-com-eff0b485": {
   "scene": "work",
@@ -10592,7 +10641,8 @@
    "pop"
   ],
   "regionCode": "BR",
-  "languageCode": "pt"
+  "languageCode": "pt",
+  "url": "https://r14.ciclano.io/proxy/rdolitfm/stream"
  },
  "dir-worldradiomap-com-628da07b": {
   "genre": "variety",
@@ -10829,7 +10879,8 @@
   "genres": [
    "hiphop"
   ],
-  "regionCode": "US"
+  "regionCode": "US",
+  "url": "https://stream.wbez.org/vocalo128"
  },
  "dir-atlantica-radio-fr-4c4d7b66": {
   "scene": "work",
@@ -10897,7 +10948,8 @@
   "genres": [
    "spoken"
   ],
-  "regionCode": "CA"
+  "regionCode": "CA",
+  "url": "https://cklb.streamon.fm/CKLB-24k.aac"
  },
  "dir-radiomap-eu-695d576a": {
   "regionCode": "AT",
@@ -11496,7 +11548,8 @@
  },
  "dir-fm100pakistan-com-ddb137": {
   "regionCode": "PK",
-  "languageCode": "mul"
+  "languageCode": "mul",
+  "url": "https://cast4.servcast.net/proxy/fm100islamabad/stream"
  },
  "dir-streams-radiobob-de-a4c13118": {
   "scene": "work",
@@ -11858,7 +11911,8 @@
    "rock"
   ],
   "regionCode": "IT",
-  "languageCode": "it"
+  "languageCode": "it",
+  "url": "https://ice17.fluidstream.net/like.aac"
  },
  "dir-nonstop-casiopea-fusion-radio-f7305a4": {
   "regionCode": "JP"
@@ -12042,7 +12096,8 @@
    "pop"
   ],
   "regionCode": "IS",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://icecast.visir.is/orbGullBylgjan.aac"
  },
  "dir-bigportal-ba-d8cb51": {
   "regionCode": "BA"
@@ -12198,7 +12253,8 @@
  },
  "dir-rockfmcyprus-com-3cc7b17f": {
   "regionCode": "CY",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://live3.istoikona.net/proxy/rockfm/stream"
  },
  "dir-radioplayer-saw-musikwelt-de-cdd9d5": {
   "regionCode": "DE",
@@ -12322,7 +12378,8 @@
    "pop"
   ],
   "regionCode": "LY",
-  "languageCode": "ar"
+  "languageCode": "ar",
+  "url": "https://libyanahitsfm.radioca.st/stream"
  },
  "dir-www-only80sradio-nl-016bd7": {
   "regionCode": "NL"
@@ -12462,7 +12519,8 @@
  },
  "dir-kissfm-com-cy-e2635e": {
   "regionCode": "CY",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://securestreams3.autopo.st:1417/89FM"
  },
  "moosti-midnight-coffee-shop": {
   "regionCode": "OTHER"
@@ -12566,7 +12624,8 @@
   "genres": [
    "soul"
   ],
-  "regionCode": "US"
+  "regionCode": "US",
+  "url": "https://kuvo.streamguys1.com/kuvohd2-aac-128"
  },
  "dir-www-dobreradio-sk-d8820e": {
   "regionCode": "SK"
@@ -12635,7 +12694,8 @@
    "pop"
   ],
   "regionCode": "CY",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://live3.istoikona.net/proxy/klikfmcy/stream"
  },
  "dir-calm-radio-k-pop-13f36c": {
   "regionCode": "KR"
@@ -12699,7 +12759,8 @@
   "languageCode": "it"
  },
  "dir-radiocenter-si-22303c": {
-  "regionCode": "SI"
+  "regionCode": "SI",
+  "url": "https://stream.nextmedia.si/proxy/center4?mp=/center?oid=hrcweb"
  },
  "dir-radiogfm-nl-6ac1b71e": {
   "scene": "work",
@@ -12736,7 +12797,8 @@
  },
  "dir-us1-amfmph-com-2199-e77cc8": {
   "regionCode": "PH",
-  "languageCode": "mul"
+  "languageCode": "mul",
+  "url": "https://us1.amfmph.com:8745/stream"
  },
  "dir-www-erewashsound-com-a61279": {
   "regionCode": "GB",
@@ -12909,7 +12971,8 @@
   "regionCode": "BR"
  },
  "dir-www-radiocaroline-co-uk-b62883": {
-  "regionCode": "GB"
+  "regionCode": "GB",
+  "url": "https://stream.radiocaroline.net/;"
  },
  "dir-www-pirate1047-com-cad80b": {
   "regionCode": "US"
@@ -13014,7 +13077,8 @@
    "spoken"
   ],
   "regionCode": "RO",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://stream4.srr.ro:8443/romania-actualitati"
  },
  "dir-radiogoldfm-ro-d2e99c": {
   "genre": "pop",
@@ -13539,7 +13603,9 @@
  "dir-avtoradio-ru-de2ac7b1": {
   "scene": "work",
   "regionCode": "RU",
-  "languageCode": "ru"
+  "languageCode": "ru",
+  "url": "https://hls-01-gpm.hostingradio.ru/avtoradio495/playlist.m3u8",
+  "mode": "hls"
  },
  "dir-allzicradio-com-72a1f31b": {
   "scene": "work",
@@ -13697,7 +13763,8 @@
  },
  "dir-www-flevoziekenomroep-nl-0d0b56": {
   "regionCode": "NL",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://stream1.fzo.nu:80/studio.aac"
  },
  "dir-worldradiomap-com-f06f57a6": {
   "genre": "pop",
@@ -13807,7 +13874,8 @@
   "genres": [
    "rock"
   ],
-  "regionCode": "DE"
+  "regionCode": "DE",
+  "url": "https://stream.bonn.fm/live_high?nocache=1"
  },
  "dir-diarioaragones-com-4bb98c99": {
   "regionCode": "ES"
@@ -14511,7 +14579,8 @@
   "url": "https://c5.radioboss.fm:8271/live"
  },
  "dir-escradio-com-0f82463b": {
-  "regionCode": "DE"
+  "regionCode": "DE",
+  "url": "https://streaming.silvacast.com/ESCRADIO.mp3"
  },
  "dir-fm91-com-pk-4b91f5": {
   "regionCode": "PK"
@@ -14522,7 +14591,8 @@
  },
  "dir-www-spektrafm-es-f3369f": {
   "regionCode": "ES",
-  "languageCode": "es"
+  "languageCode": "es",
+  "url": "https://stm2.emiteonline.com:9008/spektrafm"
  },
  "dir-afrobeatsfm-com-7bb56e": {
   "regionCode": "NG",
@@ -14668,7 +14738,8 @@
    "variety"
   ],
   "regionCode": "ES",
-  "languageCode": "ca"
+  "languageCode": "ca",
+  "url": "https://radiobot.radioslibres.info:443/listen/contrabanda_fm/radio.mp3"
  },
  "dir-offline-radiocentrale-info-42694d77": {
   "scene": "work",
@@ -14926,7 +14997,8 @@
  },
  "dir-www-miradio-com-sv-9d271c": {
   "regionCode": "SV",
-  "languageCode": "es"
+  "languageCode": "es",
+  "url": "https://yxy.watahosting.com/radio/8020/radio.mp3"
  },
  "dir-notisistema-com-e10c3593": {
   "genre": "spoken",
@@ -14950,7 +15022,8 @@
    "variety"
   ],
   "regionCode": "CO",
-  "languageCode": "es"
+  "languageCode": "es",
+  "url": "https://sonic.paulatina.co/7062/stream"
  },
  "dir-worldradiomap-com-0d26f01b": {
   "genre": "spoken",
@@ -15252,7 +15325,8 @@
  "dir-myhitmusic-de-ead072": {
   "scene": "work",
   "regionCode": "OTHER",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://radio2.myhitmusic.de/Toms-Club70s.mp3"
  },
  "dir-radiomap-eu-0645780d": {
   "genre": "hiphop",
@@ -15276,7 +15350,8 @@
   "genres": [
    "variety"
   ],
-  "regionCode": "DE"
+  "regionCode": "DE",
+  "url": "https://stream1.datenkollektiv.net/corax_64.mp3"
  },
  "dir-lapatronaradio-com-mx-f236bc66": {
   "genre": "latin",
@@ -15454,7 +15529,8 @@
    "pop"
   ],
   "regionCode": "KR",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://arafm.duckdns.org/listen/ara_fm/radio.mp3"
  },
  "dir-australiandigitalradio-com-1e6aadc9": {
   "scene": "work",
@@ -15681,7 +15757,8 @@
  "dir-youradio-gr-a0a9b807": {
   "scene": "work",
   "regionCode": "GR",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://eco.onestreaming.com/proxy/youradio/stream"
  },
  "dir-carolineflashback-co-uk-6bef6128": {
   "scene": "work",
@@ -15753,7 +15830,8 @@
  "dir-24-7nicheradio-com-6eb3dd": {
   "scene": "work",
   "regionCode": "OTHER",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://antares.dribbcast.com/proxy/s8180/stream/"
  },
  "dir-harmonyfm-de-0a8f6707": {
   "scene": "work",
@@ -16660,7 +16738,8 @@
  },
  "dir-www-salsaoneradio-com-606d35": {
   "regionCode": "LATAM",
-  "languageCode": "es"
+  "languageCode": "es",
+  "url": "https://server7.servistreaming.com/proxy/radiohoy?mp=/stream"
  },
  "dir-radiosurco-es-549024": {
   "genre": "variety",
@@ -16884,7 +16963,8 @@
    "pop"
   ],
   "regionCode": "IT",
-  "languageCode": "it"
+  "languageCode": "it",
+  "url": "https://ssl3.azotosolutions.com:1050//STREAM?TYPE=HTTP&NOCACHE=8333"
  },
  "dir-www-classicrock-radio-de-4f1c56": {
   "scene": "work",
@@ -17089,7 +17169,8 @@
  },
  "dir-www-cprfm-com-0b7090": {
   "scene": "work",
-  "regionCode": "GB"
+  "regionCode": "GB",
+  "url": "https://streamz.anytek.co.uk/proxy/cp_live_stream/stream"
  },
  "dir-relaxfmonline-nl-41eab848": {
   "scene": "work",
@@ -17205,7 +17286,8 @@
   "genres": [
    "latin"
   ],
-  "regionCode": "MX"
+  "regionCode": "MX",
+  "url": "https://jrrserver.com:8040/;"
  },
  "dir-www-radio-unam-mx-3a47e1": {
   "genre": "variety",
@@ -17530,7 +17612,8 @@
   "genres": [
    "variety"
   ],
-  "regionCode": "PT"
+  "regionCode": "PT",
+  "url": "https://cast1.redeaudio.com/proxy/radioclu/stream"
  },
  "dir-paternaahora-com-753d03db": {
   "genre": "spoken",
@@ -17673,7 +17756,8 @@
    "pop"
   ],
   "regionCode": "PK",
-  "languageCode": "mul"
+  "languageCode": "mul",
+  "url": "https://cc.vmakerhost.com/proxy/karachi?mp=/stream"
  },
  "dir-www-gotradio-com-889347": {
   "regionCode": "US",
@@ -18027,7 +18111,8 @@
   "languageCode": "es"
  },
  "dir-www-tripleu-org-au-d09eaf": {
-  "regionCode": "AU"
+  "regionCode": "AU",
+  "url": "https://stream1.tripleu.org.au/live"
  },
  "dir-ylion-eu-ff2e53": {
   "scene": "work",
@@ -19784,7 +19869,8 @@
    "pop"
   ],
   "regionCode": "GR",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://stream.rcs.revma.com/5cmvvyas9f3vv"
  },
  "dir-calm-radio-mellow-pop-legends-6c15a5": {
   "regionCode": "OTHER"
@@ -19878,7 +19964,8 @@
   "genres": [
    "pop"
   ],
-  "regionCode": "CI"
+  "regionCode": "CI",
+  "url": "https://nostalgie.orange.ci/nostalgie2.mp3"
  },
  "dir-www-fm921-ca-51e291": {
   "regionCode": "CA",
@@ -20552,7 +20639,8 @@
   "genres": [
    "edm"
   ],
-  "regionCode": "OTHER"
+  "regionCode": "OTHER",
+  "url": "https://whsh4u-panel.com/proxy/yfryujzw/stream"
  },
  "dir-radiotvzafra-es-06b2e307": {
   "regionCode": "ES"
@@ -20654,7 +20742,8 @@
    "pop"
   ],
   "regionCode": "IT",
-  "languageCode": "it"
+  "languageCode": "it",
+  "url": "https://nr5.newradio.it:18767/stream.mp3"
  },
  "dir-copealcoy-es-b5d53777": {
   "genre": "spoken",
@@ -20975,7 +21064,8 @@
   "languageCode": "pt"
  },
  "dir-www-kronehit-at-b0b19f": {
-  "regionCode": "AT"
+  "regionCode": "AT",
+  "url": "https://secureonair.krone.at/kronehit64.aac"
  },
  "dir-www-somervalleyfm-co-uk-1c29a1": {
   "regionCode": "GB",
@@ -21263,7 +21353,8 @@
   "languageCode": "en"
  },
  "dir-www-antenalivre-pt-ba46bd": {
-  "regionCode": "PT"
+  "regionCode": "PT",
+  "url": "https://centova.radio.com.pt/proxy/571?mp=/stream"
  },
  "dir-radiomontecarlo-net-83687a8b": {
   "scene": "work",
@@ -21866,7 +21957,8 @@
   "languageCode": "mul"
  },
  "dir-cidadehoje-pt-4e053d": {
-  "regionCode": "PT"
+  "regionCode": "PT",
+  "url": "https://centova.radio.com.pt/proxy/119?mp=/stream"
  },
  "dir-stream-druzi-media-8abafaa6": {
   "scene": "work",
@@ -21935,7 +22027,8 @@
    "variety"
   ],
   "regionCode": "PT",
-  "languageCode": "pt"
+  "languageCode": "pt",
+  "url": "https://centova.radio.com.pt/proxy/531?mp=/stream"
  },
  "dir-www-radio21-de-c858be": {
   "regionCode": "DE"
@@ -22423,7 +22516,8 @@
  },
  "dir-wxdu-org-4dba6d": {
   "regionCode": "US",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://stream.wxdu.art/wxdu192.mp3"
  },
  "dir-frequence3-com-a3d8c7a2": {
   "scene": "work",
@@ -23279,7 +23373,8 @@
  },
  "dir-wvgvradio-com-a985cd": {
   "regionCode": "US",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://us3.streamingpulse.com/ssl/WVGVFM"
  },
  "dir-www-portalcbncampinas-com-br-cb6dad": {
   "genre": "spoken",
@@ -23346,7 +23441,8 @@
    "variety"
   ],
   "regionCode": "UY",
-  "languageCode": "es"
+  "languageCode": "es",
+  "url": "https://emisiones.com.uy:8150/arapey"
  },
  "dir-radio2000camilo-com-ar-a1a5df": {
   "regionCode": "AR",
@@ -24055,7 +24151,8 @@
   "genres": [
    "soul"
   ],
-  "regionCode": "DE"
+  "regionCode": "DE",
+  "url": "https://groovefm.stream.laut.fm/groovefm"
  },
  "dir-globalmedia-mx-00aa0370": {
   "genre": "spoken",
@@ -24157,7 +24254,8 @@
   "genres": [
    "variety"
   ],
-  "regionCode": "DE"
+  "regionCode": "DE",
+  "url": "https://f111.rndfnk.com/ard/rbb/radioeins/live/mp3/48/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3Mftwb9zMLAqw7WC91VVhq0P1So&token=ONodzM3jw8zxL6Oj4AG3qZKPm6sl84h8Y4qgIe0RcyI&tvf=lRBxRxzg6xhmMTExLnJuZGZuay5jb20"
  },
  "dir-www-tunedradios-com-7460ae": {
   "scene": "work",
@@ -24342,7 +24440,7 @@
  "dir-www-rsi-ch-c0513f": {
   "regionCode": "CH",
   "languageCode": "it",
-  "url": "https://stream.srg-ssr.ch/m/retetre/mp3_128"
+  "url": "https://livestreaming-node-4.srg-ssr.ch/srgssr/retetre/mp3/128"
  },
  "dir-icecast-vrtcdn-be-047e95": {
   "genre": "pop",
@@ -25482,7 +25580,7 @@
   ],
   "regionCode": "CH",
   "languageCode": "fr",
-  "url": "https://stream.srg-ssr.ch/m/la-1ere/mp3_128"
+  "url": "https://livestreaming-node-4.srg-ssr.ch/srgssr/la-1ere/mp3/128"
  },
  "dir-www-srf-ch-473a5f": {
   "genre": "spoken",
@@ -27119,7 +27217,8 @@
   "regionCode": "OTHER"
  },
  "dir-smartradio-de-d607823c": {
-  "regionCode": "DE"
+  "regionCode": "DE",
+  "url": "https://stream.sound-team.de/smartradio.mp3"
  },
  "dir-icecast-haskovo-net-41b75b49": {
   "genres": [
@@ -27549,7 +27648,8 @@
  },
  "dir-antennaunoradio-com-d6ae4c05": {
   "regionCode": "IT",
-  "languageCode": "it"
+  "languageCode": "it",
+  "url": "https://icecast.top-ix.org/antennauno"
  },
  "dir-player-181fm-com-0f1d10": {
   "regionCode": "OTHER"
@@ -27981,7 +28081,8 @@
   "url": "https://az1.mediacp.eu:8060/radio.mp3"
  },
  "dir-wkar-org-f3eb871f": {
-  "regionCode": "US"
+  "regionCode": "US",
+  "url": "https://streaming.wkar.msu.edu/wkar-jazz"
  },
  "dir-jazzradio-fr-c7ebb1eb": {
   "regionCode": "FR",
@@ -28413,7 +28514,8 @@
    "electronic"
   ],
   "regionCode": "OTHER",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://chillstep.info/radio/stream.ogg?1796705247280"
  },
  "dir-yabiladi-com-64649e8e": {
   "genre": "folk",
@@ -28717,7 +28819,8 @@
  },
  "dir-costadelmarradio-com-9625523f": {
   "regionCode": "ES",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://radio4.cdm-radio.com:18020/stream-mp3-Chill"
  },
  "dir-fmglobo-com-f8bdd349": {
   "scene": "relax",
@@ -29285,7 +29388,8 @@
   "languageCode": "zxx"
  },
  "dir-memoryradio-de-1313a6ff": {
-  "regionCode": "DE"
+  "regionCode": "DE",
+  "url": "https://www.memoryradio.de:4410/?sid=1&type=http&nocache=13559"
  },
  "dir-smoothjazz-com-c06d10ed": {
   "regionCode": "US"
@@ -29712,7 +29816,8 @@
   "genres": [
    "electronic"
   ],
-  "regionCode": "IT"
+  "regionCode": "IT",
+  "url": "https://artofmusic.radioca.st/stream/1/"
  },
  "dir-radiorama-mx-d9b08b17": {
   "scene": "relax",
@@ -30169,7 +30274,8 @@
   "genres": [
    "pop"
   ],
-  "regionCode": "BR"
+  "regionCode": "BR",
+  "url": "https://www.antena1.com.br/stream/stream/1"
  },
  "dir-radcap-ru-8cc505": {
   "regionCode": "OTHER",
@@ -30219,7 +30325,8 @@
    "folk"
   ],
   "regionCode": "RO",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://live.radiofolclorbuzaufm.ro:8910/stream"
  },
  "dir-electrolounge-stream-laut-fm-aec05988": {
   "genres": [
@@ -30245,7 +30352,8 @@
  },
  "dir-www-rastapuls-com-47e81c": {
   "regionCode": "JM",
-  "languageCode": "mul"
+  "languageCode": "mul",
+  "url": "https://radio.rastapuls.com/rastapuls"
  },
  "dir-sigmaradiodelicias-com-f307747d": {
   "scene": "relax",
@@ -30850,7 +30958,8 @@
   "regionCode": "DE"
  },
  "dir-costadelmar-radio-com-3c3bfaac": {
-  "regionCode": "ES"
+  "regionCode": "ES",
+  "url": "https://radio4.cdm-radio.com:18012/stream-mp3-Deep"
  },
  "dir-jazz901-org-32cef7ac": {
   "genre": "jazz",
@@ -30862,7 +30971,8 @@
  },
  "dir-rmfon-pl-398be523": {
   "regionCode": "PL",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://rs101-krk-cyfronet.rmfstream.pl/rmf_chillout"
  },
  "dir-traxx-fm-ambient-daf4279": {
   "scene": "relax",
@@ -31183,7 +31293,8 @@
  },
  "dir-eilo-org-4c9ad8": {
   "regionCode": "OTHER",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://eilo.org/streamer.php?ch=jazzfunksoul"
  },
  "dir-spreeradio-de-32d83e26": {
   "regionCode": "DE",
@@ -31594,7 +31705,8 @@
    "pop"
   ],
   "regionCode": "US",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://us2.internet-radio.com/proxy/megatoncafe?mp=/stream"
  },
  "dir-www-radiowebsoul-com-ed41dd": {
   "regionCode": "BR",
@@ -31681,7 +31793,8 @@
  },
  "dir-chillfm-ro-616e945e": {
   "regionCode": "RO",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://edge126.rcs-rds.ro/profm/chillfm.mp3?1796707888027"
  },
  "dir-laut-fm-0c1ba322": {
   "scene": "relax",
@@ -31808,7 +31921,8 @@
    "jazz"
   ],
   "regionCode": "OTHER",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://radio4.cdm-radio.com:18024/stream-mp3-Smooth"
  },
  "dir-radiorecord-hostingradio-ru-c248bcf4": {
   "genre": "edm",
@@ -31840,7 +31954,9 @@
   "genres": [
    "chill"
   ],
-  "regionCode": "TR"
+  "regionCode": "TR",
+  "url": "https://ssldyg.radyotvonline.com/pozitif/smil:voyage.smil/playlist.m3u8",
+  "mode": "hls"
  },
  "dir-regiocast-streamabc-net-40ed5322": {
   "scene": "relax",
@@ -32474,7 +32590,8 @@
    "chill"
   ],
   "regionCode": "OTHER",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://radio.plusfm.net/listen/chill/plusfm-chill.mp3"
  },
  "dir-beachfm-co-jp-57f5bd70": {
   "regionCode": "JP",
@@ -37236,7 +37353,8 @@
   "languageCode": "zxx"
  },
  "dir-178-32-111-41-77e28c4e": {
-  "regionCode": "OTHER"
+  "regionCode": "OTHER",
+  "url": "https://radio4.vip-radios.fm:18027/stream-128kmp3-YogaChill"
  },
  "dir-quranuni-com-ec1ef24c": {
   "genre": "spoken",
@@ -37468,7 +37586,8 @@
  },
  "dir-radiosai-org-91e8614c": {
   "regionCode": "IN",
-  "languageCode": "sa"
+  "languageCode": "sa",
+  "url": "https://stream.sssmediacentre.org:8002/"
  },
  "dir-calm-radio-417-hertz---solfeggio-scale---clean-nega-5efe18": {
   "scene": "meditation",
@@ -37602,7 +37721,8 @@
   "genres": [
    "nature"
   ],
-  "regionCode": "OTHER"
+  "regionCode": "OTHER",
+  "url": "https://rainyday-mynoise.radioca.st/stream"
  },
  "dir-air-radioart-com-fe9ba824": {
   "scene": "meditation",
@@ -38526,7 +38646,8 @@
  },
  "dir-lepesradio-hu-67ad71a6": {
   "regionCode": "HU",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://stream.nmih.hu:4002/live.mp3"
  },
  "dir-konin-fm-f1bfc56c": {
   "regionCode": "PL",
@@ -38675,7 +38796,8 @@
  },
  "dir-radiodancefloor-it-19cd1a17": {
   "regionCode": "IT",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://audio.radiodancefloor.it/live.mp3"
  },
  "dir-jayradio-gr-7cf48c40": {
   "regionCode": "GR",
@@ -38740,7 +38862,8 @@
  },
  "dir-blueheart-gr-b422cf5e": {
   "regionCode": "GR",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://streamyourdream.org:8018/melwdos"
  },
  "dir-somafm-com-5cee1149": {
   "regionCode": "US",
@@ -39248,7 +39371,8 @@
    "pop"
   ],
   "regionCode": "IT",
-  "languageCode": "it"
+  "languageCode": "it",
+  "url": "https://stream1.xdevel.com/audio0s975753-313/stream/icecast.audio"
  },
  "dir-bestproradio-com-7833ba28": {
   "genre": "electronic",
@@ -39791,7 +39915,8 @@
  },
  "dir-housetime-fm-d79c5087": {
   "regionCode": "DE",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://listener1.aacl.tb-group.fm/ht-low.aac"
  },
  "dir-listen-technobase-fm-932b21": {
   "regionCode": "DE",
@@ -39824,7 +39949,8 @@
   "regionCode": "US"
  },
  "dir-tonicnet-it-f0c9de97": {
-  "regionCode": "IT"
+  "regionCode": "IT",
+  "url": "https://radioserver-professional.it:8443/radio-014"
  },
  "dir-skyrock-fm-0ff2a321": {
   "regionCode": "FR",
@@ -40617,7 +40743,8 @@
   "genres": [
    "hiphop"
   ],
-  "regionCode": "US"
+  "regionCode": "US",
+  "url": "https://listen.181fm.com/181-beat_128k.mp3"
  },
  "dir-visual-shoutca-st-b158e0b6": {
   "genre": "edm",
@@ -40649,7 +40776,8 @@
    "edm"
   ],
   "regionCode": "FR",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://sc5.gergosnet.com/puls90HD.mp3"
  },
  "dir-www-105-net-273977": {
   "regionCode": "IT",
@@ -40735,7 +40863,8 @@
  },
  "dir-radio-moveitonline-net-66d1719f": {
   "regionCode": "DE",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://stream.move-it-online.net/listen/live/128kbps.mp3"
  },
  "dir-laut-fm-f77c8711": {
   "regionCode": "DE",
@@ -41097,7 +41226,8 @@
  },
  "dir-hardhouseuk-net-f283230a": {
   "regionCode": "GB",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://streams.netmindz.net/hhuk.mp3"
  },
  "dir-streamee-com-2e88b187": {
   "regionCode": "GR"
@@ -41322,7 +41452,8 @@
  },
  "dir-motoradio-online-681263e2": {
   "regionCode": "RU",
-  "languageCode": "ru"
+  "languageCode": "ru",
+  "url": "https://stream.motoradio.online/high-aac"
  },
  "dir-stream-nightride-fm-949cdb": {
   "scene": "sport",
@@ -41423,7 +41554,8 @@
    "edm"
   ],
   "regionCode": "MD",
-  "languageCode": "und"
+  "languageCode": "und",
+  "url": "https://stream.mmgmoldova.md:8000/dancefm"
  },
  "dir-www-muzycznybeatfm-pl-bedf70": {
   "regionCode": "PL",
@@ -41501,7 +41633,8 @@
   "languageCode": "en"
  },
  "dir-mister-deejay-com-b718f265": {
-  "regionCode": "OTHER"
+  "regionCode": "OTHER",
+  "url": "https://stream.misterdj.si/proxy/misterdj2?mp=/mrdj"
  },
  "dir-www-funradio-sk-fdde68": {
   "regionCode": "SK",
@@ -41534,7 +41667,8 @@
   "genres": [
    "edm"
   ],
-  "regionCode": "ES"
+  "regionCode": "ES",
+  "url": "https://listenssl.ibizaglobalradio.com:8024/"
  },
  "dir-aweradio-app-823f1ade": {
   "regionCode": "DE",
@@ -41745,7 +41879,8 @@
   "languageCode": "en"
  },
  "dir-beirutnights-com-a0809699": {
-  "regionCode": "LB"
+  "regionCode": "LB",
+  "url": "https://byblosnights.com:8443/relay"
  },
  "dir-pcradio-ru-ac31349b": {
   "genre": "rock",
@@ -42159,7 +42294,8 @@
  "dir-cubanflow-com-7e0935": {
   "scene": "sport",
   "regionCode": "CU",
-  "languageCode": "es"
+  "languageCode": "es",
+  "url": "https://securestream.casthost.net:8615/stream?type=http&nocache=3942510"
  },
  "dir-radiobob-de-897363d1": {
   "genre": "rock",
@@ -43662,7 +43798,8 @@
   "languageCode": "en"
  },
  "dir-orbital-pt-822a7f87": {
-  "regionCode": "PT"
+  "regionCode": "PT",
+  "url": "https://ec2.yesstreaming.net:3025/stream"
  },
  "dir-iskcrocks-com-59db980f": {
   "regionCode": "NL",
@@ -45008,11 +45145,13 @@
   "regionCode": "OTHER"
  },
  "dir-radioup-antbr-com-5ea93d2a": {
-  "regionCode": "BR"
+  "regionCode": "BR",
+  "url": "https://saber.intra.antbr.com:8443/radio"
  },
  "dir-fallout-fm-2b47e0": {
   "regionCode": "OTHER",
-  "languageCode": "en"
+  "languageCode": "en",
+  "url": "https://fallout.fm:8444/falloutfm6.ogg"
  },
  "dir-vocaloplus-isla-ovh-20978091": {
   "genres": [
@@ -45497,7 +45636,8 @@
    "classical"
   ],
   "regionCode": "OTHER",
-  "languageCode": "zxx"
+  "languageCode": "zxx",
+  "url": "https://fallout.fm:8444/falloutfm7.ogg"
  },
  "dir-nerdsandgeeks-de-85cd34bd": {
   "genre": "soundtrack",
