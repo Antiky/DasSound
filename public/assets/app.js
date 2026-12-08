@@ -2,7 +2,7 @@ import './theme.js?v=7';
 import { setPlaybackPageTitle } from './playback-session.js?v=5';
 
 const routes = {
-  radio: { path: '/sound', title: 'DasRadio', script: './radio.js?v=36', style: 'radio.css?v=20' },
+  radio: { path: '/sound', title: 'DasRadio', script: './radio.js?v=37', style: 'radio.css?v=20' },
   sound: { path: '/sound/mixer', title: 'DasSound', script: './sound.js?v=13' },
 };
 const prepared = new Map();

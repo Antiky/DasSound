@@ -414,6 +414,17 @@ function waitForAudio(state, label, timeout = startupTimeoutMs) {
   state.timeout = setTimeout(() => unavailable(state, '连接超时，可重试或打开来源'), timeout);
 }
 
+function blockedHttpAddress(source) {
+  if (!source || window.location.protocol !== 'https:') return false;
+  try {
+    const { protocol, hostname } = new URL(source, window.location.href);
+    const ipLiteral = /^\d+\.\d+\.\d+\.\d+$/.test(hostname) || hostname.startsWith('[');
+    return protocol === 'http:' && ipLiteral && hostname !== '[::1]' && !hostname.startsWith('127.');
+  } catch {
+    return false;
+  }
+}
+
 function unavailable(state, label) {
   const { station, index } = state;
   if (state.resuming && !seekableModes.has(station.mode)) {
@@ -494,6 +505,8 @@ function requestPlayback(state, audio) {
 
 function startStation(station, { index = 0, position = 0, seek = null, savedTrack, failedTracks = 0, useFallback = false, useNative = false } = {}) {
   claimPlayback('radio');
+  const broadcast = station.mode === 'live' || station.mode === 'hls';
+  if (!useFallback && broadcast && blockedHttpAddress(station.url) && station.fallback) useFallback = true;
   const canUseGain = radioVolume.prepare();
   const metrics = current?.station === station && current.metrics
     ? current.metrics
@@ -536,8 +549,12 @@ function startStation(station, { index = 0, position = 0, seek = null, savedTrac
   updateVolume();
 
   showPlayer(state);
-  waitForAudio(state, '连接中');
   savePlayback();
+  if (broadcast && blockedHttpAddress(url)) {
+    suspend(state, '音源仅支持 HTTP，无法在此播放，可打开来源');
+    return;
+  }
+  waitForAudio(state, '连接中');
 
   const isCurrent = () => current === state && state.audio === audio;
   audio.addEventListener('loadedmetadata', () => {
